@@ -1,4 +1,8 @@
 """Robot 1, medidor. Guarda cómo crece nuestro canal (cada corrida) y cómo va el nicho (una vez por día)."""
+import datetime as dt
+import os
+import re
+
 from .comun import CANAL, ahora, edad, fecha, guardar, leer
 from .fuentes import SinDatos, primera
 
@@ -40,7 +44,7 @@ def podar(m, publicado):
     return sal + m[-1:]
 
 
-def nicho(fuentes=None, horas=20):
+def nicho(fuentes=None, horas=float(os.environ.get("NICHO_HORAS", 20))):
     n = leer("nicho.json", {"medido": None, "canales": {}, "videos": {}})
     if n["medido"] and edad(n["medido"]) * 24 < horas:
         return "el nicho ya se midió hoy", []
@@ -60,8 +64,8 @@ def nicho(fuentes=None, horas=20):
 
 def explorar(fuentes=None, dias=10, horas=20):
     """Busca lo nuevo fuera de los canales conocidos y suma a la lista los que explotan en español."""
-    import datetime as dt
-    import re
+    if fuentes is None and not os.environ.get("YT_API_KEY"):
+        return "en pausa: para buscar canales nuevos necesita la clave de YouTube", []
     e = leer("nuevos.json", {"medido": None, "videos": {}, "sumados": []})
     if e["medido"] and edad(e["medido"]) * 24 < horas:
         return "la búsqueda ya se hizo hoy", []

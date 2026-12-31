@@ -24,7 +24,7 @@ jobs:
         env: { EVENTO: "${{ github.event_name }}" }
         run: python -m robots.probar
       - name: Encender los robots
-        env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}" }
+        env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}", NICHO_HORAS: "1" }
         run: python -m robots.correr
       - name: Guardar lo aprendido
         if: always()
