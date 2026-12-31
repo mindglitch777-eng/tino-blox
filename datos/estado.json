@@ -1,11 +1,11 @@
 {
- "hecho": "2026-12-31T10:02+00:00",
+ "hecho": "2026-12-31T10:04+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "5 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,19 +15,17 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
-   "resumen": "607 videos de 42 canales por RSS público",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
+   "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
-   "notas": [
-    "falta el secreto YT_API_KEY"
-   ]
+   "notas": []
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -35,8 +33,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
    "bien": true,
    "error": null,
@@ -44,8 +42,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "aprendió de 4 videos nuestros; confianza en su predictor de títulos: 2%",
    "bien": true,
    "error": null,
@@ -53,8 +51,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "0 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
    "bien": true,
    "error": null,
@@ -62,8 +60,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "0 partituras de 115 segundos, unas 0 palabras cada una",
    "bien": true,
    "error": null,
@@ -71,8 +69,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "1 cosas para mirar",
    "bien": true,
    "error": null,
@@ -80,8 +78,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -89,7 +87,7 @@
   }
  },
  "pruebas": {
-  "hecho": "2026-12-31T10:02+00:00",
+  "hecho": "2026-12-31T10:04+00:00",
   "pasaron": 68,
   "fallaron": 0
  },
@@ -124,6 +122,10 @@
     [
      "2026-12-31T10:02+00:00",
      1537
+    ],
+    [
+     "2026-12-31T10:04+00:00",
+     1537
     ]
    ]
   },
@@ -148,6 +150,10 @@
     ],
     [
      "2026-12-31T10:02+00:00",
+     4724
+    ],
+    [
+     "2026-12-31T10:04+00:00",
      4724
     ]
    ]
@@ -174,6 +180,10 @@
     [
      "2026-12-31T10:02+00:00",
      4792
+    ],
+    [
+     "2026-12-31T10:04+00:00",
+     4792
     ]
    ]
   },
@@ -199,6 +209,10 @@
     [
      "2026-12-31T10:02+00:00",
      26123
+    ],
+    [
+     "2026-12-31T10:04+00:00",
+     26123
     ]
    ]
   },
@@ -218,7 +232,7 @@
      25453
     ],
     [
-     "2026-12-31T10:02+00:00",
+     "2026-12-31T10:04+00:00",
      25456
     ]
    ]
@@ -491,11 +505,11 @@
   "acierto_propio": null,
   "confianza": 0.024,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.09 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2,09 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 23319
+  "normal": 23315
  },
  "ideas": {
   "libres": 0,

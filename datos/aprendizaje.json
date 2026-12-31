@@ -1,7 +1,7 @@
 {
- "hecho": "2026-12-31T10:02+00:00",
+ "hecho": "2026-12-31T10:04+00:00",
  "modelo_de": "2026-12-31",
- "normal": 23319,
+ "normal": 23315,
  "formatos": {
   "A": {
    "efecto": -0.049,
@@ -83,13 +83,13 @@
    "vistas": 25456,
    "likes": 359,
    "dias": 4.7,
-   "maduras": 37279,
+   "maduras": 37271,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 1.6,
-   "y": 0.6768455537315409
+   "y": 0.6767957003596453
   },
   {
    "id": "DwT5H4N92Ks",
@@ -98,13 +98,13 @@
    "vistas": 26123,
    "likes": 485,
    "dias": 3.2,
-   "maduras": 48837,
+   "maduras": 48824,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
    "veces": 2.09,
-   "y": 1.0664639371794453
+   "y": 1.0663345609760682
   },
   {
    "id": "pUr0lxMBUqg",
@@ -119,7 +119,7 @@
    "banda": "90 a 110 s",
    "hora": "17:00",
    "veces": 0.4,
-   "y": -1.3170330873567366
+   "y": -1.3168345352830064
   },
   {
    "id": "TSkNJGfE--M",
@@ -134,11 +134,11 @@
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.4,
-   "y": -1.3286561113651618
+   "y": -1.3284578040772757
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.09 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2,09 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]
