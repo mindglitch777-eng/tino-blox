@@ -191,7 +191,7 @@ def redactar(filas, formatos, ex):
     s = []
     if filas:
         b = max(filas, key=lambda f: f["y"])
-        s.append(f"El que mejor rinde es «{re.sub(r'#.*', '', b['titulo']).strip()}»: {b['veces']} veces lo normal del canal.")
+        s.append(f"El que mejor rinde es «{re.sub(r'#.*', '', b['titulo']).strip()}»: {str(b['veces']).replace('.', ',')} veces lo normal del canal.")
     propios = {k: c for k, c in formatos.items() if c["propios"] >= 3}
     if len(propios) >= 2:
         o = sorted(propios, key=lambda k: -propios[k]["efecto"])
