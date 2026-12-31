@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-31T10:07+00:00",
+ "hecho": "2026-12-31T17:52+00:00",
  "libres": 43,
  "stock": {
   "A": 10,
@@ -118,7 +118,7 @@
    "escala": "secretos de cada piso, el edificio cree que hay un espía",
    "pista": "los vecinos también escuchaban",
    "mecanismo": "otro",
-   "puntos": -0.293,
+   "puntos": -0.284,
    "novedad": 0.87
   },
   {
@@ -148,7 +148,7 @@
    "escala": "la historia avanza un minuto por año",
    "pista": "el dato del principio que resuelve todo",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.011,
+   "puntos": 0.02,
    "novedad": 0.86
   },
   {
@@ -188,7 +188,7 @@
    "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
    "pista": "la única vez que no la escuchó",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": -0.013,
+   "puntos": -0.004,
    "novedad": 0.84
   },
   {
@@ -218,7 +218,7 @@
    "escala": "alianzas, banco con intereses reales, abogados",
    "pista": "la ficha que faltaba la tenía el bebé",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": -0.043,
+   "puntos": -0.034,
    "novedad": 0.82
   },
   {

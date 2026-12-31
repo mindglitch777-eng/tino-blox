@@ -1,11 +1,11 @@
 {
- "hecho": "2026-12-31T10:07+00:00",
+ "hecho": "2026-12-31T17:52+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "5 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,8 +15,8 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
@@ -24,8 +24,8 @@
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -33,8 +33,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
    "bien": true,
    "error": null,
@@ -42,8 +42,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "aprendió de 4 videos nuestros; confianza en su predictor de títulos: 2%",
    "bien": true,
    "error": null,
@@ -51,8 +51,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "43 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
    "bien": true,
    "error": null,
@@ -60,8 +60,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
@@ -69,8 +69,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:07+00:00",
-   "intento": "2026-12-31T10:07+00:00",
+   "ultimo_ok": "2026-12-31T17:52+00:00",
+   "intento": "2026-12-31T17:52+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -78,8 +78,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -106,7 +106,7 @@
    "publicado": "2026-12-31T01:20:16Z",
    "dura": 107,
    "vistas": 1537,
-   "likes": 36,
+   "likes": 37,
    "comentarios": null,
    "veces": null,
    "formato": null,
@@ -130,6 +130,10 @@
     [
      "2026-12-31T10:07+00:00",
      1537
+    ],
+    [
+     "2026-12-31T17:52+00:00",
+     1537
     ]
    ]
   },
@@ -138,10 +142,10 @@
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
    "dura": 105,
-   "vistas": 4724,
+   "vistas": 4726,
    "likes": 87,
    "comentarios": null,
-   "veces": 0.4,
+   "veces": 0.41,
    "formato": "B",
    "serie": [
     [
@@ -163,6 +167,10 @@
     [
      "2026-12-31T10:07+00:00",
      4724
+    ],
+    [
+     "2026-12-31T17:52+00:00",
+     4726
     ]
    ]
   },
@@ -171,10 +179,10 @@
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
    "dura": 107,
-   "vistas": 4794,
-   "likes": 77,
+   "vistas": 4803,
+   "likes": 76,
    "comentarios": null,
-   "veces": 0.4,
+   "veces": 0.41,
    "formato": "C",
    "serie": [
     [
@@ -196,6 +204,10 @@
     [
      "2026-12-31T10:07+00:00",
      4794
+    ],
+    [
+     "2026-12-31T17:52+00:00",
+     4803
     ]
    ]
   },
@@ -207,7 +219,7 @@
    "vistas": 26123,
    "likes": 485,
    "comentarios": null,
-   "veces": 2.09,
+   "veces": 2.05,
    "formato": "C",
    "serie": [
     [
@@ -229,6 +241,10 @@
     [
      "2026-12-31T10:07+00:00",
      26123
+    ],
+    [
+     "2026-12-31T17:52+00:00",
+     26123
     ]
    ]
   },
@@ -240,7 +256,7 @@
    "vistas": 25456,
    "likes": 359,
    "comentarios": null,
-   "veces": 1.6,
+   "veces": 1.59,
    "formato": "C",
    "serie": [
     [
@@ -248,7 +264,7 @@
      25453
     ],
     [
-     "2026-12-31T10:07+00:00",
+     "2026-12-31T17:52+00:00",
      25456
     ]
    ]
@@ -457,7 +473,7 @@
     "propios": 0
    },
    "B": {
-    "efecto": -0.133,
+    "efecto": -0.124,
     "duda": 0.716,
     "propios": 1
    },
@@ -484,29 +500,29 @@
     "propios": 0
    },
    "90 a 110 s": {
-    "efecto": -0.204,
+    "efecto": -0.189,
     "duda": 0.653,
     "propios": 2
    },
    "110 a 125 s": {
-    "efecto": 0.582,
+    "efecto": 0.575,
     "duda": 0.653,
     "propios": 2
    }
   },
   "horas": {
    "12:00": {
-    "efecto": 0.135,
+    "efecto": 0.133,
     "duda": 0.716,
     "propios": 1
    },
    "17:00": {
-    "efecto": -0.263,
+    "efecto": -0.254,
     "duda": 0.716,
     "propios": 1
    },
    "21:00": {
-    "efecto": -0.044,
+    "efecto": -0.042,
     "duda": 0.653,
     "propios": 2
    }
@@ -521,11 +537,11 @@
   "acierto_propio": null,
   "confianza": 0.024,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2,09 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2,05 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 23311
+  "normal": 22498
  },
  "ideas": {
   "libres": 43,
@@ -642,7 +658,7 @@
    "escala": "secretos de cada piso, el edificio cree que hay un espía",
    "pista": "los vecinos también escuchaban",
    "mecanismo": "otro",
-   "puntos": -0.293,
+   "puntos": -0.284,
    "novedad": 0.87
   },
   {
@@ -672,7 +688,7 @@
    "escala": "la historia avanza un minuto por año",
    "pista": "el dato del principio que resuelve todo",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.011,
+   "puntos": 0.02,
    "novedad": 0.86
   },
   {
@@ -712,7 +728,7 @@
    "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
    "pista": "la única vez que no la escuchó",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": -0.013,
+   "puntos": -0.004,
    "novedad": 0.84
   },
   {
@@ -742,7 +758,7 @@
    "escala": "alianzas, banco con intereses reales, abogados",
    "pista": "la ficha que faltaba la tenía el bebé",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": -0.043,
+   "puntos": -0.034,
    "novedad": 0.82
   },
   {

@@ -1,7 +1,7 @@
 {
- "hecho": "2026-12-31T10:07+00:00",
+ "hecho": "2026-12-31T17:52+00:00",
  "modelo_de": "2026-12-31",
- "normal": 23311,
+ "normal": 22498,
  "formatos": {
   "A": {
    "efecto": -0.049,
@@ -9,7 +9,7 @@
    "propios": 0
   },
   "B": {
-   "efecto": -0.133,
+   "efecto": -0.124,
    "duda": 0.716,
    "propios": 1
   },
@@ -36,29 +36,29 @@
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": -0.204,
+   "efecto": -0.189,
    "duda": 0.653,
    "propios": 2
   },
   "110 a 125 s": {
-   "efecto": 0.582,
+   "efecto": 0.575,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.135,
+   "efecto": 0.133,
    "duda": 0.716,
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.263,
+   "efecto": -0.254,
    "duda": 0.716,
    "propios": 1
   },
   "21:00": {
-   "efecto": -0.044,
+   "efecto": -0.042,
    "duda": 0.653,
    "propios": 2
   }
@@ -82,14 +82,14 @@
    "publicado": "2026-12-26T17:10:19Z",
    "vistas": 25456,
    "likes": 359,
-   "dias": 4.7,
-   "maduras": 37260,
+   "dias": 5.0,
+   "maduras": 35674,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
-   "veces": 1.6,
-   "y": 0.6766000575041972
+   "veces": 1.59,
+   "y": 0.6651022153644469
   },
   {
    "id": "DwT5H4N92Ks",
@@ -97,48 +97,48 @@
    "publicado": "2026-12-28T05:24:18Z",
    "vistas": 26123,
    "likes": 485,
-   "dias": 3.2,
-   "maduras": 48806,
+   "dias": 3.5,
+   "maduras": 46081,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 2.09,
-   "y": 1.0660197014971393
+   "veces": 2.05,
+   "y": 1.0343821672819848
   },
   {
    "id": "pUr0lxMBUqg",
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
-   "vistas": 4794,
-   "likes": 77,
-   "dias": 2.6,
-   "maduras": 9362,
+   "vistas": 4803,
+   "likes": 76,
+   "dias": 2.9,
+   "maduras": 9321,
    "formato": "C",
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
-   "veces": 0.4,
-   "y": -1.3160556745452854
+   "veces": 0.41,
+   "y": -1.271184773395196
   },
   {
    "id": "TSkNJGfE--M",
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
-   "vistas": 4724,
+   "vistas": 4726,
    "likes": 87,
-   "dias": 2.3,
-   "maduras": 9283,
+   "dias": 2.6,
+   "maduras": 9229,
    "formato": "B",
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 0.4,
-   "y": -1.3282813113536904
+   "veces": 0.41,
+   "y": -1.2855621939872177
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2,09 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2,05 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]
