@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-31T17:52+00:00",
+ "hecho": "2026-12-31T22:50+00:00",
  "libres": 43,
  "stock": {
   "A": 10,
@@ -38,7 +38,7 @@
    "escala": "noche en el salón, tribu, la campana se ofende",
    "pista": "el papelito que ella intentaba mostrar",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.295,
+   "puntos": 0.663,
    "novedad": 0.85
   },
   {
@@ -58,7 +58,7 @@
    "escala": "el tránsito, pizarrón en un camión, gradúan a un semáforo",
    "pista": "la llave era el llavero de la maestra",
    "mecanismo": "otro",
-   "puntos": -0.012,
+   "puntos": 0.356,
    "novedad": 0.86
   },
   {
@@ -78,7 +78,7 @@
    "escala": "entrenador, porras, relevos, cena en el salón",
    "pista": "la tortuga ya había entregado",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.214,
+   "puntos": 0.581,
    "novedad": 0.79
   },
   {
@@ -98,7 +98,7 @@
    "escala": "le enseña matemática, corrige exámenes, da clases",
    "pista": "la jaula estaba abierta desde el viernes",
    "mecanismo": "otro",
-   "puntos": -0.018,
+   "puntos": 0.35,
    "novedad": 0.85
   },
   {
@@ -118,7 +118,7 @@
    "escala": "secretos de cada piso, el edificio cree que hay un espía",
    "pista": "los vecinos también escuchaban",
    "mecanismo": "otro",
-   "puntos": -0.284,
+   "puntos": -0.027,
    "novedad": 0.87
   },
   {
@@ -148,7 +148,7 @@
    "escala": "la historia avanza un minuto por año",
    "pista": "el dato del principio que resuelve todo",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.02,
+   "puntos": 0.277,
    "novedad": 0.86
   },
   {
@@ -168,7 +168,7 @@
    "escala": "expertos, un museo, la carita aparece en la moneda",
    "pista": "la caída del lápiz que la dibujó",
    "mecanismo": "otro",
-   "puntos": -0.132,
+   "puntos": 0.236,
    "novedad": 0.76
   },
   {
@@ -188,7 +188,7 @@
    "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
    "pista": "la única vez que no la escuchó",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": -0.004,
+   "puntos": 0.253,
    "novedad": 0.84
   },
   {
@@ -208,7 +208,7 @@
    "escala": "uniforme, simulador, pasajeros, tormenta",
    "pista": "el lápiz prestado del primer minuto",
    "mecanismo": "otro",
-   "puntos": -0.203,
+   "puntos": 0.165,
    "novedad": 0.7
   },
   {
@@ -218,7 +218,7 @@
    "escala": "alianzas, banco con intereses reales, abogados",
    "pista": "la ficha que faltaba la tenía el bebé",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": -0.034,
+   "puntos": 0.223,
    "novedad": 0.82
   },
   {

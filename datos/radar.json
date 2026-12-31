@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-31T17:52+00:00",
+ "hecho": "2026-12-31T22:50+00:00",
  "datos_de": "2026-12-31T10:02+00:00",
  "videos": 1992,
  "canales": 42,
@@ -681,7 +681,7 @@
    "id": "Up3rLVRv19M",
    "titulo": "Minha CRUSH me ZOAVA todo dia… leia só a PRIMEIRA LETRA 😳💌",
    "vistas": 4888217,
-   "dias": 6.0,
+   "dias": 6.2,
    "formato": "A",
    "mecanismo": "obstaculo_crush"
   },
@@ -689,7 +689,7 @@
    "id": "pCfEdJC9wa4",
    "titulo": "La maestra tiró mi inhalador por la ventana 😱",
    "vistas": 8084373,
-   "dias": 12.9,
+   "dias": 13.1,
    "formato": "C",
    "mecanismo": "otro"
   },
@@ -697,15 +697,23 @@
    "id": "3Ne4e1d3Mlw",
    "titulo": "Si Mi Maestra Se Ríe, GANAMOS",
    "vistas": 2610480,
-   "dias": 5.1,
+   "dias": 5.3,
    "formato": "C",
    "mecanismo": "otro"
+  },
+  {
+   "id": "YvGT_S8AAq8",
+   "titulo": "LOS 7 HERMANOS DE MI CRUSH",
+   "vistas": 6624609,
+   "dias": 14.0,
+   "formato": "A",
+   "mecanismo": "obstaculo_crush"
   },
   {
    "id": "MTP9hfYlWJM",
    "titulo": "Un millón de personas fingimos ser un HUEVO 🥚  #roblox",
    "vistas": 3404819,
-   "dias": 7.0,
+   "dias": 7.2,
    "formato": "D",
    "mecanismo": "todos_menos_yo"
   },
@@ -713,31 +721,23 @@
    "id": "pXrKv2cZg2k",
    "titulo": "NO LE GANES A MI HERMANO 😭! #roblox #robloxhistorias #shorts #viral",
    "vistas": 3343539,
-   "dias": 6.9,
+   "dias": 7.1,
    "formato": "B",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "YvGT_S8AAq8",
-   "titulo": "LOS 7 HERMANOS DE MI CRUSH",
-   "vistas": 6624609,
-   "dias": 13.8,
-   "formato": "A",
-   "mecanismo": "obstaculo_crush"
-  },
-  {
-   "id": "cDjANz_Rd8A",
-   "titulo": "Jeśli potwór przeczyta twoje imię poprawnie, znikasz 😱 #roblox #robloxanimation",
-   "vistas": 942753,
-   "dias": 2.1,
-   "formato": "O",
    "mecanismo": "otro"
   },
   {
    "id": "vKwWVnLCPTo",
    "titulo": "O mágico sumiu com meu irmão  #roblox",
    "vistas": 1802208,
-   "dias": 4.1,
+   "dias": 4.3,
+   "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "cDjANz_Rd8A",
+   "titulo": "Jeśli potwór przeczyta twoje imię poprawnie, znikasz 😱 #roblox #robloxanimation",
+   "vistas": 942753,
+   "dias": 2.3,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -745,23 +745,7 @@
    "id": "yZUpcuhMdgM",
    "titulo": "MAMÁ NO DEJA QUE MI HERMANO ME ABRACE!!! 💜",
    "vistas": 3215269,
-   "dias": 7.9,
-   "formato": "B",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "6AkghcOfF04",
-   "titulo": "CADA LETRA DO SEU NOME É UMA COR… E EU SÓ TENHO TRÊS! ✏️😱 - animação roblox",
-   "vistas": 822888,
-   "dias": 2.2,
-   "formato": "O",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "zbxZwA7_D48",
-   "titulo": "Mi hermano me EMPUJÓ por las escaleras… 😱 #roblox #brookhavenrp #historias",
-   "vistas": 803256,
-   "dias": 2.2,
+   "dias": 8.1,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -769,15 +753,31 @@
    "id": "TkwBRAoapmI",
    "titulo": "Fui ver quem era minha CRUSH e olha o que descobri...",
    "vistas": 3959598,
-   "dias": 10.9,
+   "dias": 11.1,
    "formato": "A",
    "mecanismo": "obstaculo_crush"
+  },
+  {
+   "id": "6AkghcOfF04",
+   "titulo": "CADA LETRA DO SEU NOME É UMA COR… E EU SÓ TENHO TRÊS! ✏️😱 - animação roblox",
+   "vistas": 822888,
+   "dias": 2.4,
+   "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "zbxZwA7_D48",
+   "titulo": "Mi hermano me EMPUJÓ por las escaleras… 😱 #roblox #brookhavenrp #historias",
+   "vistas": 803256,
+   "dias": 2.5,
+   "formato": "B",
+   "mecanismo": "otro"
   },
   {
    "id": "vZWiUoiVbAg",
    "titulo": "En este pueblo, cada vez que dicen tu nombre ganas 1 dólar… y me llamo Gol 💰 #enestepueblo #shorts",
    "vistas": 3056675,
-   "dias": 10.2,
+   "dias": 10.5,
    "formato": "E",
    "mecanismo": "pago_por_accion"
   },
@@ -785,7 +785,7 @@
    "id": "jXqTv-5Hl8A",
    "titulo": "EU SOU O DIA, ELA É A NOITE 💙🖤 - animação roblox",
    "vistas": 2342436,
-   "dias": 8.3,
+   "dias": 8.5,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -793,7 +793,7 @@
    "id": "CEPOEJy6PCQ",
    "titulo": "Mis papás secuestraron a mis hermanos en mi cumpleaños! 😰 #roblox #inthistown #animación",
    "vistas": 1196123,
-   "dias": 4.8,
+   "dias": 5.0,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -801,7 +801,7 @@
    "id": "AvAtc9sRRWk",
    "titulo": "No te dejes borrar! #roblox #historiaderoblox #robloxshorts #historias",
    "vistas": 910475,
-   "dias": 4.1,
+   "dias": 4.3,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -809,7 +809,7 @@
    "id": "OKu3NouBNQU",
    "titulo": "En Este Pueblo, mientras ESPERAS a alguien no envejeces 🐶 | Ashtray Blox #shorts",
    "vistas": 1575302,
-   "dias": 7.2,
+   "dias": 7.5,
    "formato": "E",
    "mecanismo": "espera_eterna"
   },
@@ -817,7 +817,7 @@
    "id": "4VwQWpFD1UI",
    "titulo": "Le Dije A Mi Hermano Que Era ADOPTADO… Y Aparecieron Sus PADRES DE VERDAD 😱😂",
    "vistas": 988983,
-   "dias": 4.8,
+   "dias": 5.0,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -825,7 +825,7 @@
    "id": "XGes_hm4BAI",
    "titulo": "El portador del martillo. !!!  #roblox #historiaderoblox #historiasderoblox",
    "vistas": 728338,
-   "dias": 3.8,
+   "dias": 4.0,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -833,7 +833,7 @@
    "id": "-lk8SZchXYc",
    "titulo": "Un millón de nosotros en un camaleón gigante 🦎 #camaleon #historias #roblox #animacion3d",
    "vistas": 1113764,
-   "dias": 6.0,
+   "dias": 6.2,
    "formato": "D",
    "mecanismo": "otro"
   }
