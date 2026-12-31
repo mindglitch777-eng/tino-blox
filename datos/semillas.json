@@ -1,1 +1,266 @@
-[]
+[
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Solo Habla Con Gente Que LLORA... Y Me Quedé Sin Lágrimas",
+  "escala": "cebollas, películas tristes, un grifo escondido; cada truco dura menos",
+  "pista": "la cebolla que guardó en el bolsillo el primer día"
+ },
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Me Dijo \"Luego Te Escribo\"... Y Llevo CUATRO Años Mirando El Celular",
+  "escala": "se casa el hermano, cambia la moneda, el celular pasa a ser antigüedad",
+  "pista": "el celular estuvo siempre en modo avión"
+ },
+ {
+  "formato": "A",
+  "titulo": "Le Dije A Mi CRUSH Que Sé Cocinar... Y Trajo A Toda Su FAMILIA",
+  "escala": "una mentira por plato; llega un crítico, después un canal de cocina",
+  "pista": "el único plato que sabía hacer de verdad"
+ },
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Le Tiene Miedo A Las PUERTAS... Y Yo Vivo En Un Edificio",
+  "escala": "ventanas, poleas, una grúa; el edificio se queda sin puertas",
+  "pista": "la puerta giratoria del principio"
+ },
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Olvida Mi Nombre Cada MARTES... Y Hoy Es Lunes",
+  "escala": "carteles, camisetas, un avión con el nombre; los demás también lo olvidan",
+  "pista": "ella lo tenía escrito en la mano desde el primer día"
+ },
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Aceptó Salir... Pero Mandó A Su ABOGADO",
+  "escala": "contrato, cláusula del helado, testigos en la cita",
+  "pista": "la letra chica que nadie leyó"
+ },
+ {
+  "formato": "A",
+  "titulo": "Practiqué Con Un ESPEJO Lo Que Le Diría A Mi Crush... Y El Espejo Me Corrigió",
+  "escala": "el espejo cobra, exige, termina yendo él",
+  "pista": "el espejo no reflejaba la camisa correcta"
+ },
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Me Vio Caerme UNA Vez... Y Ahora Cree Que Soy Acróbata",
+  "escala": "circo escolar, red, cañón, función nacional",
+  "pista": "la cáscara que nadie levantó"
+ },
+ {
+  "formato": "A",
+  "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
+  "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
+  "pista": "el botón del piso que no existe"
+ },
+ {
+  "formato": "A",
+  "titulo": "Le Mandé FLORES A Mi Crush... Y Llegaron A La Casa Del Director",
+  "escala": "el director cree tener admirador; responde con poemas",
+  "pista": "la tarjeta sin firmar"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Papá Dijo \"Cinco Minutos Más\"... Y Se Despertó En Otra ÉPOCA",
+  "escala": "crece el bigote, crece un árbol en el sillón, lo visitan turistas",
+  "pista": "el despertador que él mismo escondió"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Mamá Guarda Las Bolsas Dentro De Otra BOLSA... Y Ya No Encontramos A Mi Hermano",
+  "escala": "expedición, campamento, un pueblo adentro de las bolsas",
+  "pista": "la bolsa buena que no se podía usar"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Abuela Dijo Que Estoy FLACO... Y Llamó A Refuerzos",
+  "escala": "una tía por hora, ollas en la calle, un puente de tortillas",
+  "pista": "el perro que engordaba en cada escena"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Papá No Quiere Preguntar La DIRECCIÓN... Y Ya Cruzamos Dos Países",
+  "escala": "idiomas nuevos, un camello, el auto con bandera",
+  "pista": "la casa se veía por el espejo retrovisor desde el inicio"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Hermano Dijo \"MÍO\" Primero... Y Ahora Es Dueño De La Cuadra",
+  "escala": "el sillón, el baño, la luna; reglas de propiedad",
+  "pista": "él nunca dijo mío sobre el perro"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
+  "escala": "secretos de cada piso, el edificio cree que hay un espía",
+  "pista": "los vecinos también escuchaban"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Familia Dijo \"Un Juego De Mesa Y A Dormir\"... Y Llevamos TRES Inviernos",
+  "escala": "alianzas, banco con intereses reales, abogados",
+  "pista": "la ficha que faltaba la tenía el bebé"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Papá Compró La Herramienta EQUIVOCADA... Y Construyó Una Casa Para Usarla",
+  "escala": "un clavo, un estante, un barrio entero",
+  "pista": "el cuadro torcido del inicio sigue torcido"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
+  "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
+  "pista": "la única vez que no la escuchó"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Hermana Pidió \"Una PAPITA\"... Y Perdí La Casa",
+  "escala": "media papa, el plato, el sillón, las llaves",
+  "pista": "la papita que escondió desde el principio"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
+  "escala": "la historia avanza un minuto por año",
+  "pista": "el dato del principio que resuelve todo"
+ },
+ {
+  "formato": "B",
+  "titulo": "En Mi Casa El Último Hielo Se REPONE... Y Nadie Lo Repuso",
+  "escala": "investigación, juicio familiar, detector de mentiras",
+  "pista": "la charola vacía con una huella"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra Dijo \"Silencio Y Los Dejo SALIR\"... Y Nadie Volvió A Hablar",
+  "escala": "señas, banderas, un idioma nuevo, la visita del ministro",
+  "pista": "el estornudo que Tino aguanta desde el minuto uno"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra Dijo \"Traigan Un ADULTO\"... Y Traje Al Primero Que Vi",
+  "escala": "el vendedor de globos firma boletas y termina de director",
+  "pista": "el sello de goma de los globos"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
+  "escala": "noche en el salón, tribu, la campana se ofende",
+  "pista": "el papelito que ella intentaba mostrar"
+ },
+ {
+  "formato": "C",
+  "titulo": "Me Tocó Cuidar El HÁMSTER Del Salón... Y Volvió Con Título",
+  "escala": "le enseña matemática, corrige exámenes, da clases",
+  "pista": "la jaula estaba abierta desde el viernes"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
+  "escala": "expertos, un museo, la carita aparece en la moneda",
+  "pista": "la caída del lápiz que la dibujó"
+ },
+ {
+  "formato": "C",
+  "titulo": "El Director Dijo \"Esta Es TU Casa\"... Y Me Mudé A La Escuela",
+  "escala": "cama, cortinas, visitas, le cobra renta al director",
+  "pista": "el cartel de bienvenida, leído al pie de la letra"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
+  "escala": "el tránsito, pizarrón en un camión, gradúan a un semáforo",
+  "pista": "la llave era el llavero de la maestra"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra Dijo \"Copien TODO\"... Y Copié A Mi Maestra",
+  "escala": "el peinado, la voz, los exámenes, cobra su sueldo",
+  "pista": "la firma que practicaba en el cuaderno"
+ },
+ {
+  "formato": "C",
+  "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
+  "escala": "uniforme, simulador, pasajeros, tormenta",
+  "pista": "el lápiz prestado del primer minuto"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
+  "escala": "entrenador, porras, relevos, cena en el salón",
+  "pista": "la tortuga ya había entregado"
+ },
+ {
+  "formato": "D",
+  "titulo": "Me Pagan 100 Dólares Por Cada \"GRACIAS\"... Y Mi Pueblo Se Volvió Insoportable",
+  "escala": "puertas sostenidas a la fuerza, peleas por ayudar",
+  "pista": "el señor que nunca lo dijo"
+ },
+ {
+  "formato": "D",
+  "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
+  "escala": "contador, zapatos, impuesto al paso",
+  "pista": "los pasos dormido de su hermano"
+ },
+ {
+  "formato": "D",
+  "titulo": "Compré El SILENCIO De Mi Barrio... Y El Perro No Firmó",
+  "escala": "contratos con autos, bebés, un trueno",
+  "pista": "la cláusula que nombraba al dueño del ruido: él"
+ },
+ {
+  "formato": "D",
+  "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
+  "escala": "cosquillas legales, payasos, un burro con sombrero",
+  "pista": "el señor nunca se había reído"
+ },
+ {
+  "formato": "D",
+  "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
+  "escala": "cumpleaños, retrato de la abuela, juicio",
+  "pista": "el billete falso del comienzo"
+ },
+ {
+  "formato": "D",
+  "titulo": "Alquilé Mi SOMBRA Por Un Mes... Y No Me La Quieren Devolver",
+  "escala": "se compra ropa, consigue trabajo, tiene más amigos",
+  "pista": "a mediodía no tenía a dónde ir"
+ },
+ {
+  "formato": "D",
+  "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
+  "escala": "muebles, techos, carritos, el aspirador es rival",
+  "pista": "los calcetines con suela del contrato"
+ },
+ {
+  "formato": "D",
+  "titulo": "Subasté Mi TURNO En La Fila... Y Nadie Sabe Para Qué Es La Fila",
+  "escala": "precios, guardias, turistas, la fila da la vuelta al país",
+  "pista": "el primero de la fila se estaba atando el zapato"
+ },
+ {
+  "formato": "D",
+  "titulo": "Gané Una Tienda Donde Todo Es GRATIS... Menos Salir",
+  "escala": "precios de la puerta, trueques, un pueblo adentro",
+  "pista": "el recibo que le dieron al entrar"
+ },
+ {
+  "formato": "D",
+  "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
+  "escala": "cuotas, abogado chanchito, embargo de juguetes",
+  "pista": "la moneda pegada con chicle"
+ },
+ {
+  "formato": "D",
+  "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
+  "escala": "ventiladores, cebollas, apuestas de la ciudad",
+  "pista": "el que tenía ojos pintados en los lentes"
+ },
+ {
+  "formato": "D",
+  "titulo": "Vendí Mi Primer LUGAR En El Baño... Y Ahora Soy Millonario Pero Tengo Que Ir",
+  "escala": "precios, guardaespaldas, bolsa de valores",
+  "pista": "el baño de la abuela, siempre libre"
+ }
+]

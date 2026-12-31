@@ -4,7 +4,7 @@ on:
     - cron: "13 1-22/3 * * *"      # cada 3 horas; la de las 4:13 de Argentina deja todo listo para la tarea de las 5:42
   workflow_dispatch:
   push:
-    branches: [main, claude/project-thread-cphc3l]
+    branches: [main]
     paths: ["robots/**", "tests/**", "datos/config.json", "datos/semillas*.json", "requirements.txt", ".github/workflows/robots.yml"]
 permissions:
   contents: write
