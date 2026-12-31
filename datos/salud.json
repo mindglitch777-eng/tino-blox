@@ -1,0 +1,87 @@
+{
+ "robots": {
+  "medidor": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "5 videos del canal por RSS público",
+   "bien": true,
+   "error": null,
+   "notas": [
+    "falta el secreto YT_API_KEY"
+   ]
+  },
+  "nicho": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "el nicho ya se midió hoy",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "explorador": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "la búsqueda ya se hizo hoy",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "radar": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "170 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "aprendiz": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "aprendió de 4 videos nuestros; confianza en su predictor de títulos: 2%",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "ideólogo": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "0 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "guionista": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "0 partituras de 115 segundos, unas 0 palabras cada una",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "vigía": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "1 cosas para mirar",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "cartelero": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "página actualizada",
+   "bien": true,
+   "error": null,
+   "notas": []
+  }
+ }
+}

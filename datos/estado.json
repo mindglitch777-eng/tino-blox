@@ -1,0 +1,499 @@
+{
+ "hecho": "2026-12-31T10:00+00:00",
+ "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
+ "robots": {
+  "medidor": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "5 videos del canal por RSS público",
+   "bien": true,
+   "error": null,
+   "notas": [
+    "falta el secreto YT_API_KEY"
+   ]
+  },
+  "nicho": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "el nicho ya se midió hoy",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "explorador": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "la búsqueda ya se hizo hoy",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "radar": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "170 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "aprendiz": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "aprendió de 4 videos nuestros; confianza en su predictor de títulos: 2%",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "ideólogo": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "0 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "guionista": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "0 partituras de 115 segundos, unas 0 palabras cada una",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "vigía": {
+   "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:00+00:00",
+   "intento": "2026-12-31T10:00+00:00",
+   "resumen": "1 cosas para mirar",
+   "bien": true,
+   "error": null,
+   "notas": []
+  }
+ },
+ "pruebas": {
+  "hecho": "2026-12-31T10:00+00:00",
+  "pasaron": 68,
+  "fallaron": 0
+ },
+ "canal": [
+  [
+   "2026-12-31T05:20+00:00",
+   201,
+   60687,
+   5
+  ]
+ ],
+ "videos": [
+  {
+   "id": "bPLees2RJCc",
+   "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
+   "publicado": "2026-12-31T01:20:16Z",
+   "dura": 107,
+   "vistas": 1537,
+   "likes": 36,
+   "comentarios": null,
+   "veces": null,
+   "formato": null,
+   "serie": [
+    [
+     "2026-12-31T05:20+00:00",
+     1478
+    ],
+    [
+     "2026-12-31T10:00+00:00",
+     1537
+    ]
+   ]
+  },
+  {
+   "id": "TSkNJGfE--M",
+   "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
+   "publicado": "2026-12-29T03:16:21Z",
+   "dura": 105,
+   "vistas": 4724,
+   "likes": 87,
+   "comentarios": null,
+   "veces": 0.4,
+   "formato": "B",
+   "serie": [
+    [
+     "2026-12-31T05:20+00:00",
+     4721
+    ],
+    [
+     "2026-12-31T10:00+00:00",
+     4724
+    ]
+   ]
+  },
+  {
+   "id": "pUr0lxMBUqg",
+   "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
+   "publicado": "2026-12-28T19:38:03Z",
+   "dura": 107,
+   "vistas": 4792,
+   "likes": 77,
+   "comentarios": null,
+   "veces": 0.39,
+   "formato": "C",
+   "serie": [
+    [
+     "2026-12-31T05:20+00:00",
+     4766
+    ],
+    [
+     "2026-12-31T10:00+00:00",
+     4792
+    ]
+   ]
+  },
+  {
+   "id": "DwT5H4N92Ks",
+   "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
+   "publicado": "2026-12-28T05:24:18Z",
+   "dura": 114,
+   "vistas": 26123,
+   "likes": 485,
+   "comentarios": null,
+   "veces": 2.02,
+   "formato": "C",
+   "serie": [
+    [
+     "2026-12-31T05:20+00:00",
+     26120
+    ],
+    [
+     "2026-12-31T10:00+00:00",
+     26123
+    ]
+   ]
+  },
+  {
+   "id": "K-ZbWMghZoo",
+   "titulo": "Mi Maestra PROHIBIÓ Llegar TARDE... Y Nunca  #shorts #roblox #historias #niños #historyshorts",
+   "publicado": "2026-12-26T17:10:19Z",
+   "dura": 112,
+   "vistas": 25456,
+   "likes": 359,
+   "comentarios": null,
+   "veces": 1.6,
+   "formato": "C",
+   "serie": [
+    [
+     "2026-12-31T05:20+00:00",
+     25453
+    ],
+    [
+     "2026-12-31T10:00+00:00",
+     25456
+    ]
+   ]
+  }
+ ],
+ "nicho": {
+  "medido": "2026-12-31T05:20+00:00",
+  "canales": 42,
+  "videos": 2081
+ },
+ "formatos": {
+  "O": {
+   "efecto": -0.004,
+   "explota": 0.118,
+   "videos": 600,
+   "canales": 38,
+   "mediana": 760616
+  },
+  "C": {
+   "efecto": 0.218,
+   "explota": 0.263,
+   "videos": 95,
+   "canales": 23,
+   "mediana": 1188669
+  },
+  "B": {
+   "efecto": 0.145,
+   "explota": 0.193,
+   "videos": 181,
+   "canales": 30,
+   "mediana": 970078
+  },
+  "E": {
+   "efecto": 0.258,
+   "explota": 0.227,
+   "videos": 110,
+   "canales": 18,
+   "mediana": 51561
+  },
+  "A": {
+   "efecto": -0.055,
+   "explota": 0.099,
+   "videos": 101,
+   "canales": 18,
+   "mediana": 2436575
+  },
+  "D": {
+   "efecto": 0.216,
+   "explota": 0.125,
+   "videos": 32,
+   "canales": 17,
+   "mediana": 1010485
+  }
+ },
+ "outliers": [
+  {
+   "id": "N3P2Bx9z4oE",
+   "titulo": "Un millón de personas fingimos ser un bebé",
+   "canal": "Soña Blox",
+   "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "vistas": 11925608,
+   "dias": 6.5,
+   "dura": 120,
+   "veces": 446.4,
+   "formato": "D",
+   "mecanismo": "todos_menos_yo"
+  },
+  {
+   "id": "Irpm0MZRvqM",
+   "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
+   "canal": "Zeki Blox",
+   "cid": "UCoqlECDNQxpHHIL_CPMpFHA",
+   "vistas": 9573988,
+   "dias": 11.3,
+   "dura": 87,
+   "veces": 339.4,
+   "formato": "E",
+   "mecanismo": "pago_por_accion"
+  },
+  {
+   "id": "qR3OLu8z_YM",
+   "titulo": "Un millón de personas fingimos ser una sola novia",
+   "canal": "Soña Blox",
+   "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "vistas": 3918314,
+   "dias": 3.5,
+   "dura": 141,
+   "veces": 200.0,
+   "formato": "D",
+   "mecanismo": "todos_menos_yo"
+  },
+  {
+   "id": "IN-ZQJJOkVI",
+   "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
+   "canal": "StefanyBlox",
+   "cid": "UCAIA4hApZyK540jKInVwkTQ",
+   "vistas": 1378171,
+   "dias": 3.2,
+   "dura": 113,
+   "veces": 75.5,
+   "formato": "E",
+   "mecanismo": "prohibido"
+  },
+  {
+   "id": "7v8gWb-WkCo",
+   "titulo": "Mi Abuelo Le Dejó TODO a Su GATO 🐱💀",
+   "canal": "FaaatX",
+   "cid": "UCctoHzWAHc6lE4nGPguY55Q",
+   "vistas": 7655793,
+   "dias": 3.4,
+   "dura": 111,
+   "veces": 31.8,
+   "formato": "B",
+   "mecanismo": "abandono"
+  },
+  {
+   "id": "laOeznA0-jA",
+   "titulo": "¡¡¡SI ESTE AUTOBÚS SE PARA, MORIMOS TODOS!!! 🚌🧟 #roblox",
+   "canal": "En Este Pueblo",
+   "cid": "UCIHhFcvn1XksAQlcvBSNe5Q",
+   "vistas": 3418809,
+   "dias": 11.4,
+   "dura": 123,
+   "veces": 42.1,
+   "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "kj3RHvxbawc",
+   "titulo": "Le reventamos los granos a un gigante",
+   "canal": "Soña Blox",
+   "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "vistas": 1380755,
+   "dias": 4.5,
+   "dura": 110,
+   "veces": 61.5,
+   "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "PQco44RuOes",
+   "titulo": "A Los DIEZ AÑOS Eliges A Tu PADRE O A Tu MADRE… Y Al Otro LO OLVIDAS 💔",
+   "canal": "Gufy Green",
+   "cid": "UCy6SjqTZH0ow-7PCiEap5mg",
+   "vistas": 4634101,
+   "dias": 1.3,
+   "dura": 118,
+   "veces": 31.0,
+   "formato": "B",
+   "mecanismo": "espera_eterna"
+  },
+  {
+   "id": "tEuKmCggGWk",
+   "titulo": "Mi Tío Cachó a Su Novia con Su Mejor Amigo… y Los Casó 🛥️💀",
+   "canal": "Kyzux",
+   "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "vistas": 8515601,
+   "dias": 6.7,
+   "dura": 103,
+   "veces": 22.7,
+   "formato": "B",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "OzJ4qYwqxCU",
+   "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
+   "canal": "Noby05",
+   "cid": "UCbBfVt8dSGhFR5V43X6mKfw",
+   "vistas": 3091616,
+   "dias": 12.6,
+   "dura": 171,
+   "veces": 33.2,
+   "formato": "B",
+   "mecanismo": "espera_eterna"
+  },
+  {
+   "id": "9TgfKr1DiFE",
+   "titulo": "Mi Ángel de la Guarda Era la MUERTE 💀",
+   "canal": "FaaatX",
+   "cid": "UCctoHzWAHc6lE4nGPguY55Q",
+   "vistas": 7194364,
+   "dias": 6.5,
+   "dura": 94,
+   "veces": 21.5,
+   "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "MfINivGcX_M",
+   "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
+   "canal": "Checalita",
+   "cid": "UCk0sD7G5OBgr-f_dq2whllg",
+   "vistas": 2550206,
+   "dias": 7.1,
+   "dura": 93,
+   "veces": 34.6,
+   "formato": "E",
+   "mecanismo": "todos_menos_yo"
+  }
+ ],
+ "aprendizaje": {
+  "formatos": {
+   "A": {
+    "efecto": -0.055,
+    "duda": 0.8,
+    "propios": 0
+   },
+   "B": {
+    "efecto": -0.151,
+    "duda": 0.716,
+    "propios": 1
+   },
+   "C": {
+    "efecto": 0.175,
+    "duda": 0.605,
+    "propios": 3
+   },
+   "D": {
+    "efecto": 0.216,
+    "duda": 0.8,
+    "propios": 0
+   },
+   "E": {
+    "efecto": 0.258,
+    "duda": 0.8,
+    "propios": 0
+   }
+  },
+  "duraciones": {
+   "60 a 90 s": {
+    "efecto": -0.022,
+    "duda": 0.8,
+    "propios": 0
+   },
+   "90 a 110 s": {
+    "efecto": -0.197,
+    "duda": 0.653,
+    "propios": 2
+   },
+   "110 a 125 s": {
+    "efecto": 0.551,
+    "duda": 0.653,
+    "propios": 2
+   }
+  },
+  "horas": {
+   "12:00": {
+    "efecto": 0.136,
+    "duda": 0.716,
+    "propios": 1
+   },
+   "17:00": {
+    "efecto": -0.269,
+    "duda": 0.716,
+    "propios": 1
+   },
+   "21:00": {
+    "efecto": -0.053,
+    "duda": 0.653,
+    "propios": 2
+   }
+  },
+  "examen": {
+   "acierto": 0.008,
+   "explotan_elegidos": 0.155,
+   "explotan_al_azar": 0.141,
+   "probados": 843,
+   "entrenados": 3369
+  },
+  "acierto_propio": null,
+  "confianza": 0.024,
+  "lecciones": [
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.02 veces lo normal del canal.",
+   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
+   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
+  ],
+  "normal": 23245
+ },
+ "ideas": {
+  "libres": 0,
+  "stock": {
+   "A": 0,
+   "B": 0,
+   "C": 0,
+   "D": 0
+  },
+  "cupo": {
+   "A": 5,
+   "B": 4,
+   "C": 6,
+   "D": 6
+  },
+  "semana": "2027-01-10",
+  "descartadas": 0
+ },
+ "plan": [],
+ "partitura": null,
+ "alertas": [
+  {
+   "nivel": "aviso",
+   "texto": "Quedan 0 premisas sin usar.",
+   "accion": "Claude suma premisas nuevas en la corrida del viernes."
+  }
+ ]
+}
