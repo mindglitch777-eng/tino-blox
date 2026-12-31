@@ -1,7 +1,7 @@
 name: Robots de Tino Blox
 on:
   schedule:
-    - cron: "13 1-22/3 * * *"      # cada 3 horas; la de las 4:13 de Argentina deja todo listo para la tarea de las 5:42
+    - cron: "13,43 * * * *"      # GitHub se saltea muchas citas: se le pide cada media hora y el sistema trabaja solo si pasaron 2,5 horas
   workflow_dispatch:
   push:
     branches: [main]
@@ -24,7 +24,7 @@ jobs:
         env: { EVENTO: "${{ github.event_name }}" }
         run: python -m robots.probar
       - name: Encender los robots
-        env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}" }
+        env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}", EVENTO: "${{ github.event_name }}" }
         run: python -m robots.correr
       - name: Guardar lo aprendido
         if: always()

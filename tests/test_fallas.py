@@ -301,3 +301,16 @@ def test_una_vuelta_completa(mesa, monkeypatch):
     assert e["videos"][0]["id"] == "nuevo1" and len(e["plan"]) == 21
     assert [x[1] for x in leer("canal.json")["videos"]["nuevo1"]["medidas"]] == sorted(x[1] for x in leer("canal.json")["videos"]["nuevo1"]["medidas"])
     assert fecha(e["hecho"]) == ahora().replace(second=0, microsecond=0)
+
+
+def test_las_citas_de_mas_no_repiten_trabajo(mesa, monkeypatch):
+    n = []
+    robots = [("medidor", lambda: n.append(1) or ("ok", []))]
+    monkeypatch.setenv("EVENTO", "schedule")
+    for minutos in (0, 30, 60, 60):                # a los 0, 30, 90 y 150 minutos
+        Tiempo(monkeypatch).mas(minutes=minutos)
+        correr.main(robots)
+    assert len(n) == 2
+    monkeypatch.setenv("EVENTO", "push")
+    correr.main(robots)
+    assert len(n) == 3

@@ -1,8 +1,9 @@
 """Enciende los robots en orden. Si uno falla, los demás siguen con el último dato bueno y queda anotado en salud.json."""
+import os
 import sys
 
 from . import aprender, guion, ideas, medir, panel, radar, vigia
-from .comun import ahora, guardar, leer
+from .comun import ahora, edad, guardar, leer
 
 ROBOTS = (("medidor", medir.propio), ("nicho", medir.nicho), ("explorador", medir.explorar), ("radar", radar.correr),
           ("aprendiz", aprender.correr), ("ideólogo", ideas.correr), ("guionista", guion.correr), ("vigía", vigia.correr))
@@ -20,7 +21,16 @@ def uno(nombre, tarea, salud):
     return d["bien"]
 
 
+def toca(horas=2.5):
+    """Las citas de GitHub llegan tarde o no llegan: se piden de más y se trabaja solo cuando hace falta."""
+    ult = leer("salud.json", {"robots": {}})["robots"].get("medidor", {}).get("intento")
+    return os.environ.get("EVENTO") != "schedule" or not ult or edad(ult) * 24 >= horas
+
+
 def main(robots=ROBOTS):
+    if not toca():
+        print("todavía no toca")
+        return 0
     salud = leer("salud.json", {"robots": {}})
     for nombre, tarea in robots:
         uno(nombre, tarea, salud)
