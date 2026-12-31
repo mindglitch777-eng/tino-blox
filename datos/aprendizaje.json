@@ -1,0 +1,145 @@
+{
+ "hecho": "2026-12-31T09:55+00:00",
+ "modelo_de": "2026-12-31",
+ "normal": 23763,
+ "formatos": {
+  "A": {
+   "efecto": -0.055,
+   "duda": 0.8,
+   "propios": 0
+  },
+  "B": {
+   "efecto": -0.154,
+   "duda": 0.716,
+   "propios": 1
+  },
+  "C": {
+   "efecto": 0.174,
+   "duda": 0.605,
+   "propios": 3
+  },
+  "D": {
+   "efecto": 0.216,
+   "duda": 0.8,
+   "propios": 0
+  },
+  "E": {
+   "efecto": 0.258,
+   "duda": 0.8,
+   "propios": 0
+  }
+ },
+ "duraciones": {
+  "60 a 90 s": {
+   "efecto": -0.022,
+   "duda": 0.8,
+   "propios": 0
+  },
+  "90 a 110 s": {
+   "efecto": -0.203,
+   "duda": 0.653,
+   "propios": 2
+  },
+  "110 a 125 s": {
+   "efecto": 0.554,
+   "duda": 0.653,
+   "propios": 2
+  }
+ },
+ "horas": {
+  "12:00": {
+   "efecto": 0.137,
+   "duda": 0.716,
+   "propios": 1
+  },
+  "17:00": {
+   "efecto": -0.274,
+   "duda": 0.716,
+   "propios": 1
+  },
+  "21:00": {
+   "efecto": -0.053,
+   "duda": 0.653,
+   "propios": 2
+  }
+ },
+ "examen": {
+  "acierto": 0.008,
+  "explotan_elegidos": 0.155,
+  "explotan_al_azar": 0.141,
+  "probados": 843,
+  "entrenados": 3369
+ },
+ "acierto_propio": null,
+ "confianza": 0.024,
+ "predicciones": {
+  "bPLees2RJCc": 0.175
+ },
+ "videos": [
+  {
+   "id": "K-ZbWMghZoo",
+   "titulo": "Mi Maestra PROHIBIÓ Llegar TARDE... Y Nunca  #shorts #roblox #historias #niños #historyshorts",
+   "publicado": "2026-12-26T17:10:19Z",
+   "vistas": 25453,
+   "likes": 359,
+   "dias": 4.5,
+   "maduras": 38199,
+   "formato": "C",
+   "mecanismo": "prohibido",
+   "banda": "110 a 125 s",
+   "hora": "12:00",
+   "veces": 1.61,
+   "y": 0.6847801374604373
+  },
+  {
+   "id": "DwT5H4N92Ks",
+   "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
+   "publicado": "2026-12-28T05:24:18Z",
+   "vistas": 26120,
+   "likes": 485,
+   "dias": 3.0,
+   "maduras": 48469,
+   "formato": "C",
+   "mecanismo": "prohibido",
+   "banda": "110 a 125 s",
+   "hora": "21:00",
+   "veces": 2.04,
+   "y": 1.028313168463459
+  },
+  {
+   "id": "pUr0lxMBUqg",
+   "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
+   "publicado": "2026-12-28T19:38:03Z",
+   "vistas": 4766,
+   "likes": 77,
+   "dias": 2.4,
+   "maduras": 9208,
+   "formato": "C",
+   "mecanismo": "al_pie_de_la_letra",
+   "banda": "90 a 110 s",
+   "hora": "17:00",
+   "veces": 0.39,
+   "y": -1.36768812578912
+  },
+  {
+   "id": "TSkNJGfE--M",
+   "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
+   "publicado": "2026-12-29T03:16:21Z",
+   "vistas": 4721,
+   "likes": 87,
+   "dias": 2.1,
+   "maduras": 9328,
+   "formato": "B",
+   "mecanismo": "abandono",
+   "banda": "90 a 110 s",
+   "hora": "21:00",
+   "veces": 0.39,
+   "y": -1.3490773633805215
+  }
+ ],
+ "lecciones": [
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.04 veces lo normal del canal.",
+  "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
+  "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
+ ]
+}

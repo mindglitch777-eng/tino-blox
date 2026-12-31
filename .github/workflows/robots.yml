@@ -1,0 +1,36 @@
+name: Robots de Tino Blox
+on:
+  schedule:
+    - cron: "13 1-22/3 * * *"      # cada 3 horas; la de las 4:13 de Argentina deja todo listo para la tarea de las 5:42
+  workflow_dispatch:
+  push:
+    branches: [main, claude/project-thread-cphc3l]
+    paths: ["robots/**", "tests/**", "datos/config.json", "datos/semillas*.json", "requirements.txt", ".github/workflows/robots.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: robots-${{ github.ref_name }}
+  cancel-in-progress: false
+jobs:
+  robots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - name: Pruebas de falla (una vez por día, y siempre que cambia el código)
+        env: { EVENTO: "${{ github.event_name }}" }
+        run: python -m robots.probar
+      - name: Encender los robots
+        env: { YT_API_KEY: "${{ secrets.YT_API_KEY }}" }
+        run: python -m robots.correr
+      - name: Guardar lo aprendido
+        if: always()
+        run: |
+          git add datos
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Robots: datos al día"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && exit 0; sleep 5; done
+          exit 1

@@ -1,0 +1,17 @@
+{
+ "formatos_en_uso": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "horarios": [
+  "12:00",
+  "17:00",
+  "21:00"
+ ],
+ "piso_por_formato": 3,
+ "stock_minimo": 21,
+ "umbral_parecido": 0.42,
+ "primera_semana": "2027-01-10"
+}

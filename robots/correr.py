@@ -1,0 +1,35 @@
+"""Enciende los robots en orden. Si uno falla, los demás siguen con el último dato bueno y queda anotado en salud.json."""
+import sys
+
+from . import aprender, guion, ideas, medir, panel, radar, vigia
+from .comun import ahora, guardar, leer
+
+ROBOTS = (("medidor", medir.propio), ("nicho", medir.nicho), ("explorador", medir.explorar), ("radar", radar.correr),
+          ("aprendiz", aprender.correr), ("ideólogo", ideas.correr), ("guionista", guion.correr), ("vigía", vigia.correr))
+
+
+def uno(nombre, tarea, salud):
+    d = salud["robots"].setdefault(nombre, {"seguidas": 0, "ultimo_ok": None})
+    d["intento"] = ahora().isoformat(timespec="minutes")
+    try:
+        d["resumen"], notas = tarea()
+        d.update(bien=True, error=None, seguidas=0, ultimo_ok=d["intento"], notas=notas)
+    except Exception as e:                       # a propósito: ninguna falla puede frenar a los demás
+        d.update(bien=False, error=f"{type(e).__name__}: {e}"[:300], seguidas=d["seguidas"] + 1)
+    print(("bien  " if d["bien"] else "FALLA "), nombre, "·", d["resumen"] if d["bien"] else d["error"], *d.get("notas", []) if d["bien"] else "")
+    return d["bien"]
+
+
+def main(robots=ROBOTS):
+    salud = leer("salud.json", {"robots": {}})
+    for nombre, tarea in robots:
+        uno(nombre, tarea, salud)
+        guardar("salud.json", salud)
+    uno("cartelero", panel.correr, salud)
+    guardar("salud.json", salud)
+    # Solo se pinta de rojo (y GitHub manda un mail) cuando algo lleva tres corridas sin andar.
+    return 1 if any(d["seguidas"] >= 3 for d in salud["robots"].values()) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
