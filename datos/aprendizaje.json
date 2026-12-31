@@ -1,64 +1,64 @@
 {
- "hecho": "2026-12-31T10:00+00:00",
+ "hecho": "2026-12-31T10:02+00:00",
  "modelo_de": "2026-12-31",
- "normal": 23245,
+ "normal": 23319,
  "formatos": {
   "A": {
-   "efecto": -0.055,
+   "efecto": -0.049,
    "duda": 0.8,
    "propios": 0
   },
   "B": {
-   "efecto": -0.151,
+   "efecto": -0.133,
    "duda": 0.716,
    "propios": 1
   },
   "C": {
-   "efecto": 0.175,
+   "efecto": 0.157,
    "duda": 0.605,
    "propios": 3
   },
   "D": {
-   "efecto": 0.216,
+   "efecto": 0.224,
    "duda": 0.8,
    "propios": 0
   },
   "E": {
-   "efecto": 0.258,
+   "efecto": 0.235,
    "duda": 0.8,
    "propios": 0
   }
  },
  "duraciones": {
   "60 a 90 s": {
-   "efecto": -0.022,
+   "efecto": 0.005,
    "duda": 0.8,
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": -0.197,
+   "efecto": -0.204,
    "duda": 0.653,
    "propios": 2
   },
   "110 a 125 s": {
-   "efecto": 0.551,
+   "efecto": 0.582,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.136,
+   "efecto": 0.135,
    "duda": 0.716,
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.269,
+   "efecto": -0.263,
    "duda": 0.716,
    "propios": 1
   },
   "21:00": {
-   "efecto": -0.053,
+   "efecto": -0.044,
    "duda": 0.653,
    "propios": 2
   }
@@ -83,13 +83,13 @@
    "vistas": 25456,
    "likes": 359,
    "dias": 4.7,
-   "maduras": 37284,
+   "maduras": 37279,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 1.6,
-   "y": 0.6816115006688362
+   "y": 0.6768455537315409
   },
   {
    "id": "DwT5H4N92Ks",
@@ -98,13 +98,13 @@
    "vistas": 26123,
    "likes": 485,
    "dias": 3.2,
-   "maduras": 47053,
+   "maduras": 48837,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 2.02,
-   "y": 1.0173301811095778
+   "veces": 2.09,
+   "y": 1.0664639371794453
   },
   {
    "id": "pUr0lxMBUqg",
@@ -113,13 +113,13 @@
    "vistas": 4792,
    "likes": 77,
    "dias": 2.6,
-   "maduras": 9135,
+   "maduras": 9359,
    "formato": "C",
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
-   "veces": 0.39,
-   "y": -1.3474164568920326
+   "veces": 0.4,
+   "y": -1.3170330873567366
   },
   {
    "id": "TSkNJGfE--M",
@@ -128,17 +128,17 @@
    "vistas": 4724,
    "likes": 87,
    "dias": 2.3,
-   "maduras": 9206,
+   "maduras": 9284,
    "formato": "B",
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.4,
-   "y": -1.3361739642097845
+   "y": -1.3286561113651618
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.02 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.09 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]

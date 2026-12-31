@@ -1,11 +1,11 @@
 {
- "hecho": "2026-12-31T10:00+00:00",
+ "hecho": "2026-12-31T10:02+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
    "resumen": "5 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,35 +15,37 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
-   "resumen": "el nicho ya se midió hoy",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
+   "resumen": "607 videos de 42 canales por RSS público",
    "bien": true,
    "error": null,
-   "notas": []
+   "notas": [
+    "falta el secreto YT_API_KEY"
+   ]
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
-   "resumen": "la búsqueda ya se hizo hoy",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
+   "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
    "notas": []
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
-   "resumen": "170 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
+   "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
    "bien": true,
    "error": null,
    "notas": []
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
    "resumen": "aprendió de 4 videos nuestros; confianza en su predictor de títulos: 2%",
    "bien": true,
    "error": null,
@@ -51,8 +53,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
    "resumen": "0 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
    "bien": true,
    "error": null,
@@ -60,8 +62,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:00+00:00",
-   "intento": "2026-12-31T10:00+00:00",
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
    "resumen": "0 partituras de 115 segundos, unas 0 palabras cada una",
    "bien": true,
    "error": null,
@@ -69,16 +71,25 @@
   },
   "vigía": {
    "seguidas": 0,
+   "ultimo_ok": "2026-12-31T10:02+00:00",
+   "intento": "2026-12-31T10:02+00:00",
+   "resumen": "1 cosas para mirar",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "cartelero": {
+   "seguidas": 0,
    "ultimo_ok": "2026-12-31T10:00+00:00",
    "intento": "2026-12-31T10:00+00:00",
-   "resumen": "1 cosas para mirar",
+   "resumen": "página actualizada",
    "bien": true,
    "error": null,
    "notas": []
   }
  },
  "pruebas": {
-  "hecho": "2026-12-31T10:00+00:00",
+  "hecho": "2026-12-31T10:02+00:00",
   "pasaron": 68,
   "fallaron": 0
  },
@@ -109,6 +120,10 @@
     [
      "2026-12-31T10:00+00:00",
      1537
+    ],
+    [
+     "2026-12-31T10:02+00:00",
+     1537
     ]
    ]
   },
@@ -130,6 +145,10 @@
     [
      "2026-12-31T10:00+00:00",
      4724
+    ],
+    [
+     "2026-12-31T10:02+00:00",
+     4724
     ]
    ]
   },
@@ -141,7 +160,7 @@
    "vistas": 4792,
    "likes": 77,
    "comentarios": null,
-   "veces": 0.39,
+   "veces": 0.4,
    "formato": "C",
    "serie": [
     [
@@ -150,6 +169,10 @@
     ],
     [
      "2026-12-31T10:00+00:00",
+     4792
+    ],
+    [
+     "2026-12-31T10:02+00:00",
      4792
     ]
    ]
@@ -162,7 +185,7 @@
    "vistas": 26123,
    "likes": 485,
    "comentarios": null,
-   "veces": 2.02,
+   "veces": 2.09,
    "formato": "C",
    "serie": [
     [
@@ -171,6 +194,10 @@
     ],
     [
      "2026-12-31T10:00+00:00",
+     26123
+    ],
+    [
+     "2026-12-31T10:02+00:00",
      26123
     ]
    ]
@@ -191,56 +218,56 @@
      25453
     ],
     [
-     "2026-12-31T10:00+00:00",
+     "2026-12-31T10:02+00:00",
      25456
     ]
    ]
   }
  ],
  "nicho": {
-  "medido": "2026-12-31T05:20+00:00",
+  "medido": "2026-12-31T10:02+00:00",
   "canales": 42,
-  "videos": 2081
+  "videos": 2087
  },
  "formatos": {
   "O": {
-   "efecto": -0.004,
-   "explota": 0.118,
-   "videos": 600,
+   "efecto": 0.006,
+   "explota": 0.128,
+   "videos": 618,
    "canales": 38,
-   "mediana": 760616
+   "mediana": 751623
   },
   "C": {
-   "efecto": 0.218,
-   "explota": 0.263,
-   "videos": 95,
-   "canales": 23,
-   "mediana": 1188669
+   "efecto": 0.169,
+   "explota": 0.268,
+   "videos": 97,
+   "canales": 24,
+   "mediana": 1161687
   },
   "B": {
-   "efecto": 0.145,
-   "explota": 0.193,
-   "videos": 181,
+   "efecto": 0.166,
+   "explota": 0.214,
+   "videos": 192,
    "canales": 30,
-   "mediana": 970078
+   "mediana": 964582
   },
   "E": {
-   "efecto": 0.258,
-   "explota": 0.227,
-   "videos": 110,
+   "efecto": 0.235,
+   "explota": 0.248,
+   "videos": 113,
    "canales": 18,
-   "mediana": 51561
+   "mediana": 52954
   },
   "A": {
-   "efecto": -0.055,
-   "explota": 0.099,
-   "videos": 101,
+   "efecto": -0.049,
+   "explota": 0.106,
+   "videos": 104,
    "canales": 18,
-   "mediana": 2436575
+   "mediana": 2467632
   },
   "D": {
-   "efecto": 0.216,
-   "explota": 0.125,
+   "efecto": 0.224,
+   "explota": 0.156,
    "videos": 32,
    "canales": 17,
    "mediana": 1010485
@@ -252,10 +279,10 @@
    "titulo": "Un millón de personas fingimos ser un bebé",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
-   "vistas": 11925608,
-   "dias": 6.5,
+   "vistas": 12013688,
+   "dias": 6.7,
    "dura": 120,
-   "veces": 446.4,
+   "veces": 442.5,
    "formato": "D",
    "mecanismo": "todos_menos_yo"
   },
@@ -265,9 +292,9 @@
    "canal": "Zeki Blox",
    "cid": "UCoqlECDNQxpHHIL_CPMpFHA",
    "vistas": 9573988,
-   "dias": 11.3,
+   "dias": 11.5,
    "dura": 87,
-   "veces": 339.4,
+   "veces": 340.7,
    "formato": "E",
    "mecanismo": "pago_por_accion"
   },
@@ -276,8 +303,8 @@
    "titulo": "Un millón de personas fingimos ser una sola novia",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
-   "vistas": 3918314,
-   "dias": 3.5,
+   "vistas": 3938059,
+   "dias": 3.7,
    "dura": 141,
    "veces": 200.0,
    "formato": "D",
@@ -288,10 +315,10 @@
    "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
    "canal": "StefanyBlox",
    "cid": "UCAIA4hApZyK540jKInVwkTQ",
-   "vistas": 1378171,
-   "dias": 3.2,
+   "vistas": 1381119,
+   "dias": 3.4,
    "dura": 113,
-   "veces": 75.5,
+   "veces": 75.7,
    "formato": "E",
    "mecanismo": "prohibido"
   },
@@ -300,10 +327,10 @@
    "titulo": "Mi Abuelo Le Dejó TODO a Su GATO 🐱💀",
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
-   "vistas": 7655793,
-   "dias": 3.4,
+   "vistas": 7715554,
+   "dias": 3.6,
    "dura": 111,
-   "veces": 31.8,
+   "veces": 31.9,
    "formato": "B",
    "mecanismo": "abandono"
   },
@@ -312,22 +339,10 @@
    "titulo": "¡¡¡SI ESTE AUTOBÚS SE PARA, MORIMOS TODOS!!! 🚌🧟 #roblox",
    "canal": "En Este Pueblo",
    "cid": "UCIHhFcvn1XksAQlcvBSNe5Q",
-   "vistas": 3418809,
-   "dias": 11.4,
+   "vistas": 3418896,
+   "dias": 11.6,
    "dura": 123,
-   "veces": 42.1,
-   "formato": "O",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "kj3RHvxbawc",
-   "titulo": "Le reventamos los granos a un gigante",
-   "canal": "Soña Blox",
-   "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
-   "vistas": 1380755,
-   "dias": 4.5,
-   "dura": 110,
-   "veces": 61.5,
+   "veces": 42.3,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -336,12 +351,24 @@
    "titulo": "A Los DIEZ AÑOS Eliges A Tu PADRE O A Tu MADRE… Y Al Otro LO OLVIDAS 💔",
    "canal": "Gufy Green",
    "cid": "UCy6SjqTZH0ow-7PCiEap5mg",
-   "vistas": 4634101,
-   "dias": 1.3,
+   "vistas": 4706896,
+   "dias": 1.5,
    "dura": 118,
-   "veces": 31.0,
+   "veces": 33.4,
    "formato": "B",
    "mecanismo": "espera_eterna"
+  },
+  {
+   "id": "kj3RHvxbawc",
+   "titulo": "Le reventamos los granos a un gigante",
+   "canal": "Soña Blox",
+   "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "vistas": 1385207,
+   "dias": 4.7,
+   "dura": 110,
+   "veces": 60.2,
+   "formato": "O",
+   "mecanismo": "otro"
   },
   {
    "id": "tEuKmCggGWk",
@@ -349,9 +376,9 @@
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
    "vistas": 8515601,
-   "dias": 6.7,
+   "dias": 6.9,
    "dura": 103,
-   "veces": 22.7,
+   "veces": 22.3,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -361,9 +388,9 @@
    "canal": "Noby05",
    "cid": "UCbBfVt8dSGhFR5V43X6mKfw",
    "vistas": 3091616,
-   "dias": 12.6,
+   "dias": 12.8,
    "dura": 171,
-   "veces": 33.2,
+   "veces": 33.4,
    "formato": "B",
    "mecanismo": "espera_eterna"
   },
@@ -373,9 +400,9 @@
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
    "vistas": 7194364,
-   "dias": 6.5,
+   "dias": 6.7,
    "dura": 94,
-   "veces": 21.5,
+   "veces": 21.1,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -384,10 +411,10 @@
    "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
    "canal": "Checalita",
    "cid": "UCk0sD7G5OBgr-f_dq2whllg",
-   "vistas": 2550206,
-   "dias": 7.1,
+   "vistas": 2551547,
+   "dias": 7.3,
    "dura": 93,
-   "veces": 34.6,
+   "veces": 34.1,
    "formato": "E",
    "mecanismo": "todos_menos_yo"
   }
@@ -395,61 +422,61 @@
  "aprendizaje": {
   "formatos": {
    "A": {
-    "efecto": -0.055,
+    "efecto": -0.049,
     "duda": 0.8,
     "propios": 0
    },
    "B": {
-    "efecto": -0.151,
+    "efecto": -0.133,
     "duda": 0.716,
     "propios": 1
    },
    "C": {
-    "efecto": 0.175,
+    "efecto": 0.157,
     "duda": 0.605,
     "propios": 3
    },
    "D": {
-    "efecto": 0.216,
+    "efecto": 0.224,
     "duda": 0.8,
     "propios": 0
    },
    "E": {
-    "efecto": 0.258,
+    "efecto": 0.235,
     "duda": 0.8,
     "propios": 0
    }
   },
   "duraciones": {
    "60 a 90 s": {
-    "efecto": -0.022,
+    "efecto": 0.005,
     "duda": 0.8,
     "propios": 0
    },
    "90 a 110 s": {
-    "efecto": -0.197,
+    "efecto": -0.204,
     "duda": 0.653,
     "propios": 2
    },
    "110 a 125 s": {
-    "efecto": 0.551,
+    "efecto": 0.582,
     "duda": 0.653,
     "propios": 2
    }
   },
   "horas": {
    "12:00": {
-    "efecto": 0.136,
+    "efecto": 0.135,
     "duda": 0.716,
     "propios": 1
    },
    "17:00": {
-    "efecto": -0.269,
+    "efecto": -0.263,
     "duda": 0.716,
     "propios": 1
    },
    "21:00": {
-    "efecto": -0.053,
+    "efecto": -0.044,
     "duda": 0.653,
     "propios": 2
    }
@@ -464,11 +491,11 @@
   "acierto_propio": null,
   "confianza": 0.024,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.02 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 2.09 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 23245
+  "normal": 23319
  },
  "ideas": {
   "libres": 0,
