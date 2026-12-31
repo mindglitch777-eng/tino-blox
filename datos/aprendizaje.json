@@ -1,7 +1,7 @@
 {
- "hecho": "2026-12-31T10:04+00:00",
+ "hecho": "2026-12-31T10:07+00:00",
  "modelo_de": "2026-12-31",
- "normal": 23315,
+ "normal": 23311,
  "formatos": {
   "A": {
    "efecto": -0.049,
@@ -14,7 +14,7 @@
    "propios": 1
   },
   "C": {
-   "efecto": 0.157,
+   "efecto": 0.158,
    "duda": 0.605,
    "propios": 3
   },
@@ -83,13 +83,13 @@
    "vistas": 25456,
    "likes": 359,
    "dias": 4.7,
-   "maduras": 37271,
+   "maduras": 37260,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 1.6,
-   "y": 0.6767957003596453
+   "y": 0.6766000575041972
   },
   {
    "id": "DwT5H4N92Ks",
@@ -98,28 +98,28 @@
    "vistas": 26123,
    "likes": 485,
    "dias": 3.2,
-   "maduras": 48824,
+   "maduras": 48806,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
    "veces": 2.09,
-   "y": 1.0663345609760682
+   "y": 1.0660197014971393
   },
   {
    "id": "pUr0lxMBUqg",
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
-   "vistas": 4792,
+   "vistas": 4794,
    "likes": 77,
    "dias": 2.6,
-   "maduras": 9359,
+   "maduras": 9362,
    "formato": "C",
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
    "veces": 0.4,
-   "y": -1.3168345352830064
+   "y": -1.3160556745452854
   },
   {
    "id": "TSkNJGfE--M",
@@ -128,13 +128,13 @@
    "vistas": 4724,
    "likes": 87,
    "dias": 2.3,
-   "maduras": 9284,
+   "maduras": 9283,
    "formato": "B",
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.4,
-   "y": -1.3284578040772757
+   "y": -1.3282813113536904
   }
  ],
  "lecciones": [

@@ -1,13 +1,18 @@
 {
- "hecho": "2026-12-31T10:04+00:00",
- "libres": 0,
+ "hecho": "2026-12-31T10:07+00:00",
+ "libres": 43,
  "stock": {
-  "A": 0,
-  "B": 0,
-  "C": 0,
-  "D": 0
+  "A": 10,
+  "B": 12,
+  "C": 10,
+  "D": 11
  },
- "descartadas": [],
+ "descartadas": [
+  {
+   "titulo": "Me Pagan 100 Dólares Por Cada \"GRACIAS\"... Y Mi Pueblo Se Volvió Insoportable",
+   "motivo": "ya existe en otro canal: EN ESTE PUEBLO, TE PAGAN 100 DÓLARES POR CADA SALTO!!! 🤑"
+  }
+ ],
  "cupo": {
   "A": 5,
   "B": 4,
@@ -15,5 +20,216 @@
   "D": 6
  },
  "semana": "2027-01-10",
- "plan": []
+ "plan": [
+  {
+   "sale": "2027-01-10 12:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
+   "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
+   "pista": "el botón del piso que no existe",
+   "mecanismo": "prohibido",
+   "puntos": 0.151,
+   "novedad": 0.74
+  },
+  {
+   "sale": "2027-01-10 17:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
+   "escala": "noche en el salón, tribu, la campana se ofende",
+   "pista": "el papelito que ella intentaba mostrar",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.295,
+   "novedad": 0.85
+  },
+  {
+   "sale": "2027-01-10 21:00",
+   "formato": "D",
+   "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
+   "escala": "cuotas, abogado chanchito, embargo de juguetes",
+   "pista": "la moneda pegada con chicle",
+   "mecanismo": "pago_por_accion",
+   "puntos": 0.142,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-11 12:00",
+   "formato": "C",
+   "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
+   "escala": "el tránsito, pizarrón en un camión, gradúan a un semáforo",
+   "pista": "la llave era el llavero de la maestra",
+   "mecanismo": "otro",
+   "puntos": -0.012,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-11 17:00",
+   "formato": "D",
+   "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
+   "escala": "cosquillas legales, payasos, un burro con sombrero",
+   "pista": "el señor nunca se había reído",
+   "mecanismo": "otro",
+   "puntos": 0.027,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-11 21:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
+   "escala": "entrenador, porras, relevos, cena en el salón",
+   "pista": "la tortuga ya había entregado",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.214,
+   "novedad": 0.79
+  },
+  {
+   "sale": "2027-01-12 12:00",
+   "formato": "D",
+   "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
+   "escala": "contador, zapatos, impuesto al paso",
+   "pista": "los pasos dormido de su hermano",
+   "mecanismo": "pago_por_accion",
+   "puntos": 0.135,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-12 17:00",
+   "formato": "C",
+   "titulo": "Me Tocó Cuidar El HÁMSTER Del Salón... Y Volvió Con Título",
+   "escala": "le enseña matemática, corrige exámenes, da clases",
+   "pista": "la jaula estaba abierta desde el viernes",
+   "mecanismo": "otro",
+   "puntos": -0.018,
+   "novedad": 0.85
+  },
+  {
+   "sale": "2027-01-12 21:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Me Dijo \"Luego Te Escribo\"... Y Llevo CUATRO Años Mirando El Celular",
+   "escala": "se casa el hermano, cambia la moneda, el celular pasa a ser antigüedad",
+   "pista": "el celular estuvo siempre en modo avión",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.052,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-13 12:00",
+   "formato": "B",
+   "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
+   "escala": "secretos de cada piso, el edificio cree que hay un espía",
+   "pista": "los vecinos también escuchaban",
+   "mecanismo": "otro",
+   "puntos": -0.293,
+   "novedad": 0.87
+  },
+  {
+   "sale": "2027-01-13 17:00",
+   "formato": "D",
+   "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
+   "escala": "cumpleaños, retrato de la abuela, juicio",
+   "pista": "el billete falso del comienzo",
+   "mecanismo": "pago_por_accion",
+   "puntos": 0.024,
+   "novedad": 0.77
+  },
+  {
+   "sale": "2027-01-13 21:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Olvida Mi Nombre Cada MARTES... Y Hoy Es Lunes",
+   "escala": "carteles, camisetas, un avión con el nombre; los demás también lo olvidan",
+   "pista": "ella lo tenía escrito en la mano desde el primer día",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.303,
+   "novedad": 0.85
+  },
+  {
+   "sale": "2027-01-14 12:00",
+   "formato": "B",
+   "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
+   "escala": "la historia avanza un minuto por año",
+   "pista": "el dato del principio que resuelve todo",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.011,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-14 17:00",
+   "formato": "D",
+   "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
+   "escala": "muebles, techos, carritos, el aspirador es rival",
+   "pista": "los calcetines con suela del contrato",
+   "mecanismo": "otro",
+   "puntos": 0.015,
+   "novedad": 0.83
+  },
+  {
+   "sale": "2027-01-14 21:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
+   "escala": "expertos, un museo, la carita aparece en la moneda",
+   "pista": "la caída del lápiz que la dibujó",
+   "mecanismo": "otro",
+   "puntos": -0.132,
+   "novedad": 0.76
+  },
+  {
+   "sale": "2027-01-15 12:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Solo Habla Con Gente Que LLORA... Y Me Quedé Sin Lágrimas",
+   "escala": "cebollas, películas tristes, un grifo escondido; cada truco dura menos",
+   "pista": "la cebolla que guardó en el bolsillo el primer día",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.311,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-15 17:00",
+   "formato": "B",
+   "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
+   "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
+   "pista": "la única vez que no la escuchó",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": -0.013,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-15 21:00",
+   "formato": "A",
+   "titulo": "Practiqué Con Un ESPEJO Lo Que Le Diría A Mi Crush... Y El Espejo Me Corrigió",
+   "escala": "el espejo cobra, exige, termina yendo él",
+   "pista": "el espejo no reflejaba la camisa correcta",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.328,
+   "novedad": 0.83
+  },
+  {
+   "sale": "2027-01-16 12:00",
+   "formato": "C",
+   "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
+   "escala": "uniforme, simulador, pasajeros, tormenta",
+   "pista": "el lápiz prestado del primer minuto",
+   "mecanismo": "otro",
+   "puntos": -0.203,
+   "novedad": 0.7
+  },
+  {
+   "sale": "2027-01-16 17:00",
+   "formato": "B",
+   "titulo": "Mi Familia Dijo \"Un Juego De Mesa Y A Dormir\"... Y Llevamos TRES Inviernos",
+   "escala": "alianzas, banco con intereses reales, abogados",
+   "pista": "la ficha que faltaba la tenía el bebé",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": -0.043,
+   "novedad": 0.82
+  },
+  {
+   "sale": "2027-01-16 21:00",
+   "formato": "D",
+   "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
+   "escala": "ventiladores, cebollas, apuestas de la ciudad",
+   "pista": "el que tenía ojos pintados en los lentes",
+   "mecanismo": "otro",
+   "puntos": 0.015,
+   "novedad": 0.83
+  }
+ ]
 }

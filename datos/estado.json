@@ -1,11 +1,11 @@
 {
- "hecho": "2026-12-31T10:04+00:00",
+ "hecho": "2026-12-31T10:07+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
    "resumen": "5 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,8 +15,8 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
    "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
@@ -24,8 +24,8 @@
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -33,8 +33,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
    "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
    "bien": true,
    "error": null,
@@ -42,8 +42,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
    "resumen": "aprendió de 4 videos nuestros; confianza en su predictor de títulos: 2%",
    "bien": true,
    "error": null,
@@ -51,35 +51,35 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
-   "resumen": "0 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
+   "resumen": "43 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
    "bien": true,
    "error": null,
    "notas": []
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
-   "resumen": "0 partituras de 115 segundos, unas 0 palabras cada una",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
+   "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
    "notas": []
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:04+00:00",
-   "intento": "2026-12-31T10:04+00:00",
-   "resumen": "1 cosas para mirar",
+   "ultimo_ok": "2026-12-31T10:07+00:00",
+   "intento": "2026-12-31T10:07+00:00",
+   "resumen": "todo en orden",
    "bien": true,
    "error": null,
    "notas": []
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T10:02+00:00",
-   "intento": "2026-12-31T10:02+00:00",
+   "ultimo_ok": "2026-12-31T10:04+00:00",
+   "intento": "2026-12-31T10:04+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -87,7 +87,7 @@
   }
  },
  "pruebas": {
-  "hecho": "2026-12-31T10:04+00:00",
+  "hecho": "2026-12-31T10:07+00:00",
   "pasaron": 68,
   "fallaron": 0
  },
@@ -126,6 +126,10 @@
     [
      "2026-12-31T10:04+00:00",
      1537
+    ],
+    [
+     "2026-12-31T10:07+00:00",
+     1537
     ]
    ]
   },
@@ -155,6 +159,10 @@
     [
      "2026-12-31T10:04+00:00",
      4724
+    ],
+    [
+     "2026-12-31T10:07+00:00",
+     4724
     ]
    ]
   },
@@ -163,7 +171,7 @@
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
    "dura": 107,
-   "vistas": 4792,
+   "vistas": 4794,
    "likes": 77,
    "comentarios": null,
    "veces": 0.4,
@@ -184,6 +192,10 @@
     [
      "2026-12-31T10:04+00:00",
      4792
+    ],
+    [
+     "2026-12-31T10:07+00:00",
+     4794
     ]
    ]
   },
@@ -213,6 +225,10 @@
     [
      "2026-12-31T10:04+00:00",
      26123
+    ],
+    [
+     "2026-12-31T10:07+00:00",
+     26123
     ]
    ]
   },
@@ -232,7 +248,7 @@
      25453
     ],
     [
-     "2026-12-31T10:04+00:00",
+     "2026-12-31T10:07+00:00",
      25456
     ]
    ]
@@ -446,7 +462,7 @@
     "propios": 1
    },
    "C": {
-    "efecto": 0.157,
+    "efecto": 0.158,
     "duda": 0.605,
     "propios": 3
    },
@@ -509,15 +525,15 @@
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 23315
+  "normal": 23311
  },
  "ideas": {
-  "libres": 0,
+  "libres": 43,
   "stock": {
-   "A": 0,
-   "B": 0,
-   "C": 0,
-   "D": 0
+   "A": 10,
+   "B": 12,
+   "C": 10,
+   "D": 11
   },
   "cupo": {
    "A": 5,
@@ -526,15 +542,340 @@
    "D": 6
   },
   "semana": "2027-01-10",
-  "descartadas": 0
+  "descartadas": 1
  },
- "plan": [],
- "partitura": null,
- "alertas": [
+ "plan": [
   {
-   "nivel": "aviso",
-   "texto": "Quedan 0 premisas sin usar.",
-   "accion": "Claude suma premisas nuevas en la corrida del viernes."
+   "sale": "2027-01-10 12:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
+   "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
+   "pista": "el botón del piso que no existe",
+   "mecanismo": "prohibido",
+   "puntos": 0.151,
+   "novedad": 0.74
+  },
+  {
+   "sale": "2027-01-10 17:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
+   "escala": "noche en el salón, tribu, la campana se ofende",
+   "pista": "el papelito que ella intentaba mostrar",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.295,
+   "novedad": 0.85
+  },
+  {
+   "sale": "2027-01-10 21:00",
+   "formato": "D",
+   "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
+   "escala": "cuotas, abogado chanchito, embargo de juguetes",
+   "pista": "la moneda pegada con chicle",
+   "mecanismo": "pago_por_accion",
+   "puntos": 0.142,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-11 12:00",
+   "formato": "C",
+   "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
+   "escala": "el tránsito, pizarrón en un camión, gradúan a un semáforo",
+   "pista": "la llave era el llavero de la maestra",
+   "mecanismo": "otro",
+   "puntos": -0.012,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-11 17:00",
+   "formato": "D",
+   "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
+   "escala": "cosquillas legales, payasos, un burro con sombrero",
+   "pista": "el señor nunca se había reído",
+   "mecanismo": "otro",
+   "puntos": 0.027,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-11 21:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
+   "escala": "entrenador, porras, relevos, cena en el salón",
+   "pista": "la tortuga ya había entregado",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.214,
+   "novedad": 0.79
+  },
+  {
+   "sale": "2027-01-12 12:00",
+   "formato": "D",
+   "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
+   "escala": "contador, zapatos, impuesto al paso",
+   "pista": "los pasos dormido de su hermano",
+   "mecanismo": "pago_por_accion",
+   "puntos": 0.135,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-12 17:00",
+   "formato": "C",
+   "titulo": "Me Tocó Cuidar El HÁMSTER Del Salón... Y Volvió Con Título",
+   "escala": "le enseña matemática, corrige exámenes, da clases",
+   "pista": "la jaula estaba abierta desde el viernes",
+   "mecanismo": "otro",
+   "puntos": -0.018,
+   "novedad": 0.85
+  },
+  {
+   "sale": "2027-01-12 21:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Me Dijo \"Luego Te Escribo\"... Y Llevo CUATRO Años Mirando El Celular",
+   "escala": "se casa el hermano, cambia la moneda, el celular pasa a ser antigüedad",
+   "pista": "el celular estuvo siempre en modo avión",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.052,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-13 12:00",
+   "formato": "B",
+   "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
+   "escala": "secretos de cada piso, el edificio cree que hay un espía",
+   "pista": "los vecinos también escuchaban",
+   "mecanismo": "otro",
+   "puntos": -0.293,
+   "novedad": 0.87
+  },
+  {
+   "sale": "2027-01-13 17:00",
+   "formato": "D",
+   "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
+   "escala": "cumpleaños, retrato de la abuela, juicio",
+   "pista": "el billete falso del comienzo",
+   "mecanismo": "pago_por_accion",
+   "puntos": 0.024,
+   "novedad": 0.77
+  },
+  {
+   "sale": "2027-01-13 21:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Olvida Mi Nombre Cada MARTES... Y Hoy Es Lunes",
+   "escala": "carteles, camisetas, un avión con el nombre; los demás también lo olvidan",
+   "pista": "ella lo tenía escrito en la mano desde el primer día",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.303,
+   "novedad": 0.85
+  },
+  {
+   "sale": "2027-01-14 12:00",
+   "formato": "B",
+   "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
+   "escala": "la historia avanza un minuto por año",
+   "pista": "el dato del principio que resuelve todo",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.011,
+   "novedad": 0.86
+  },
+  {
+   "sale": "2027-01-14 17:00",
+   "formato": "D",
+   "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
+   "escala": "muebles, techos, carritos, el aspirador es rival",
+   "pista": "los calcetines con suela del contrato",
+   "mecanismo": "otro",
+   "puntos": 0.015,
+   "novedad": 0.83
+  },
+  {
+   "sale": "2027-01-14 21:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
+   "escala": "expertos, un museo, la carita aparece en la moneda",
+   "pista": "la caída del lápiz que la dibujó",
+   "mecanismo": "otro",
+   "puntos": -0.132,
+   "novedad": 0.76
+  },
+  {
+   "sale": "2027-01-15 12:00",
+   "formato": "A",
+   "titulo": "Mi CRUSH Solo Habla Con Gente Que LLORA... Y Me Quedé Sin Lágrimas",
+   "escala": "cebollas, películas tristes, un grifo escondido; cada truco dura menos",
+   "pista": "la cebolla que guardó en el bolsillo el primer día",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.311,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-15 17:00",
+   "formato": "B",
+   "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
+   "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
+   "pista": "la única vez que no la escuchó",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": -0.013,
+   "novedad": 0.84
+  },
+  {
+   "sale": "2027-01-15 21:00",
+   "formato": "A",
+   "titulo": "Practiqué Con Un ESPEJO Lo Que Le Diría A Mi Crush... Y El Espejo Me Corrigió",
+   "escala": "el espejo cobra, exige, termina yendo él",
+   "pista": "el espejo no reflejaba la camisa correcta",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.328,
+   "novedad": 0.83
+  },
+  {
+   "sale": "2027-01-16 12:00",
+   "formato": "C",
+   "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
+   "escala": "uniforme, simulador, pasajeros, tormenta",
+   "pista": "el lápiz prestado del primer minuto",
+   "mecanismo": "otro",
+   "puntos": -0.203,
+   "novedad": 0.7
+  },
+  {
+   "sale": "2027-01-16 17:00",
+   "formato": "B",
+   "titulo": "Mi Familia Dijo \"Un Juego De Mesa Y A Dormir\"... Y Llevamos TRES Inviernos",
+   "escala": "alianzas, banco con intereses reales, abogados",
+   "pista": "la ficha que faltaba la tenía el bebé",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": -0.043,
+   "novedad": 0.82
+  },
+  {
+   "sale": "2027-01-16 21:00",
+   "formato": "D",
+   "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
+   "escala": "ventiladores, cebollas, apuestas de la ciudad",
+   "pista": "el que tenía ojos pintados en los lentes",
+   "mecanismo": "otro",
+   "puntos": 0.015,
+   "novedad": 0.83
   }
- ]
+ ],
+ "partitura": {
+  "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
+  "formato": "A",
+  "sale": "2027-01-10 12:00",
+  "segundos": 115,
+  "palabras": 383,
+  "escenas": 33,
+  "partes": [
+   {
+    "parte": "Gancho",
+    "escenas": "1",
+    "desde": 0.0,
+    "hasta": 3.5,
+    "palabras": 12,
+    "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+   },
+   {
+    "parte": "Regla",
+    "escenas": "2 a 3",
+    "desde": 3.5,
+    "hasta": 10.5,
+    "palabras": 23,
+    "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+   },
+   {
+    "parte": "Pista",
+    "escenas": "4",
+    "desde": 10.5,
+    "hasta": 13.9,
+    "palabras": 12,
+    "que": "Mostrar al pasar, como un chiste: el botón del piso que no existe. No explicar que importa."
+   },
+   {
+    "parte": "Primera vuelta",
+    "escenas": "5 a 7",
+    "desde": 13.9,
+    "hasta": 24.4,
+    "palabras": 35,
+    "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+   },
+   {
+    "parte": "Segunda vuelta",
+    "escenas": "8 a 11",
+    "desde": 24.4,
+    "hasta": 38.3,
+    "palabras": 46,
+    "que": "Sube el absurdo: citas de nueve segundos. Entra un segundo personaje que se lo toma en serio."
+   },
+   {
+    "parte": "Tercera vuelta",
+    "escenas": "12 a 15",
+    "desde": 38.3,
+    "hasta": 52.3,
+    "palabras": 46,
+    "que": "Sube otra vez: muebles adentro. Un número concreto y ridículo."
+   },
+   {
+    "parte": "Se va de las manos",
+    "escenas": "16 a 19",
+    "desde": 52.3,
+    "hasta": 66.2,
+    "palabras": 46,
+    "que": "Ya se enteró todo el mundo: boda de su maestra adentro. Repetir el estribillo con un cambio."
+   },
+   {
+    "parte": "Todo perdido",
+    "escenas": "20 a 22",
+    "desde": 66.2,
+    "hasta": 76.7,
+    "palabras": 35,
+    "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+   },
+   {
+    "parte": "Se acuerda",
+    "escenas": "23 a 24",
+    "desde": 76.7,
+    "hasta": 83.6,
+    "palabras": 23,
+    "que": "Vuelve la pista: el botón del piso que no existe."
+   },
+   {
+    "parte": "Contraataque",
+    "escenas": "25 a 28",
+    "desde": 83.6,
+    "hasta": 97.6,
+    "palabras": 46,
+    "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+   },
+   {
+    "parte": "El adulto se rompe",
+    "escenas": "29 a 31",
+    "desde": 97.6,
+    "hasta": 108.0,
+    "palabras": 35,
+    "que": "Le devuelven su propia frase, palabra por palabra."
+   },
+   {
+    "parte": "Remate",
+    "escenas": "32",
+    "desde": 108.0,
+    "hasta": 111.5,
+    "palabras": 12,
+    "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+   },
+   {
+    "parte": "Cierre",
+    "escenas": "33",
+    "desde": 111.5,
+    "hasta": 115.0,
+    "palabras": 12,
+    "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+   }
+  ],
+  "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
+  "prohibido": [
+   "nombrar Roblox o marcas",
+   "despedida o saludo",
+   "explicar el chiste",
+   "dos escenas seguidas en el mismo plano"
+  ]
+ },
+ "alertas": []
 }
