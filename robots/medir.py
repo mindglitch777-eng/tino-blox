@@ -86,3 +86,19 @@ def explorar(fuentes=None, dias=10, horas=20):
     e["medido"] = ahora().isoformat(timespec="minutes")
     guardar("nuevos.json", e)
     return f"{len(e['videos'])} videos nuevos fuertes; {len(nuevos)} canales sumados a la vigilancia", motivos
+
+
+def totales(subs, vistas, videos):
+    """Carga a mano los totales del canal (salen gratis de vidIQ) cuando no hay clave de YouTube."""
+    c = leer("canal.json", {"canal": [], "videos": {}})
+    subs, vistas, videos = int(subs), int(vistas), int(videos)
+    ult = c["canal"][-1] if c["canal"] else None
+    if min(subs, vistas, videos) < 0 or ult and ult[2] and not ult[2] * .5 <= vistas <= ult[2] * 50 + 10 ** 6:
+        raise ValueError("los totales no son creíbles: no se guardan")
+    c["canal"].append([ahora().isoformat(timespec="minutes"), subs, vistas, videos])
+    guardar("canal.json", c)
+
+
+if __name__ == "__main__":
+    import sys
+    totales(*sys.argv[1:4])

@@ -441,3 +441,12 @@ def test_el_inspector_marca_donde_se_aburren():
     lento = "# Mi LLAVE\n" + "\n".join(f"{i}|N|Mi llave estaba guardada en aquel lugar de siempre y nadie la miraba nunca" for i in range(1, 31))
     assert any("pasa poco" in x for x in control.revisar(lento)[1]) and any("primeros 10 segundos" in x for x in control.revisar(lento)[1])
     assert any("presentando" in x for x in control.revisar(BUENO.replace("1|N|Mi", "1|N|Hola, mi", 1))[0])
+
+
+def test_los_totales_a_mano_se_controlan(mesa):
+    medir.totales("225", "66884", "8")
+    assert leer("canal.json")["canal"][-1][1:] == [225, 66884, 8]
+    for malo in (("225", "3", "8"), ("-1", "70000", "8"), ("x", "70000", "8")):
+        with pytest.raises(ValueError):
+            medir.totales(*malo)
+    assert leer("canal.json")["canal"][-1][1:] == [225, 66884, 8]
