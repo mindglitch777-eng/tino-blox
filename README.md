@@ -1,6 +1,6 @@
 # Tino Blox: los robots del canal
 
-Cada tres horas GitHub enciende ocho programas en orden. Si uno falla, los demás siguen con el último dato bueno.
+Varias veces por día GitHub enciende ocho programas en orden. Si uno falla, los demás siguen con el último dato bueno.
 
 | Robot | Archivo | Qué hace |
 |---|---|---|
