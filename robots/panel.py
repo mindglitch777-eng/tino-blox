@@ -21,7 +21,7 @@ def correr():
         "reparto": r.get("reparto", []), "nicho": {"medido": n.get("medido"), "canales": len(n["canales"]), "videos": len(n["videos"])},
         "formatos": r.get("formatos", {}), "outliers": r.get("outliers", [])[:12],
         "aprendizaje": {k: a.get(k) for k in ("formatos", "duraciones", "horas", "examen", "acierto_propio", "confianza", "lecciones", "normal", "diagnostico")},
-        "ideas": {k: i.get(k) for k in ("libres", "stock", "cupo", "semana", "encargos")} | {"descartadas": len(i.get("descartadas", []))},
+        "ideas": {k: i.get(k) for k in ("libres", "stock", "cupo", "semana", "encargos", "banco")} | {"descartadas": len(i.get("descartadas", []))},
         "plan": i.get("plan", []), "olas": {k: o.get(k) for k in ("olas", "mezclas", "frases", "azar_chicos", "examen", "peso")}, "retencion_de": ret["medido"],
         "partitura": (p.get("partituras") or [None])[0], "alertas": al["alertas"]})
     return "página actualizada", []

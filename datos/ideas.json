@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T22:49+00:00",
+ "hecho": "2027-01-01T23:03+00:00",
  "libres": 74,
  "stock": {
   "A": 12,
@@ -98,6 +98,273 @@
   "E": 3,
   "F": 6
  },
+ "banco": [
+  {
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Las Papas Son ANIMALES... Y Mi Mamá Adoptó Una",
+   "puntos": 1.596
+  },
+  {
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Tenemos DOS Sombras... Y Me Falta Una",
+   "puntos": 1.544
+  },
+  {
+   "formato": "C",
+   "titulo": "El Director PROHIBIÓ Cumplir Años... Y Sigo En Primer Grado Con Barba",
+   "puntos": 0.785
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
+   "puntos": 0.747
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra PROHIBIÓ Los Ruidos... Y Traje Una BANDA De Mimos",
+   "puntos": 0.731
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra PROHIBIÓ La Letra E... Y Mi Nombre Ahora Es Un Problema",
+   "puntos": 0.687
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"Silencio Y Los Dejo SALIR\"... Y Nadie Volvió A Hablar",
+   "puntos": 0.683
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"Traigan Un ADULTO\"... Y Traje Al Primero Que Vi",
+   "puntos": 0.662
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"Copien TODO\"... Y Copié A Mi Maestra",
+   "puntos": 0.636
+  },
+  {
+   "formato": "C",
+   "titulo": "El Director Dijo \"Esta Es TU Casa\"... Y Me Mudé A La Escuela",
+   "puntos": 0.549
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
+   "puntos": 0.493
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
+   "puntos": 0.447
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Familia Dijo \"Un Juego De Mesa Y A Dormir\"... Y Llevamos TRES Inviernos",
+   "puntos": 0.445
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Hermano Dijo \"MÍO\" Primero... Y Ahora Es Dueño De La Cuadra",
+   "puntos": 0.436
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Papá Dijo \"Cinco Minutos Más\"... Y Se Despertó En Otra ÉPOCA",
+   "puntos": 0.429
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Abuela Dijo Que Estoy FLACO... Y Llamó A Refuerzos",
+   "puntos": 0.409
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Mamá Dijo \"Cuando Llegue Tu PAPÁ Vas A Ver\"... Y Llevo Seis Años Esperando",
+   "puntos": 0.396
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Escuela Solo Permite UNA Pregunta Por Año... Y La Gasté En El Baño",
+   "puntos": 0.382
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo La Lluvia Cae En MONEDAS... Y Mi Mamá Prohibió El Paraguas",
+   "puntos": 0.375
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo Nadie Puede Decir ADIÓS... Y Llevo Nueve Años En Una Fiesta",
+   "puntos": 0.339
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
+   "puntos": 0.318
+  },
+  {
+   "formato": "A",
+   "titulo": "Mi CRUSH Me Dijo \"Luego Te Escribo\"... Y Llevo CUATRO Años Mirando El Celular",
+   "puntos": 0.273
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo Solo Puedes Mentir Los MARTES... Y Mi Crush Me Dijo Que Sí Un Martes",
+   "puntos": 0.267
+  },
+  {
+   "formato": "C",
+   "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
+   "puntos": 0.261
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo Está PROHIBIDO Estornudar... Y Soy Alérgico Al Alcalde",
+   "puntos": 0.243
+  },
+  {
+   "formato": "D",
+   "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
+   "puntos": 0.198
+  },
+  {
+   "formato": "D",
+   "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
+   "puntos": 0.191
+  },
+  {
+   "formato": "D",
+   "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
+   "puntos": 0.179
+  },
+  {
+   "formato": "D",
+   "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
+   "puntos": 0.171
+  },
+  {
+   "formato": "D",
+   "titulo": "Vendí Mi Primer LUGAR En El Baño... Y Ahora Soy Millonario Pero Tengo Que Ir",
+   "puntos": 0.151
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Mamá Guarda Las Bolsas Dentro De Otra BOLSA... Y Ya No Encontramos A Mi Hermano",
+   "puntos": 0.142
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Papá No Quiere Preguntar La DIRECCIÓN... Y Ya Cruzamos Dos Países",
+   "puntos": 0.136
+  },
+  {
+   "formato": "D",
+   "titulo": "Alquilé Mi SOMBRA Por Un Mes... Y No Me La Quieren Devolver",
+   "puntos": 0.129
+  },
+  {
+   "formato": "D",
+   "titulo": "Compré El SILENCIO De Mi Barrio... Y El Perro No Firmó",
+   "puntos": 0.121
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Papá Compró La Herramienta EQUIVOCADA... Y Construyó Una Casa Para Usarla",
+   "puntos": 0.117
+  },
+  {
+   "formato": "D",
+   "titulo": "Me Pagan Un Millón Si Nadie Me RECONOCE Por Un Día... Y Mi Mamá Me Está Buscando",
+   "puntos": 0.111
+  },
+  {
+   "formato": "D",
+   "titulo": "Gané Una Tienda Donde Todo Es GRATIS... Menos Salir",
+   "puntos": 0.097
+  },
+  {
+   "formato": "D",
+   "titulo": "Subasté Mi TURNO En La Fila... Y Nadie Sabe Para Qué Es La Fila",
+   "puntos": 0.06
+  },
+  {
+   "formato": "D",
+   "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
+   "puntos": 0.006
+  },
+  {
+   "formato": "B",
+   "titulo": "En Mi Casa Solo Se Puede Hablar CANTANDO... Y Hoy Vino La Policía",
+   "puntos": -0.01
+  },
+  {
+   "formato": "B",
+   "titulo": "Mi Hermana Pidió \"Una PAPITA\"... Y Perdí La Casa",
+   "puntos": -0.019
+  },
+  {
+   "formato": "B",
+   "titulo": "En Mi Casa El Último Hielo Se REPONE... Y Nadie Lo Repuso",
+   "puntos": -0.086
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo Cada Risa Cuesta UN Dólar... Y Mi Papá Cuenta Chistes Malos",
+   "puntos": -0.24
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo Solo Hay UNA Silla... Y Mi Crush Está Sentada",
+   "puntos": -0.32
+  },
+  {
+   "formato": "A",
+   "titulo": "Practiqué Con Un ESPEJO Lo Que Le Diría A Mi Crush... Y El Espejo Me Corrigió",
+   "puntos": -0.363
+  },
+  {
+   "formato": "A",
+   "titulo": "Mi CRUSH Solo Habla Con Gente Que LLORA... Y Me Quedé Sin Lágrimas",
+   "puntos": -0.371
+  },
+  {
+   "formato": "A",
+   "titulo": "Mi CRUSH Aceptó Salir... Pero Mandó A Su ABOGADO",
+   "puntos": -0.371
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo El Que Llega ÚLTIMO Es El Alcalde... Y Nadie Quiere Llegar",
+   "puntos": -0.372
+  },
+  {
+   "formato": "A",
+   "titulo": "Mi CRUSH Me Vio Caerme UNA Vez... Y Ahora Cree Que Soy Acróbata",
+   "puntos": -0.422
+  },
+  {
+   "formato": "E",
+   "titulo": "En Este Pueblo Todos Escuchan Lo Que PIENSAS... Menos Lo Que Piensa Mi Crush",
+   "puntos": -0.437
+  },
+  {
+   "formato": "A",
+   "titulo": "Mi CRUSH Olvida Mi Nombre Cada MARTES... Y Hoy Es Lunes",
+   "puntos": -0.445
+  },
+  {
+   "formato": "A",
+   "titulo": "Mi CRUSH Le Tiene Miedo A Las PUERTAS... Y Yo Vivo En Un Edificio",
+   "puntos": -0.448
+  },
+  {
+   "formato": "A",
+   "titulo": "Le Dije A Mi CRUSH Que Sé Cocinar... Y Trajo A Toda Su FAMILIA",
+   "puntos": -0.479
+  }
+ ],
  "semana": "2027-01-10",
  "plan": [
   {

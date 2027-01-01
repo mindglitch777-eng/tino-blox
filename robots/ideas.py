@@ -149,6 +149,6 @@ def correr():
     guardar("ideas.json", {"hecho": ahora().isoformat(timespec="minutes"), "libres": len(libres),
                            "stock": {f: sum(e["formato"] == f for e in libres) for f in fs},
                            "descartadas": [{"titulo": e["titulo"], "motivo": e["descartada"]} for e in ev if e["descartada"]],
-                           "encargos": encargos(libres), "cupo": cupo, "semana": dom.isoformat(), "plan": plan})
+                           "encargos": encargos(libres), "cupo": cupo, "banco": [{k: e[k] for k in ("formato", "titulo", "puntos")} for e in libres if e["titulo"] not in {p["titulo"] for p in plan}], "semana": dom.isoformat(), "plan": plan})
     return (f"{len(libres)} premisas listas; semana del {dom.day}/{dom.month} con "
             + ", ".join(f"{n} de {FORMATOS[f].lower()}" for f, n in cupo.items())), []

@@ -242,6 +242,7 @@ def test_la_semana_cerrada_pasa_a_usadas_y_no_se_repite(mesa, monkeypatch):
     aprender.correr(), ideas.correr()
     a = leer("ideas.json")
     assert len(a["plan"]) == 21 and a["semana"] == "2027-01-10"
+    assert len(a["banco"]) == a["libres"] - 21 and not {x["titulo"] for x in a["banco"]} & {x["titulo"] for x in a["plan"]}
     monkeypatch.setenv("TINO_AHORA", "2027-01-08T11:00:00+00:00")
     ideas.correr()
     assert leer("ideas.json")["plan"] == a["plan"]
