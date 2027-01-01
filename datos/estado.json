@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T20:24+00:00",
+ "hecho": "2027-01-01T20:25+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
@@ -80,8 +80,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:23+00:00",
-   "intento": "2027-01-01T20:23+00:00",
+   "ultimo_ok": "2027-01-01T20:24+00:00",
+   "intento": "2027-01-01T20:24+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -108,6 +108,12 @@
    201,
    60687,
    5
+  ],
+  [
+   "2027-01-01T20:25+00:00",
+   225,
+   66884,
+   8
   ]
  ],
  "videos": [

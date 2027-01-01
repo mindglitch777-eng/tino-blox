@@ -70,12 +70,12 @@ def evaluar():
     return sorted(sal, key=lambda x: (x["descartada"] is not None, -x["puntos"]))
 
 
-def repartir(formatos, n, piso, semilla):
+def repartir(formatos, n, piso, semilla, maximo=99):
     """Cuántos videos lleva cada formato: un piso para seguir probando y el resto por sorteo según lo aprendido."""
     fs = list(formatos)
     piso = min(piso, n // len(fs))
     cupo = {f: piso for f in fs}
-    tope = (n + 1) // 2 - 1              # nunca más de la mitad: no pueden salir dos seguidos iguales
+    tope = max(-(-n // len(fs)), min(maximo, (n + 1) // 2 - 1))      # nunca más de la mitad: no pueden salir dos seguidos iguales
     for i in range(n - piso * len(fs)):
         s = sortear(formatos, f"{semilla}-{i}")
         libre = [f for f in fs if cupo[f] < tope]
@@ -134,7 +134,7 @@ def correr():
     con = [f for f in cfg["formatos_en_uso"] if any(e["formato"] == f for e in libres)]
     fs = {f: a.get("formatos", {}).get(f, {"efecto": 0.0, "duda": .8}) for f in (con if len(con) > 1 else cfg["formatos_en_uso"])}
     horas = cfg["horarios"]
-    cupo = repartir(fs, 7 * len(horas), cfg["piso_por_formato"], dom.isoformat())
+    cupo = repartir(fs, 7 * len(horas), cfg["piso_por_formato"], dom.isoformat(), cfg.get("tope_por_formato", 99))
     cola = {f: [e for e in libres if e["formato"] == f] for f in fs}
     plan, meca = [], []
     for i, f in enumerate(ordenar(cupo, dom.isoformat())):

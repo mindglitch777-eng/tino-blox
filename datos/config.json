@@ -15,5 +15,6 @@
  "piso_por_formato": 2,
  "stock_minimo": 21,
  "umbral_parecido": 0.42,
- "primera_semana": "2027-01-10"
+ "primera_semana": "2027-01-10",
+ "tope_por_formato": 6
 }

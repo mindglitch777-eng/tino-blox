@@ -450,3 +450,9 @@ def test_los_totales_a_mano_se_controlan(mesa):
         with pytest.raises(ValueError):
             medir.totales(*malo)
     assert leer("canal.json")["canal"][-1][1:] == [225, 66884, 8]
+
+
+def test_ningun_formato_ocupa_la_semana():
+    """Aunque uno parezca imbatible, seis por semana es el máximo: pocos datos, y YouTube castiga lo repetido."""
+    f = {k: {"efecto": 3 if k == "F" else 0, "duda": .5} for k in "ABCDEF"}
+    assert all(ideas.repartir(f, 21, 2, s, 6)["F"] == 6 and sum(ideas.repartir(f, 21, 2, s, 6).values()) == 21 for s in range(40))
