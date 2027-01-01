@@ -1,6 +1,6 @@
 {
- "hecho": "2026-12-31T22:50+00:00",
- "modelo_de": "2026-12-31",
+ "hecho": "2027-01-01T03:48+00:00",
+ "modelo_de": "2027-01-01",
  "normal": 9191,
  "formatos": {
   "A": {
@@ -64,14 +64,14 @@
   }
  },
  "examen": {
-  "acierto": 0.008,
+  "acierto": 0.009,
   "explotan_elegidos": 0.155,
   "explotan_al_azar": 0.141,
   "probados": 843,
   "entrenados": 3369
  },
  "acierto_propio": null,
- "confianza": 0.024,
+ "confianza": 0.027,
  "predicciones": {
   "bPLees2RJCc": 0.175,
   "Um_I1KNzqJc": 0.535

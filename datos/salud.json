@@ -1,20 +1,20 @@
 {
  "robots": {
   "medidor": {
-   "seguidas": 0,
+   "seguidas": 1,
    "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "6 videos del canal por RSS público",
-   "bien": true,
-   "error": null,
+   "bien": false,
+   "error": "SinDatos: falta el secreto YT_API_KEY; el RSS de YouTube no respondió para ningún canal",
    "notas": [
     "falta el secreto YT_API_KEY"
    ]
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
@@ -22,8 +22,8 @@
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -31,8 +31,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
    "bien": true,
    "error": null,
@@ -40,26 +40,26 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
-   "resumen": "aprendió de 5 videos nuestros; confianza en su predictor de títulos: 2%",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
+   "resumen": "aprendió de 5 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
    "notas": []
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
-   "resumen": "43 premisas listas; semana del 10/1 con 5 de crush imposible, 4 de familia exagerada, 6 de escuela absurda, 6 de regla loca o dinero",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
+   "resumen": "viernes: el plan de la semana del 10/1 queda fijo para producirlo",
    "bien": true,
    "error": null,
    "notas": []
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "21 partituras de 117 segundos, unas 390 palabras cada una",
    "bien": true,
    "error": null,
@@ -67,8 +67,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -76,8 +76,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
