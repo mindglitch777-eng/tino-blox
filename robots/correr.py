@@ -23,8 +23,10 @@ def uno(nombre, tarea, salud):
 
 def toca(horas=2.5):
     """Las citas de GitHub llegan tarde o no llegan: se piden de más y se trabaja solo cuando hace falta."""
-    ult = leer("salud.json", {"robots": {}})["robots"].get("medidor", {}).get("intento")
-    return os.environ.get("EVENTO") != "schedule" or not ult or edad(ult) * 24 >= horas
+    d = leer("salud.json", {"robots": {}})["robots"].get("medidor", {})
+    if os.environ.get("EVENTO") != "schedule" or not d.get("intento"):
+        return True
+    return edad(d["intento"]) * 24 >= (horas if d.get("bien") else .4)      # si la última medición falló, no se espera
 
 
 def main(robots=ROBOTS):

@@ -127,14 +127,15 @@ class Feed:
     nombre = "RSS público"
     N = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015", "m": "http://search.yahoo.com/mrss/"}
 
-    def __init__(self, bajar=bajar):
-        self.bajar, self.gasto = bajar, 0
+    def __init__(self, bajar=bajar, esperas=(6, 20)):
+        self.bajar, self.esperas, self.fallos = bajar, esperas, set()
 
     def uno(self, canal):
         for q in ("playlist_id=UUSH" + canal[2:], "channel_id=" + canal):
             try:
                 x = ET.fromstring(self.bajar(RSS + q))
-            except (OSError, ET.ParseError):
+            except (OSError, ET.ParseError) as e:
+                self.fallos.add(f"error {e.code}" if isinstance(e, urllib.error.HTTPError) else type(e).__name__)
                 continue
             sal = {}
             for e in x.findall("a:entry", self.N):
@@ -150,11 +151,16 @@ class Feed:
         return None
 
     def traer(self, canales, paginas=1):
-        with ThreadPoolExecutor(4) as ex:
-            r = dict(zip(canales, ex.map(self.uno, canales)))
-        bien = {c: x for c, x in r.items() if x}
+        bien, faltan = {}, list(canales)
+        for espera in (0,) + tuple(self.esperas):      # el RSS a veces contesta 404 o 500 y al rato anda: se insiste con los que faltan
+            time.sleep(espera)
+            with ThreadPoolExecutor(4) as ex:
+                bien.update({c: x for c, x in zip(faltan, ex.map(self.uno, faltan)) if x})
+            faltan = [c for c in canales if c not in bien]
+            if not faltan:
+                break
         if not bien:
-            raise SinDatos("el RSS de YouTube no respondió para ningún canal")
+            raise SinDatos(f"el RSS de YouTube no respondió para ningún canal ({', '.join(sorted(self.fallos)) or 'vacío'})")
         return ({c: {"nombre": x[0], "subs": None, "vistas": None, "videos": None} for c, x in bien.items()},
                 {i: v for x in bien.values() for i, v in x[1].items()})
 

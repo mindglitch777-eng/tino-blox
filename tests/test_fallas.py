@@ -314,3 +314,30 @@ def test_las_citas_de_mas_no_repiten_trabajo(mesa, monkeypatch):
     monkeypatch.setenv("EVENTO", "push")
     correr.main(robots)
     assert len(n) == 3
+
+
+def test_el_rss_insiste_cuando_contesta_404(monkeypatch):
+    monkeypatch.setattr(fuentes.time, "sleep", lambda s: None)
+    n = []
+
+    def bajar(url, **k):
+        n.append(url)
+        if len(n) < 4:
+            raise http(404)
+        return (f'<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/">'
+                f'<entry><yt:videoId>a</yt:videoId><title>t</title><published>{ahora().isoformat()}</published>'
+                f'<media:group><media:community><media:statistics views="7"/></media:community></media:group></entry></feed>').encode()
+    assert fuentes.Feed(bajar).traer([CANAL])[1]["a"]["vistas"] == 7
+    with pytest.raises(fuentes.SinDatos, match="error 404"):
+        fuentes.Feed(lambda u, **k: (_ for _ in ()).throw(http(404))).traer([CANAL])
+
+
+def test_si_la_medicion_fallo_la_proxima_cita_reintenta(mesa, monkeypatch):
+    def explota():
+        raise RuntimeError("boom")
+    n = []
+    monkeypatch.setenv("EVENTO", "schedule")
+    correr.main([("medidor", explota)])
+    Tiempo(monkeypatch).mas(minutes=30)
+    correr.main([("medidor", lambda: n.append(1) or ("ok", []))])
+    assert n
