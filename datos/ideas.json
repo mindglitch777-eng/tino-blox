@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T20:30+00:00",
+ "hecho": "2027-01-01T22:49+00:00",
  "libres": 74,
  "stock": {
   "A": 12,
@@ -167,7 +167,7 @@
    "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
    "pista": "la alcancía que nadie quiso romper",
    "mecanismo": "todos_menos_yo",
-   "puntos": 0.839,
+   "puntos": 0.795,
    "novedad": 0.85,
    "porque": [
     "regla loca o dinero rinde 1,3 veces lo normal",
@@ -197,7 +197,7 @@
    "escala": "cosquillas legales, payasos, un burro con sombrero",
    "pista": "el señor nunca se había reído",
    "mecanismo": "otro",
-   "puntos": 0.247,
+   "puntos": 0.203,
    "novedad": 0.84,
    "porque": [
     "regla loca o dinero rinde 1,3 veces lo normal",
@@ -317,7 +317,7 @@
    "escala": "le enseña matemática, corrige exámenes, da clases",
    "pista": "la jaula estaba abierta desde el viernes",
    "mecanismo": "otro",
-   "puntos": 0.46,
+   "puntos": 0.447,
    "novedad": 0.86,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",
@@ -347,7 +347,7 @@
    "escala": "noche en el salón, tribu, la campana se ofende",
    "pista": "el papelito que ella intentaba mostrar",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.8,
+   "puntos": 0.787,
    "novedad": 0.85,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",
@@ -391,7 +391,7 @@
    "escala": "entrenador, porras, relevos, cena en el salón",
    "pista": "la tortuga ya había entregado",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.716,
+   "puntos": 0.703,
    "novedad": 0.79,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",
