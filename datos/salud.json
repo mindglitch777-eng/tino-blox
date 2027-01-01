@@ -2,9 +2,9 @@
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
-   "resumen": "7 videos del canal por RSS público",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
+   "resumen": "9 videos del canal por RSS público",
    "bien": true,
    "error": null,
    "notas": [
@@ -13,8 +13,8 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
    "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
@@ -22,8 +22,8 @@
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -31,26 +31,26 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
-   "resumen": "199 videos explotaron en 14 días; el formato más fuerte es regla loca o dinero",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
+   "resumen": "199 videos explotaron en 14 días; el formato más fuerte es la maestra dice un disparate",
    "bien": true,
    "error": null,
    "notas": []
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
-   "resumen": "aprendió de 5 videos nuestros; confianza en su predictor de títulos: 3%",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
+   "resumen": "aprendió de 7 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
    "notas": []
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
    "resumen": "viernes: el plan de la semana del 10/1 queda fijo para producirlo",
    "bien": true,
    "error": null,
@@ -58,8 +58,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
    "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
@@ -67,8 +67,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -76,9 +76,18 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:55+00:00",
-   "intento": "2027-01-01T10:55+00:00",
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
    "resumen": "página actualizada",
+   "bien": true,
+   "error": null,
+   "notas": []
+  },
+  "olero": {
+   "seguidas": 0,
+   "ultimo_ok": "2027-01-01T20:23+00:00",
+   "intento": "2027-01-01T20:23+00:00",
+   "resumen": "2110 videos leídos; lo que más hace explotar a canales chicos: una espera eterna (4 de 7)",
    "bien": true,
    "error": null,
    "notas": []

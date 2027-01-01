@@ -1,11 +1,12 @@
 {
- "hecho": "2027-01-01T10:55+00:00",
+ "hecho": "2027-01-01T20:23+00:00",
  "segundos": 115,
  "partituras": [
   {
    "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
    "formato": "A",
    "sale": "2027-01-10 12:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -16,7 +17,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -24,7 +26,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -32,7 +35,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el botón del piso que no existe. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: el botón del piso que no existe. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -40,7 +44,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -48,7 +53,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: citas de nueve segundos. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: citas de nueve segundos. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -56,7 +62,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: muebles adentro. Un número concreto y ridículo."
+     "que": "Sube otra vez: muebles adentro. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -64,7 +71,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: boda de su maestra adentro. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: boda de su maestra adentro. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -72,7 +80,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -80,7 +89,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el botón del piso que no existe."
+     "que": "Vuelve la pista: el botón del piso que no existe.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -88,7 +98,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -96,7 +107,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -104,7 +116,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -112,21 +125,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
    "formato": "C",
    "sale": "2027-01-10 17:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -137,7 +155,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -145,7 +164,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -153,7 +173,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el papelito que ella intentaba mostrar. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: el papelito que ella intentaba mostrar. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -161,7 +182,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -169,7 +191,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: noche en el salón. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: noche en el salón. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -177,7 +200,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: tribu. Un número concreto y ridículo."
+     "que": "Sube otra vez: tribu. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -185,7 +209,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: la campana se ofende. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: la campana se ofende. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -193,7 +218,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -201,7 +227,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el papelito que ella intentaba mostrar."
+     "que": "Vuelve la pista: el papelito que ella intentaba mostrar.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -209,7 +236,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -217,7 +245,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -225,7 +254,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -233,21 +263,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
    "formato": "D",
    "sale": "2027-01-10 21:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -258,15 +293,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -274,79 +311,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la moneda pegada con chicle. No explicar que importa."
+     "que": "Mostrar al pasar: la moneda pegada con chicle.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: cuotas. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: cuotas.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: abogado chanchito. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: abogado chanchito. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: embargo de juguetes. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: embargo de juguetes.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: la moneda pegada con chicle."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: la moneda pegada con chicle. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -354,21 +392,28 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
+   ],
+   "notas": [
+    "La plata se gana con una acción que se vea: pisar, subir, cargar. Con cosas invisibles, como decir la verdad, rindió poco."
    ],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
    "formato": "C",
    "sale": "2027-01-11 12:00",
+   "estructura": "pueblo",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -379,95 +424,107 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
-     "escenas": "2 a 3",
+     "parte": "La regla en acción",
+     "escenas": "2 a 4",
      "desde": 3.5,
-     "hasta": 10.5,
+     "hasta": 13.9,
+     "palabras": 35,
+     "que": "No explicarla: mostrar a tres vecinos viviendo con ella, uno por escena.",
+     "abierta": "¿Qué pasa si alguien no la cumple?"
+    },
+    {
+     "parte": "El castigo",
+     "escenas": "5",
+     "desde": 13.9,
+     "hasta": 17.4,
+     "palabras": 12,
+     "que": "Uno la rompe y se ve la consecuencia. Corto y gracioso.",
+     "abierta": "¿Y a Tino le va a pasar?"
+    },
+    {
+     "parte": "Lo que le duele a Tino",
+     "escenas": "6 a 7",
+     "desde": 17.4,
+     "hasta": 24.4,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Por qué esta regla es peor para él que para nadie. Acá está el corazón de la historia.",
+     "abierta": "¿Cómo va a vivir así?"
     },
     {
      "parte": "Pista",
-     "escenas": "4",
-     "desde": 10.5,
-     "hasta": 13.9,
-     "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la llave era el llavero de la maestra. No explicar que importa."
-    },
-    {
-     "parte": "Primera vuelta",
-     "escenas": "5 a 7",
-     "desde": 13.9,
-     "hasta": 24.4,
-     "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
-    },
-    {
-     "parte": "Segunda vuelta",
-     "escenas": "8 a 11",
+     "escenas": "8",
      "desde": 24.4,
-     "hasta": 38.3,
-     "palabras": 46,
-     "que": "Sube el absurdo: el tránsito. Entra un segundo personaje que se lo toma en serio."
-    },
-    {
-     "parte": "Tercera vuelta",
-     "escenas": "12 a 15",
-     "desde": 38.3,
-     "hasta": 52.3,
-     "palabras": 46,
-     "que": "Sube otra vez: pizarrón en un camión. Un número concreto y ridículo."
-    },
-    {
-     "parte": "Se va de las manos",
-     "escenas": "16 a 19",
-     "desde": 52.3,
-     "hasta": 66.2,
-     "palabras": 46,
-     "que": "Ya se enteró todo el mundo: gradúan a un semáforo. Repetir el estribillo con un cambio."
-    },
-    {
-     "parte": "Todo perdido",
-     "escenas": "20 a 22",
-     "desde": 66.2,
-     "hasta": 76.7,
-     "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
-    },
-    {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
-     "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: la llave era el llavero de la maestra."
-    },
-    {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
-     "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
-    },
-    {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
-     "hasta": 111.5,
+     "hasta": 27.9,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Mostrar al pasar: la llave era el llavero de la maestra.",
+     "abierta": "¿Encuentra un truco?"
+    },
+    {
+     "parte": "Primer truco",
+     "escenas": "9 a 12",
+     "desde": 27.9,
+     "hasta": 41.8,
+     "palabras": 46,
+     "que": "Intenta esquivarla: el tránsito. Casi le sale.",
+     "abierta": "¿Lo van a descubrir?"
+    },
+    {
+     "parte": "Todos lo copian",
+     "escenas": "13 a 16",
+     "desde": 41.8,
+     "hasta": 55.8,
+     "palabras": 46,
+     "que": "El truco se hace famoso: pizarrón en un camión. Un número concreto y ridículo.",
+     "abierta": "¿Qué puede salir mal?"
+    },
+    {
+     "parte": "El pueblo explota",
+     "escenas": "17 a 20",
+     "desde": 55.8,
+     "hasta": 69.7,
+     "palabras": 46,
+     "que": "La regla se vuelve contra todos: gradúan a un semáforo.",
+     "abierta": "¿Quién inventó esto?"
+    },
+    {
+     "parte": "Le toca elegir",
+     "escenas": "21 a 23",
+     "desde": 69.7,
+     "hasta": 80.2,
+     "palabras": 35,
+     "que": "Cumplir la regla o salvar a alguien. Un segundo de silencio.",
+     "abierta": "¿Qué elige?"
+    },
+    {
+     "parte": "La rompe",
+     "escenas": "24 a 27",
+     "desde": 80.2,
+     "hasta": 94.1,
+     "palabras": 46,
+     "que": "La rompe delante de todos usando la pista: la llave era el llavero de la maestra.",
+     "abierta": "¿Lo castigan?"
+    },
+    {
+     "parte": "La verdad",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
+     "palabras": 35,
+     "que": "Por qué existía la regla. Tiene que ser simple, tierno o ridículo.",
+     "abierta": "¿Y ahora?"
+    },
+    {
+     "parte": "Regla nueva",
+     "escenas": "31 a 32",
+     "desde": 104.5,
+     "hasta": 111.5,
+     "palabras": 23,
+     "que": "Ponen otra regla, y es peor. Tino mira a cámara.",
+     "abierta": "¿Cuál será la próxima?"
     },
     {
      "parte": "Cierre",
@@ -475,21 +532,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
    "formato": "D",
    "sale": "2027-01-11 17:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -500,7 +562,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -508,7 +571,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -516,7 +580,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el señor nunca se había reído. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: el señor nunca se había reído. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -524,7 +589,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -532,7 +598,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: cosquillas legales. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: cosquillas legales. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -540,7 +607,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: payasos. Un número concreto y ridículo."
+     "que": "Sube otra vez: payasos. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -548,7 +616,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: un burro con sombrero. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: un burro con sombrero. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -556,7 +625,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -564,7 +634,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el señor nunca se había reído."
+     "que": "Vuelve la pista: el señor nunca se había reído.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -572,7 +643,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -580,7 +652,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -588,7 +661,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -596,21 +670,28 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
+   ],
+   "notas": [
+    "La plata se gana con una acción que se vea: pisar, subir, cargar. Con cosas invisibles, como decir la verdad, rindió poco."
    ],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
    "formato": "C",
    "sale": "2027-01-11 21:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -621,7 +702,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -629,7 +711,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -637,7 +720,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la tortuga ya había entregado. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: la tortuga ya había entregado. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -645,7 +729,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -653,7 +738,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: entrenador. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: entrenador. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -661,7 +747,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: porras. Un número concreto y ridículo."
+     "que": "Sube otra vez: porras. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -669,7 +756,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: relevos, cena en el salón. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: relevos, cena en el salón. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -677,7 +765,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -685,7 +774,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: la tortuga ya había entregado."
+     "que": "Vuelve la pista: la tortuga ya había entregado.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -693,7 +783,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -701,7 +792,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -709,7 +801,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -717,21 +810,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
    "formato": "D",
    "sale": "2027-01-12 12:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -742,15 +840,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -758,79 +858,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: los pasos dormido de su hermano. No explicar que importa."
+     "que": "Mostrar al pasar: los pasos dormido de su hermano.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: contador. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: contador.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: zapatos. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: zapatos. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: impuesto al paso. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: impuesto al paso.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: los pasos dormido de su hermano."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: los pasos dormido de su hermano. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -838,21 +939,28 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
+   ],
+   "notas": [
+    "La plata se gana con una acción que se vea: pisar, subir, cargar. Con cosas invisibles, como decir la verdad, rindió poco."
    ],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Me Tocó Cuidar El HÁMSTER Del Salón... Y Volvió Con Título",
    "formato": "C",
    "sale": "2027-01-12 17:00",
+   "estructura": "pueblo",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -863,95 +971,107 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
-     "escenas": "2 a 3",
+     "parte": "La regla en acción",
+     "escenas": "2 a 4",
      "desde": 3.5,
-     "hasta": 10.5,
+     "hasta": 13.9,
+     "palabras": 35,
+     "que": "No explicarla: mostrar a tres vecinos viviendo con ella, uno por escena.",
+     "abierta": "¿Qué pasa si alguien no la cumple?"
+    },
+    {
+     "parte": "El castigo",
+     "escenas": "5",
+     "desde": 13.9,
+     "hasta": 17.4,
+     "palabras": 12,
+     "que": "Uno la rompe y se ve la consecuencia. Corto y gracioso.",
+     "abierta": "¿Y a Tino le va a pasar?"
+    },
+    {
+     "parte": "Lo que le duele a Tino",
+     "escenas": "6 a 7",
+     "desde": 17.4,
+     "hasta": 24.4,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Por qué esta regla es peor para él que para nadie. Acá está el corazón de la historia.",
+     "abierta": "¿Cómo va a vivir así?"
     },
     {
      "parte": "Pista",
-     "escenas": "4",
-     "desde": 10.5,
-     "hasta": 13.9,
-     "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la jaula estaba abierta desde el viernes. No explicar que importa."
-    },
-    {
-     "parte": "Primera vuelta",
-     "escenas": "5 a 7",
-     "desde": 13.9,
-     "hasta": 24.4,
-     "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
-    },
-    {
-     "parte": "Segunda vuelta",
-     "escenas": "8 a 11",
+     "escenas": "8",
      "desde": 24.4,
-     "hasta": 38.3,
-     "palabras": 46,
-     "que": "Sube el absurdo: le enseña matemática. Entra un segundo personaje que se lo toma en serio."
-    },
-    {
-     "parte": "Tercera vuelta",
-     "escenas": "12 a 15",
-     "desde": 38.3,
-     "hasta": 52.3,
-     "palabras": 46,
-     "que": "Sube otra vez: corrige exámenes. Un número concreto y ridículo."
-    },
-    {
-     "parte": "Se va de las manos",
-     "escenas": "16 a 19",
-     "desde": 52.3,
-     "hasta": 66.2,
-     "palabras": 46,
-     "que": "Ya se enteró todo el mundo: da clases. Repetir el estribillo con un cambio."
-    },
-    {
-     "parte": "Todo perdido",
-     "escenas": "20 a 22",
-     "desde": 66.2,
-     "hasta": 76.7,
-     "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
-    },
-    {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
-     "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: la jaula estaba abierta desde el viernes."
-    },
-    {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
-     "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
-    },
-    {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
-     "hasta": 111.5,
+     "hasta": 27.9,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Mostrar al pasar: la jaula estaba abierta desde el viernes.",
+     "abierta": "¿Encuentra un truco?"
+    },
+    {
+     "parte": "Primer truco",
+     "escenas": "9 a 12",
+     "desde": 27.9,
+     "hasta": 41.8,
+     "palabras": 46,
+     "que": "Intenta esquivarla: le enseña matemática. Casi le sale.",
+     "abierta": "¿Lo van a descubrir?"
+    },
+    {
+     "parte": "Todos lo copian",
+     "escenas": "13 a 16",
+     "desde": 41.8,
+     "hasta": 55.8,
+     "palabras": 46,
+     "que": "El truco se hace famoso: corrige exámenes. Un número concreto y ridículo.",
+     "abierta": "¿Qué puede salir mal?"
+    },
+    {
+     "parte": "El pueblo explota",
+     "escenas": "17 a 20",
+     "desde": 55.8,
+     "hasta": 69.7,
+     "palabras": 46,
+     "que": "La regla se vuelve contra todos: da clases.",
+     "abierta": "¿Quién inventó esto?"
+    },
+    {
+     "parte": "Le toca elegir",
+     "escenas": "21 a 23",
+     "desde": 69.7,
+     "hasta": 80.2,
+     "palabras": 35,
+     "que": "Cumplir la regla o salvar a alguien. Un segundo de silencio.",
+     "abierta": "¿Qué elige?"
+    },
+    {
+     "parte": "La rompe",
+     "escenas": "24 a 27",
+     "desde": 80.2,
+     "hasta": 94.1,
+     "palabras": 46,
+     "que": "La rompe delante de todos usando la pista: la jaula estaba abierta desde el viernes.",
+     "abierta": "¿Lo castigan?"
+    },
+    {
+     "parte": "La verdad",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
+     "palabras": 35,
+     "que": "Por qué existía la regla. Tiene que ser simple, tierno o ridículo.",
+     "abierta": "¿Y ahora?"
+    },
+    {
+     "parte": "Regla nueva",
+     "escenas": "31 a 32",
+     "desde": 104.5,
+     "hasta": 111.5,
+     "palabras": 23,
+     "que": "Ponen otra regla, y es peor. Tino mira a cámara.",
+     "abierta": "¿Cuál será la próxima?"
     },
     {
      "parte": "Cierre",
@@ -959,21 +1079,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi CRUSH Me Dijo \"Luego Te Escribo\"... Y Llevo CUATRO Años Mirando El Celular",
    "formato": "A",
    "sale": "2027-01-12 21:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -984,15 +1109,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -1000,79 +1127,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el celular estuvo siempre en modo avión. No explicar que importa."
+     "que": "Mostrar al pasar: el celular estuvo siempre en modo avión.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: se casa el hermano. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: se casa el hermano.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: cambia la moneda. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: cambia la moneda. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: el celular pasa a ser antigüedad. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: el celular pasa a ser antigüedad.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: el celular estuvo siempre en modo avión."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: el celular estuvo siempre en modo avión. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -1080,21 +1208,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
    "formato": "B",
    "sale": "2027-01-13 12:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1105,7 +1238,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -1113,7 +1247,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -1121,7 +1256,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: los vecinos también escuchaban. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: los vecinos también escuchaban. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -1129,7 +1265,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -1137,7 +1274,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: secretos de cada piso. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: secretos de cada piso. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -1145,7 +1283,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: el edificio cree que hay un espía. Un número concreto y ridículo."
+     "que": "Sube otra vez: el edificio cree que hay un espía. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -1153,7 +1292,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: una versión todavía más grande. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: una versión todavía más grande. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -1161,7 +1301,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -1169,7 +1310,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: los vecinos también escuchaban."
+     "que": "Vuelve la pista: los vecinos también escuchaban.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -1177,7 +1319,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -1185,7 +1328,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -1193,7 +1337,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -1201,21 +1346,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
    "formato": "D",
    "sale": "2027-01-13 17:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1226,7 +1376,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -1234,7 +1385,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -1242,7 +1394,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el billete falso del comienzo. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: el billete falso del comienzo. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -1250,7 +1403,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -1258,7 +1412,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: cumpleaños. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: cumpleaños. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -1266,7 +1421,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: retrato de la abuela. Un número concreto y ridículo."
+     "que": "Sube otra vez: retrato de la abuela. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -1274,7 +1430,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: juicio. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: juicio. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -1282,7 +1439,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -1290,7 +1448,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el billete falso del comienzo."
+     "que": "Vuelve la pista: el billete falso del comienzo.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -1298,7 +1457,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -1306,7 +1466,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -1314,7 +1475,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -1322,21 +1484,28 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
+   ],
+   "notas": [
+    "La plata se gana con una acción que se vea: pisar, subir, cargar. Con cosas invisibles, como decir la verdad, rindió poco."
    ],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi CRUSH Olvida Mi Nombre Cada MARTES... Y Hoy Es Lunes",
    "formato": "A",
    "sale": "2027-01-13 21:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1347,15 +1516,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -1363,79 +1534,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: ella lo tenía escrito en la mano desde el primer día. No explicar que importa."
+     "que": "Mostrar al pasar: ella lo tenía escrito en la mano desde el primer día.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: carteles. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: carteles.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: camisetas. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: camisetas. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: un avión con el nombre, los demás también lo olvidan. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: un avión con el nombre, los demás también lo olvidan.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: ella lo tenía escrito en la mano desde el primer día."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: ella lo tenía escrito en la mano desde el primer día. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -1443,21 +1615,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
    "formato": "B",
    "sale": "2027-01-14 12:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1468,15 +1645,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -1484,79 +1663,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el dato del principio que resuelve todo. No explicar que importa."
+     "que": "Mostrar al pasar: el dato del principio que resuelve todo.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: la historia avanza un minuto por año. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: la historia avanza un minuto por año.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: una versión todavía más grande. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: una versión todavía más grande. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: una versión todavía más grande. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: una versión todavía más grande.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: el dato del principio que resuelve todo."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: el dato del principio que resuelve todo. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -1564,21 +1744,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
    "formato": "D",
    "sale": "2027-01-14 17:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1589,7 +1774,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -1597,7 +1783,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -1605,7 +1792,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: los calcetines con suela del contrato. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: los calcetines con suela del contrato. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -1613,7 +1801,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -1621,7 +1810,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: muebles. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: muebles. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -1629,7 +1819,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: techos. Un número concreto y ridículo."
+     "que": "Sube otra vez: techos. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -1637,7 +1828,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: carritos, el aspirador es rival. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: carritos, el aspirador es rival. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -1645,7 +1837,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -1653,7 +1846,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: los calcetines con suela del contrato."
+     "que": "Vuelve la pista: los calcetines con suela del contrato.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -1661,7 +1855,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -1669,7 +1864,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -1677,7 +1873,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -1685,21 +1882,28 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
+   ],
+   "notas": [
+    "La plata se gana con una acción que se vea: pisar, subir, cargar. Con cosas invisibles, como decir la verdad, rindió poco."
    ],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
    "formato": "C",
    "sale": "2027-01-14 21:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1710,7 +1914,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -1718,7 +1923,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -1726,7 +1932,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la caída del lápiz que la dibujó. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: la caída del lápiz que la dibujó. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -1734,7 +1941,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -1742,7 +1950,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: expertos. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: expertos. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -1750,7 +1959,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: un museo. Un número concreto y ridículo."
+     "que": "Sube otra vez: un museo. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -1758,7 +1968,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: la carita aparece en la moneda. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: la carita aparece en la moneda. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -1766,7 +1977,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -1774,7 +1986,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: la caída del lápiz que la dibujó."
+     "que": "Vuelve la pista: la caída del lápiz que la dibujó.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -1782,7 +1995,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -1790,7 +2004,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -1798,7 +2013,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -1806,21 +2022,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi CRUSH Solo Habla Con Gente Que LLORA... Y Me Quedé Sin Lágrimas",
    "formato": "A",
    "sale": "2027-01-15 12:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1831,15 +2052,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -1847,79 +2070,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la cebolla que guardó en el bolsillo el primer día. No explicar que importa."
+     "que": "Mostrar al pasar: la cebolla que guardó en el bolsillo el primer día.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: cebollas. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: cebollas.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: películas tristes. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: películas tristes. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: un grifo escondido, cada truco dura menos. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: un grifo escondido, cada truco dura menos.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: la cebolla que guardó en el bolsillo el primer día."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: la cebolla que guardó en el bolsillo el primer día. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -1927,21 +2151,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
    "formato": "B",
    "sale": "2027-01-15 17:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -1952,7 +2181,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -1960,7 +2190,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -1968,7 +2199,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la única vez que no la escuchó. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: la única vez que no la escuchó. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -1976,7 +2208,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -1984,7 +2217,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: la nieve en verano. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: la nieve en verano. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -1992,7 +2226,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: las predicciones. Un número concreto y ridículo."
+     "que": "Sube otra vez: las predicciones. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -2000,7 +2235,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: la consultan gobiernos. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: la consultan gobiernos. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -2008,7 +2244,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -2016,7 +2253,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: la única vez que no la escuchó."
+     "que": "Vuelve la pista: la única vez que no la escuchó.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -2024,7 +2262,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -2032,7 +2271,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -2040,7 +2280,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -2048,21 +2289,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Practiqué Con Un ESPEJO Lo Que Le Diría A Mi Crush... Y El Espejo Me Corrigió",
    "formato": "A",
    "sale": "2027-01-15 21:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -2073,7 +2319,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -2081,7 +2328,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -2089,7 +2337,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el espejo no reflejaba la camisa correcta. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: el espejo no reflejaba la camisa correcta. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -2097,7 +2346,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -2105,7 +2355,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: el espejo cobra. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: el espejo cobra. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -2113,7 +2364,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: exige. Un número concreto y ridículo."
+     "que": "Sube otra vez: exige. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -2121,7 +2373,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: termina yendo él. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: termina yendo él. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -2129,7 +2382,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -2137,7 +2391,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el espejo no reflejaba la camisa correcta."
+     "que": "Vuelve la pista: el espejo no reflejaba la camisa correcta.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -2145,7 +2400,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -2153,7 +2409,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -2161,7 +2418,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -2169,21 +2427,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
    "formato": "C",
    "sale": "2027-01-16 12:00",
+   "estructura": "pueblo",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -2194,95 +2457,107 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
-     "escenas": "2 a 3",
+     "parte": "La regla en acción",
+     "escenas": "2 a 4",
      "desde": 3.5,
-     "hasta": 10.5,
+     "hasta": 13.9,
+     "palabras": 35,
+     "que": "No explicarla: mostrar a tres vecinos viviendo con ella, uno por escena.",
+     "abierta": "¿Qué pasa si alguien no la cumple?"
+    },
+    {
+     "parte": "El castigo",
+     "escenas": "5",
+     "desde": 13.9,
+     "hasta": 17.4,
+     "palabras": 12,
+     "que": "Uno la rompe y se ve la consecuencia. Corto y gracioso.",
+     "abierta": "¿Y a Tino le va a pasar?"
+    },
+    {
+     "parte": "Lo que le duele a Tino",
+     "escenas": "6 a 7",
+     "desde": 17.4,
+     "hasta": 24.4,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Por qué esta regla es peor para él que para nadie. Acá está el corazón de la historia.",
+     "abierta": "¿Cómo va a vivir así?"
     },
     {
      "parte": "Pista",
-     "escenas": "4",
-     "desde": 10.5,
-     "hasta": 13.9,
-     "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el lápiz prestado del primer minuto. No explicar que importa."
-    },
-    {
-     "parte": "Primera vuelta",
-     "escenas": "5 a 7",
-     "desde": 13.9,
-     "hasta": 24.4,
-     "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
-    },
-    {
-     "parte": "Segunda vuelta",
-     "escenas": "8 a 11",
+     "escenas": "8",
      "desde": 24.4,
-     "hasta": 38.3,
-     "palabras": 46,
-     "que": "Sube el absurdo: uniforme. Entra un segundo personaje que se lo toma en serio."
-    },
-    {
-     "parte": "Tercera vuelta",
-     "escenas": "12 a 15",
-     "desde": 38.3,
-     "hasta": 52.3,
-     "palabras": 46,
-     "que": "Sube otra vez: simulador. Un número concreto y ridículo."
-    },
-    {
-     "parte": "Se va de las manos",
-     "escenas": "16 a 19",
-     "desde": 52.3,
-     "hasta": 66.2,
-     "palabras": 46,
-     "que": "Ya se enteró todo el mundo: pasajeros, tormenta. Repetir el estribillo con un cambio."
-    },
-    {
-     "parte": "Todo perdido",
-     "escenas": "20 a 22",
-     "desde": 66.2,
-     "hasta": 76.7,
-     "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
-    },
-    {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
-     "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: el lápiz prestado del primer minuto."
-    },
-    {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
-     "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
-    },
-    {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
-     "hasta": 111.5,
+     "hasta": 27.9,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Mostrar al pasar: el lápiz prestado del primer minuto.",
+     "abierta": "¿Encuentra un truco?"
+    },
+    {
+     "parte": "Primer truco",
+     "escenas": "9 a 12",
+     "desde": 27.9,
+     "hasta": 41.8,
+     "palabras": 46,
+     "que": "Intenta esquivarla: uniforme. Casi le sale.",
+     "abierta": "¿Lo van a descubrir?"
+    },
+    {
+     "parte": "Todos lo copian",
+     "escenas": "13 a 16",
+     "desde": 41.8,
+     "hasta": 55.8,
+     "palabras": 46,
+     "que": "El truco se hace famoso: simulador. Un número concreto y ridículo.",
+     "abierta": "¿Qué puede salir mal?"
+    },
+    {
+     "parte": "El pueblo explota",
+     "escenas": "17 a 20",
+     "desde": 55.8,
+     "hasta": 69.7,
+     "palabras": 46,
+     "que": "La regla se vuelve contra todos: pasajeros, tormenta.",
+     "abierta": "¿Quién inventó esto?"
+    },
+    {
+     "parte": "Le toca elegir",
+     "escenas": "21 a 23",
+     "desde": 69.7,
+     "hasta": 80.2,
+     "palabras": 35,
+     "que": "Cumplir la regla o salvar a alguien. Un segundo de silencio.",
+     "abierta": "¿Qué elige?"
+    },
+    {
+     "parte": "La rompe",
+     "escenas": "24 a 27",
+     "desde": 80.2,
+     "hasta": 94.1,
+     "palabras": 46,
+     "que": "La rompe delante de todos usando la pista: el lápiz prestado del primer minuto.",
+     "abierta": "¿Lo castigan?"
+    },
+    {
+     "parte": "La verdad",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
+     "palabras": 35,
+     "que": "Por qué existía la regla. Tiene que ser simple, tierno o ridículo.",
+     "abierta": "¿Y ahora?"
+    },
+    {
+     "parte": "Regla nueva",
+     "escenas": "31 a 32",
+     "desde": 104.5,
+     "hasta": 111.5,
+     "palabras": 23,
+     "que": "Ponen otra regla, y es peor. Tino mira a cámara.",
+     "abierta": "¿Cuál será la próxima?"
     },
     {
      "parte": "Cierre",
@@ -2290,21 +2565,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "Mi Familia Dijo \"Un Juego De Mesa Y A Dormir\"... Y Llevamos TRES Inviernos",
    "formato": "B",
    "sale": "2027-01-16 17:00",
+   "estructura": "reloj",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -2315,15 +2595,17 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
-     "parte": "Regla",
+     "parte": "Empieza la cuenta",
      "escenas": "2 a 3",
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Qué se gana, qué se pierde y cuánto falta. El número queda en pantalla y no para.",
+     "abierta": "¿Llega?"
     },
     {
      "parte": "Pista",
@@ -2331,79 +2613,80 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la ficha que faltaba la tenía el bebé. No explicar que importa."
+     "que": "Mostrar al pasar: la ficha que faltaba la tenía el bebé.",
+     "abierta": "¿Por qué mostraron eso?"
     },
     {
-     "parte": "Primera vuelta",
+     "parte": "Parece fácil",
      "escenas": "5 a 7",
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "Arranca ganando. Un remate corto antes del segundo 15.",
+     "abierta": "¿Dónde está la trampa?"
     },
     {
-     "parte": "Segunda vuelta",
+     "parte": "La trampa",
      "escenas": "8 a 11",
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: alianzas. Entra un segundo personaje que se lo toma en serio."
+     "que": "La letra chica: alianzas.",
+     "abierta": "¿Abandona?"
     },
     {
-     "parte": "Tercera vuelta",
+     "parte": "Un rival",
      "escenas": "12 a 15",
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: banco con intereses reales. Un número concreto y ridículo."
+     "que": "Alguien quiere que pierda: banco con intereses reales. Casi pierde en el último instante.",
+     "abierta": "¿Quién gana?"
     },
     {
-     "parte": "Se va de las manos",
+     "parte": "Lo que cuesta",
      "escenas": "16 a 19",
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: abogados. Repetir el estribillo con un cambio."
+     "que": "Para seguir tiene que dejar algo que quiere: abogados.",
+     "abierta": "¿Vale la pena?"
     },
     {
-     "parte": "Todo perdido",
+     "parte": "Queda solo",
      "escenas": "20 a 22",
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Nadie lo acompaña. Una frase sincera, sin chiste.",
+     "abierta": "¿Para qué seguir?"
     },
     {
-     "parte": "Se acuerda",
-     "escenas": "23 a 24",
+     "parte": "Último minuto",
+     "escenas": "23 a 27",
      "desde": 76.7,
-     "hasta": 83.6,
-     "palabras": 23,
-     "que": "Vuelve la pista: la ficha que faltaba la tenía el bebé."
+     "hasta": 94.1,
+     "palabras": 58,
+     "que": "Planos cortos, frases de 3 o 4 palabras, el número baja.",
+     "abierta": "¿Llega o no?"
     },
     {
-     "parte": "Contraataque",
-     "escenas": "25 a 28",
-     "desde": 83.6,
-     "hasta": 97.6,
-     "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
-    },
-    {
-     "parte": "El adulto se rompe",
-     "escenas": "29 a 31",
-     "desde": 97.6,
-     "hasta": 108.0,
+     "parte": "La jugada",
+     "escenas": "28 a 30",
+     "desde": 94.1,
+     "hasta": 104.5,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Usa la pista: la ficha que faltaba la tenía el bebé. Gana de una forma que nadie esperaba.",
+     "abierta": "¿Eso se puede?"
     },
     {
-     "parte": "Remate",
-     "escenas": "32",
-     "desde": 108.0,
+     "parte": "El precio",
+     "escenas": "31 a 32",
+     "desde": 104.5,
      "hasta": 111.5,
-     "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "palabras": 23,
+     "que": "Le devuelven la frase del principio con otro sentido.",
+     "abierta": "¿Y el premio?"
     },
     {
      "parte": "Cierre",
@@ -2411,21 +2694,26 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
    ],
+   "notas": [],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   },
   {
    "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
    "formato": "D",
    "sale": "2027-01-16 21:00",
+   "estructura": "escalada",
    "segundos": 115,
    "palabras": 383,
    "escenas": 33,
@@ -2436,7 +2724,8 @@
      "desde": 0.0,
      "hasta": 3.5,
      "palabras": 12,
-     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 15 palabras."
+     "que": "La primera frase cuenta el problema entero, con las palabras del título, y se ve en pantalla. Máximo 14 palabras, sin presentación. Escribir tres versiones y quedarse con la que haga preguntar «¿y cómo?».",
+     "abierta": "¿Cómo puede ser?"
     },
     {
      "parte": "Regla",
@@ -2444,7 +2733,8 @@
      "desde": 3.5,
      "hasta": 10.5,
      "palabras": 23,
-     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
+     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final.",
+     "abierta": "¿Qué va a hacer Tino?"
     },
     {
      "parte": "Pista",
@@ -2452,7 +2742,8 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el que tenía ojos pintados en los lentes. No explicar que importa."
+     "que": "Mostrar al pasar, como un chiste: el que tenía ojos pintados en los lentes. No explicar que importa.",
+     "abierta": "¿Hasta dónde llega esto?"
     },
     {
      "parte": "Primera vuelta",
@@ -2460,7 +2751,8 @@
      "desde": 13.9,
      "hasta": 24.4,
      "palabras": 35,
-     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
+     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos, antes del segundo 15.",
+     "abierta": "¿Le va a salir?"
     },
     {
      "parte": "Segunda vuelta",
@@ -2468,7 +2760,8 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: ventiladores. Entra un segundo personaje que se lo toma en serio."
+     "que": "Sube el absurdo: ventiladores. Entra un segundo personaje que se lo toma en serio.",
+     "abierta": "¿Quién lo frena?"
     },
     {
      "parte": "Tercera vuelta",
@@ -2476,7 +2769,8 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: cebollas. Un número concreto y ridículo."
+     "que": "Sube otra vez: cebollas. Un número concreto y ridículo.",
+     "abierta": "¿Puede ser peor?"
     },
     {
      "parte": "Se va de las manos",
@@ -2484,7 +2778,8 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: apuestas de la ciudad. Repetir el estribillo con un cambio."
+     "que": "Ya se enteró todo el mundo: apuestas de la ciudad. Repetir el estribillo con un cambio.",
+     "abierta": "¿Cómo sale de esta?"
     },
     {
      "parte": "Todo perdido",
@@ -2492,7 +2787,8 @@
      "desde": 66.2,
      "hasta": 76.7,
      "palabras": 35,
-     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
+     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste.",
+     "abierta": "¿Se rinde?"
     },
     {
      "parte": "Se acuerda",
@@ -2500,7 +2796,8 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el que tenía ojos pintados en los lentes."
+     "que": "Vuelve la pista: el que tenía ojos pintados en los lentes.",
+     "abierta": "¿Para qué servía?"
     },
     {
      "parte": "Contraataque",
@@ -2508,7 +2805,8 @@
      "desde": 83.6,
      "hasta": 97.6,
      "palabras": 46,
-     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
+     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras.",
+     "abierta": "¿Funciona?"
     },
     {
      "parte": "El adulto se rompe",
@@ -2516,7 +2814,8 @@
      "desde": 97.6,
      "hasta": 108.0,
      "palabras": 35,
-     "que": "Le devuelven su propia frase, palabra por palabra."
+     "que": "Le devuelven su propia frase, palabra por palabra.",
+     "abierta": "¿Qué va a decir?"
     },
     {
      "parte": "Remate",
@@ -2524,7 +2823,8 @@
      "desde": 108.0,
      "hasta": 111.5,
      "palabras": 12,
-     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
+     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado.",
+     "abierta": "¿Entonces siempre fue así?"
     },
     {
      "parte": "Cierre",
@@ -2532,15 +2832,21 @@
      "desde": 111.5,
      "hasta": 115.0,
      "palabras": 12,
-     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
+     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida: la última imagen se parece a la primera para que vuelva a empezar.",
+     "abierta": ""
     }
+   ],
+   "notas": [
+    "La plata se gana con una acción que se vea: pisar, subir, cargar. Con cosas invisibles, como decir la verdad, rindió poco."
    ],
    "estribillo": "una frase de 2 a 4 palabras que vuelve 3 veces, cada vez con otro sentido",
    "prohibido": [
     "nombrar Roblox o marcas",
     "despedida o saludo",
     "explicar el chiste",
-    "dos escenas seguidas en el mismo plano"
+    "dos escenas seguidas en el mismo plano",
+    "contar algo antes del problema",
+    "más de 10 segundos sin que cambie la situación"
    ]
   }
  ]

@@ -1,7 +1,7 @@
 {
- "hecho": "2027-01-01T10:55+00:00",
+ "hecho": "2027-01-01T20:23+00:00",
  "modelo_de": "2027-01-01",
- "normal": 8963,
+ "normal": 6339,
  "formatos": {
   "A": {
    "efecto": 0.016,
@@ -9,22 +9,27 @@
    "propios": 0
   },
   "B": {
-   "efecto": 0.012,
+   "efecto": -0.047,
    "duda": 0.716,
    "propios": 1
   },
   "C": {
-   "efecto": 0.566,
-   "duda": 0.566,
-   "propios": 4
+   "efecto": 0.272,
+   "duda": 0.533,
+   "propios": 5
   },
   "D": {
-   "efecto": 0.408,
-   "duda": 0.8,
-   "propios": 0
+   "efecto": 0.326,
+   "duda": 0.716,
+   "propios": 1
   },
   "E": {
    "efecto": 0.403,
+   "duda": 0.8,
+   "propios": 0
+  },
+  "F": {
+   "efecto": 1.518,
    "duda": 0.8,
    "propios": 0
   }
@@ -36,31 +41,31 @@
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.211,
+   "efecto": 0.15,
    "duda": 0.605,
    "propios": 3
   },
   "110 a 125 s": {
-   "efecto": 0.958,
+   "efecto": 0.905,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.416,
+   "efecto": 0.401,
    "duda": 0.716,
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.019,
-   "duda": 0.716,
-   "propios": 1
+   "efecto": -0.293,
+   "duda": 0.653,
+   "propios": 2
   },
   "21:00": {
-   "efecto": 0.314,
-   "duda": 0.605,
-   "propios": 3
+   "efecto": 0.222,
+   "duda": 0.566,
+   "propios": 4
   }
  },
  "examen": {
@@ -72,10 +77,18 @@
  },
  "acierto_propio": null,
  "confianza": 0.027,
+ "diagnostico": [
+  "YouTube muestra cada video por tandas. 4 videos ya se frenaron: el que menos hizo 4.746 vistas y el que más 26.211. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
+  "Lo que tienen los 2 mejores y casi ningún otro: algo prohibido.",
+  "Los que tuvieron pocas vistas reciben casi los mismos me gusta por vista que los mejores: a quien los ve le gustan parecido, la diferencia está en a cuánta gente se los mostró YouTube.",
+  "Falta la retención de cada video para saber si la gente se va al principio o si el tema no atrae."
+ ],
  "predicciones": {
   "bPLees2RJCc": 0.175,
   "Um_I1KNzqJc": 0.535,
-  "BKymsFNfTYY": 0.402
+  "BKymsFNfTYY": 0.402,
+  "sk17q9AC9sU": 0.27,
+  "sz-loGscz_8": 0.27
  },
  "videos": [
   {
@@ -84,78 +97,166 @@
    "publicado": "2026-12-26T17:10:19Z",
    "vistas": 25465,
    "likes": 359,
-   "dias": 5.7,
-   "maduras": 37957,
+   "dias": 6.1,
+   "maduras": 25483,
+   "impulso": 7,
+   "momento": "frenado",
+   "etapa": "tope de la prueba",
+   "ingredientes": [
+    "prohibido",
+    "maestra"
+   ],
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
-   "veces": 4.23,
-   "y": 2.0822186263753886
+   "veces": 4.02,
+   "y": 2.0071369446063794,
+   "retencion": null
   },
   {
    "id": "DwT5H4N92Ks",
    "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
    "publicado": "2026-12-28T05:24:18Z",
-   "vistas": 26189,
-   "likes": 489,
-   "dias": 4.2,
-   "maduras": 44257,
+   "vistas": 26211,
+   "likes": 491,
+   "dias": 4.6,
+   "maduras": 26439,
+   "impulso": 91,
+   "momento": "frenado",
+   "etapa": "tope de la prueba",
+   "ingredientes": [
+    "prohibido",
+    "maestra",
+    "dijo"
+   ],
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 4.94,
-   "y": 2.3037701241896538
+   "veces": 4.17,
+   "y": 2.060261346649439,
+   "retencion": null
   },
   {
    "id": "pUr0lxMBUqg",
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
-   "vistas": 4850,
-   "likes": 76,
-   "dias": 3.6,
-   "maduras": 8406,
+   "vistas": 4864,
+   "likes": 77,
+   "dias": 4.0,
+   "maduras": 5033,
+   "impulso": 68,
+   "momento": "frenado",
+   "etapa": "no pasó la prueba",
+   "ingredientes": [
+    "maestra",
+    "familia",
+    "dijo"
+   ],
    "formato": "C",
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
-   "veces": 0.94,
-   "y": -0.09253701337214863
+   "veces": 0.79,
+   "y": -0.3326924012261131,
+   "retencion": null
   },
   {
    "id": "TSkNJGfE--M",
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
-   "vistas": 4742,
+   "vistas": 4746,
    "likes": 87,
-   "dias": 3.3,
-   "maduras": 8334,
+   "dias": 3.7,
+   "maduras": 4801,
+   "impulso": 22,
+   "momento": "frenado",
+   "etapa": "no pasó la prueba",
+   "ingredientes": [
+    "familia"
+   ],
    "formato": "B",
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 0.93,
-   "y": -0.10499065196937889
+   "veces": 0.76,
+   "y": -0.40081047179012885,
+   "retencion": null
   },
   {
    "id": "bPLees2RJCc",
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
-   "vistas": 3010,
-   "likes": 58,
-   "dias": 1.4,
-   "maduras": 8963,
+   "vistas": 3026,
+   "likes": 59,
+   "dias": 1.8,
+   "maduras": 6862,
+   "impulso": 1535,
+   "momento": "creciendo",
+   "etapa": "en prueba",
+   "ingredientes": [
+    "crush",
+    "maestra",
+    "familia"
+   ],
    "formato": "C",
    "mecanismo": "otro",
    "banda": "90 a 110 s",
    "hora": "21:00",
+   "veces": 1.08,
+   "y": 0.11441658495970874,
+   "retencion": null
+  },
+  {
+   "id": "Um_I1KNzqJc",
+   "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
+   "publicado": "2026-12-31T20:00:39+00:00",
+   "vistas": 1423,
+   "likes": 18,
+   "dias": 1.0,
+   "maduras": 2355,
+   "impulso": 373,
+   "momento": "creciendo",
+   "etapa": "en prueba",
+   "ingredientes": [
+    "maestra",
+    "dijo"
+   ],
+   "formato": "C",
+   "mecanismo": "al_pie_de_la_letra",
+   "banda": "menos de 60 s",
+   "hora": "17:00",
+   "veces": 0.37,
+   "y": -1.4281862964067618,
+   "retencion": null
+  },
+  {
+   "id": "BKymsFNfTYY",
+   "titulo": "Mi Hermano Me VENDIÓ Por Un Helado... Y Terminé Valiendo Un MILLÓN",
+   "publicado": "2027-01-01T00:00:14+00:00",
+   "vistas": 1198,
+   "likes": 19,
+   "dias": 0.8,
+   "maduras": 6339,
+   "impulso": null,
+   "momento": "midiendo",
+   "etapa": "en prueba",
+   "ingredientes": [
+    "dinero",
+    "familia"
+   ],
+   "formato": "D",
+   "mecanismo": "otro",
+   "banda": "menos de 60 s",
+   "hora": "21:00",
    "veces": 1.0,
-   "y": 0.0
+   "y": 0.0,
+   "retencion": null
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,94 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,17 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]

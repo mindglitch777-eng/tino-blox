@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T10:55+00:00",
+ "hecho": "2027-01-01T20:23+00:00",
  "datos_de": "2027-01-01T10:50+00:00",
  "videos": 2110,
  "canales": 42,
@@ -50,11 +50,11 @@
    "mediana": 831653
   },
   "C": {
-   "efecto": 0.058,
-   "explota": 0.282,
-   "videos": 103,
+   "efecto": 0.007,
+   "explota": 0.245,
+   "videos": 98,
    "canales": 26,
-   "mediana": 1188669
+   "mediana": 1085692
   },
   "A": {
    "efecto": 0.016,
@@ -76,6 +76,13 @@
    "videos": 117,
    "canales": 17,
    "mediana": 56555
+  },
+  "F": {
+   "efecto": 1.518,
+   "explota": 1.0,
+   "videos": 5,
+   "canales": 3,
+   "mediana": 2524960
   },
   "D": {
    "efecto": 0.408,
@@ -200,6 +207,7 @@
    "titulo": "Un millón de personas fingimos ser un bebé",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "base": 33698,
    "vistas": 12331219,
    "dias": 7.8,
    "dura": 120,
@@ -212,6 +220,7 @@
    "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
    "canal": "Zeki Blox",
    "cid": "UCoqlECDNQxpHHIL_CPMpFHA",
+   "base": 31318,
    "vistas": 9573988,
    "dias": 12.5,
    "dura": 87,
@@ -224,6 +233,7 @@
    "titulo": "Un millón de personas fingimos ser una sola novia",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "base": 33698,
    "vistas": 4080106,
    "dias": 4.7,
    "dura": 141,
@@ -236,6 +246,7 @@
    "titulo": "Una Señora Me ROBÓ Mi Silla de Ruedas 🦽💀",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 4200828,
    "dias": 0.7,
    "dura": null,
@@ -248,6 +259,7 @@
    "titulo": "Dijo que el azul no existe #roblox",
    "canal": "BlazeFinn ",
    "cid": "UCYR2QYi9kw3toQb2ENLYYsQ",
+   "base": 213942,
    "vistas": 3838280,
    "dias": 1.5,
    "dura": 93,
@@ -260,6 +272,7 @@
    "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
    "canal": "StefanyBlox",
    "cid": "UCAIA4hApZyK540jKInVwkTQ",
+   "base": 29735,
    "vistas": 1413037,
    "dias": 4.4,
    "dura": 113,
@@ -272,6 +285,7 @@
    "titulo": "Mi Abuelo Le Dejó TODO a Su GATO 🐱💀",
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
+   "base": 427173,
    "vistas": 8039340,
    "dias": 4.6,
    "dura": 111,
@@ -284,6 +298,7 @@
    "titulo": "¡¡¡SI ESTE AUTOBÚS SE PARA, MORIMOS TODOS!!! 🚌🧟 #roblox",
    "canal": "En Este Pueblo",
    "cid": "UCIHhFcvn1XksAQlcvBSNe5Q",
+   "base": 89775,
    "vistas": 3419209,
    "dias": 12.6,
    "dura": 123,
@@ -296,6 +311,7 @@
    "titulo": "Le reventamos los granos a un gigante",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "base": 33698,
    "vistas": 1414985,
    "dias": 5.7,
    "dura": 110,
@@ -308,6 +324,7 @@
    "titulo": "Mi pueblo finge ser un solo preso",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "base": 33698,
    "vistas": 879460,
    "dias": 1.6,
    "dura": 119,
@@ -320,6 +337,7 @@
    "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
    "canal": "Checalita",
    "cid": "UCk0sD7G5OBgr-f_dq2whllg",
+   "base": 73165,
    "vistas": 2557307,
    "dias": 8.3,
    "dura": 93,
@@ -332,6 +350,7 @@
    "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
    "canal": "Noby05",
    "cid": "UCbBfVt8dSGhFR5V43X6mKfw",
+   "base": 90222,
    "vistas": 3091616,
    "dias": 13.8,
    "dura": 171,
@@ -344,6 +363,7 @@
    "titulo": "Mi Tío Cachó a Su Novia con Su Mejor Amigo… y Los Casó 🛥️💀",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 8515601,
    "dias": 8.0,
    "dura": 103,
@@ -356,6 +376,7 @@
    "titulo": "Me dejó por el piloto enmascarado #roblox",
    "canal": "SnowyMax",
    "cid": "UCUO6u4zLtACSS57w3KVx-qQ",
+   "base": 253468,
    "vistas": 4506983,
    "dias": 5.5,
    "dura": 86,
@@ -368,6 +389,7 @@
    "titulo": "Mi Ángel de la Guarda Era la MUERTE 💀",
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
+   "base": 427173,
    "vistas": 7194364,
    "dias": 7.7,
    "dura": 94,
@@ -380,6 +402,7 @@
    "titulo": "En este mundo todos hacen el hus hus hus, excepto yo 🏠💨",
    "canal": "Jossy con y",
    "cid": "UCauJWjiS0VnXlhYo7sVufHA",
+   "base": 63739,
    "vistas": 2084503,
    "dias": 10.4,
    "dura": 98,
@@ -392,6 +415,7 @@
    "titulo": "Mi Maestra es la EX de Mi PAPÁ 👰💀",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 2741161,
    "dias": 0.8,
    "dura": null,
@@ -404,6 +428,7 @@
    "titulo": "SOLO PODÉS PISAR TU COLOR!!! 🟥🟦",
    "canal": "Zeki Blox",
    "cid": "UCoqlECDNQxpHHIL_CPMpFHA",
+   "base": 31318,
    "vistas": 1322318,
    "dias": 13.7,
    "dura": 64,
@@ -416,6 +441,7 @@
    "titulo": "Le salvé la vida tres veces #roblox",
    "canal": "SnowyMax",
    "cid": "UCUO6u4zLtACSS57w3KVx-qQ",
+   "base": 253468,
    "vistas": 3918063,
    "dias": 4.8,
    "dura": 81,
@@ -428,6 +454,7 @@
    "titulo": "¡DEJÉ A MI AMIGO ESCONDIDO HACE TRES AÑOS! 😱🌳 #roblox  #animacion",
    "canal": "Noby05",
    "cid": "UCbBfVt8dSGhFR5V43X6mKfw",
+   "base": 90222,
    "vistas": 2070370,
    "dias": 6.8,
    "dura": 174,
@@ -440,6 +467,7 @@
    "titulo": "Me acuerdo de todo #roblox",
    "canal": "SnowyMax",
    "cid": "UCUO6u4zLtACSS57w3KVx-qQ",
+   "base": 253468,
    "vistas": 4573357,
    "dias": 10.8,
    "dura": 90,
@@ -452,6 +480,7 @@
    "titulo": "La Directora Se Enamoró de Mi PAPÁ 💀😍",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 6465643,
    "dias": 7.8,
    "dura": 117,
@@ -464,6 +493,7 @@
    "titulo": "A Los DIEZ AÑOS Eliges A Tu PADRE O A Tu MADRE… Y Al Otro LO OLVIDAS 💔",
    "canal": "Gufy Green",
    "cid": "UCy6SjqTZH0ow-7PCiEap5mg",
+   "base": 517600,
    "vistas": 4706896,
    "dias": 2.5,
    "dura": 118,
@@ -476,6 +506,7 @@
    "titulo": "La Maestra Tiró Mi Inhalador por la Ventana… y Cayó en el Café del Director ☕😤",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 6398997,
    "dias": 8.7,
    "dura": 119,
@@ -488,6 +519,7 @@
    "titulo": "Mi Gemela Camina Y Crecen Flores De Oro Y Yo Solo Dejo Espinas",
    "canal": "Mia Esp",
    "cid": "UCeAsNjuycRlpyZohBRY6ojA",
+   "base": 2910002,
    "vistas": 20340750,
    "dias": 7.7,
    "dura": 154,
@@ -500,6 +532,7 @@
    "titulo": "Fingí que Perdí la MEMORIA 🥥💀",
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
+   "base": 427173,
    "vistas": 4400917,
    "dias": 3.6,
    "dura": 101,
@@ -512,6 +545,7 @@
    "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
    "canal": "StefanyBlox",
    "cid": "UCAIA4hApZyK540jKInVwkTQ",
+   "base": 29735,
    "vistas": 759019,
    "dias": 4.7,
    "dura": 99,
@@ -524,11 +558,12 @@
    "titulo": "Mi maestra dijo que el cero no es un número  #roblox",
    "canal": "BlazeFinn ",
    "cid": "UCYR2QYi9kw3toQb2ENLYYsQ",
+   "base": 213942,
    "vistas": 2657480,
    "dias": 4.4,
    "dura": 93,
    "veces": 20.8,
-   "formato": "C",
+   "formato": "F",
    "mecanismo": "al_pie_de_la_letra"
   },
   {
@@ -536,11 +571,12 @@
    "titulo": "Mi maestra dijo que vivimos en Júpiter #roblox",
    "canal": "SnowyMax",
    "cid": "UCUO6u4zLtACSS57w3KVx-qQ",
+   "base": 253468,
    "vistas": 4017432,
    "dias": 12.8,
    "dura": 134,
    "veces": 16.9,
-   "formato": "C",
+   "formato": "F",
    "mecanismo": "al_pie_de_la_letra"
   },
   {
@@ -548,6 +584,7 @@
    "titulo": "En este mundo, cuando tu pareja te termina… suena 🎶💔",
    "canal": "Jossy con y",
    "cid": "UCauJWjiS0VnXlhYo7sVufHA",
+   "base": 63739,
    "vistas": 1529839,
    "dias": 9.6,
    "dura": 95,
@@ -560,6 +597,7 @@
    "titulo": "¡SI PISÁS EL PISO, PERDÉS 100 DÓLARES! 💸😱",
    "canal": "Zeki Blox",
    "cid": "UCoqlECDNQxpHHIL_CPMpFHA",
+   "base": 31318,
    "vistas": 670111,
    "dias": 2.7,
    "dura": 122,
@@ -572,6 +610,7 @@
    "titulo": "En este mundo todos hacen el HUS HUS HUS  menos yo 🥊😳",
    "canal": "Checalita",
    "cid": "UCk0sD7G5OBgr-f_dq2whllg",
+   "base": 73165,
    "vistas": 1362329,
    "dias": 6.3,
    "dura": 88,
@@ -584,6 +623,7 @@
    "titulo": "Nadie Sale Hasta Acabar el EXAMEN 🔥💀",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 4564295,
    "dias": 5.8,
    "dura": 150,
@@ -596,6 +636,7 @@
    "titulo": "Por Cada HIJO Que Tienes PIERDES Un Sentido… Y Mi Madre NUNCA ME HA VISTO 💔👁️",
    "canal": "Gufy Green",
    "cid": "UCy6SjqTZH0ow-7PCiEap5mg",
+   "base": 517600,
    "vistas": 3867767,
    "dias": 2.5,
    "dura": 122,
@@ -608,6 +649,7 @@
    "titulo": "Todos Nacemos Siendo Una TECLA… Y A Mí Me Pulsan Para IRSE ⌨️😢",
    "canal": "Gufy Green",
    "cid": "UCy6SjqTZH0ow-7PCiEap5mg",
+   "base": 517600,
    "vistas": 4072121,
    "dias": 3.7,
    "dura": 85,
@@ -620,6 +662,7 @@
    "titulo": "Me Bajaron del Avión por una INFLUENCER ✈️💀",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 3690231,
    "dias": 2.8,
    "dura": 110,
@@ -632,6 +675,7 @@
    "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "base": 33698,
    "vistas": 884405,
    "dias": 13.6,
    "dura": 129,
@@ -644,6 +688,7 @@
    "titulo": "En este pueblo, si dos dicen «fusión»… se fusionan 😱🧍",
    "canal": "Jossy con y",
    "cid": "UCauJWjiS0VnXlhYo7sVufHA",
+   "base": 63739,
    "vistas": 1249524,
    "dias": 8.3,
    "dura": 78,
@@ -656,6 +701,7 @@
    "titulo": "Mi Padrastro Me Sacó de Mi Cuarto… y No Sabía de Quién Era la Casa 🏠😤",
    "canal": "Kyzux",
    "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "base": 490963,
    "vistas": 4943692,
    "dias": 9.8,
    "dura": 114,
@@ -668,6 +714,7 @@
    "titulo": "Todo lo que Dibuja Mi Hermana se Vuelve REAL 🖍️💀",
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
+   "base": 427173,
    "vistas": 3501600,
    "dias": 4.8,
    "dura": 106,
@@ -676,12 +723,70 @@
    "mecanismo": "otro"
   }
  ],
+ "reparto": [
+  [
+   1024,
+   3
+  ],
+  [
+   2048,
+   17
+  ],
+  [
+   4096,
+   20
+  ],
+  [
+   8192,
+   55
+  ],
+  [
+   16384,
+   135
+  ],
+  [
+   32768,
+   112
+  ],
+  [
+   65536,
+   63
+  ],
+  [
+   131072,
+   55
+  ],
+  [
+   262144,
+   72
+  ],
+  [
+   524288,
+   80
+  ],
+  [
+   1048576,
+   100
+  ],
+  [
+   2097152,
+   73
+  ],
+  [
+   4194304,
+   48
+  ],
+  [
+   8388608,
+   7
+  ]
+ ],
  "nuevos": [
   {
    "id": "Up3rLVRv19M",
    "titulo": "Minha CRUSH me ZOAVA todo dia… leia só a PRIMEIRA LETRA 😳💌",
    "vistas": 4888217,
-   "dias": 6.7,
+   "dias": 7.1,
    "formato": "A",
    "mecanismo": "obstaculo_crush"
   },
@@ -689,7 +794,7 @@
    "id": "pCfEdJC9wa4",
    "titulo": "La maestra tiró mi inhalador por la ventana 😱",
    "vistas": 8084373,
-   "dias": 13.6,
+   "dias": 14.0,
    "formato": "C",
    "mecanismo": "otro"
   },
@@ -697,7 +802,7 @@
    "id": "YvGT_S8AAq8",
    "titulo": "LOS 7 HERMANOS DE MI CRUSH",
    "vistas": 6624609,
-   "dias": 14.6,
+   "dias": 14.9,
    "formato": "A",
    "mecanismo": "obstaculo_crush"
   },
@@ -705,7 +810,7 @@
    "id": "3Ne4e1d3Mlw",
    "titulo": "Si Mi Maestra Se Ríe, GANAMOS",
    "vistas": 2610480,
-   "dias": 5.8,
+   "dias": 6.2,
    "formato": "C",
    "mecanismo": "otro"
   },
@@ -713,7 +818,7 @@
    "id": "MTP9hfYlWJM",
    "titulo": "Un millón de personas fingimos ser un HUEVO 🥚  #roblox",
    "vistas": 3404819,
-   "dias": 7.7,
+   "dias": 8.1,
    "formato": "D",
    "mecanismo": "todos_menos_yo"
   },
@@ -721,7 +826,15 @@
    "id": "pXrKv2cZg2k",
    "titulo": "NO LE GANES A MI HERMANO 😭! #roblox #robloxhistorias #shorts #viral",
    "vistas": 3343539,
-   "dias": 7.6,
+   "dias": 8.0,
+   "formato": "B",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "yZUpcuhMdgM",
+   "titulo": "MAMÁ NO DEJA QUE MI HERMANO ME ABRACE!!! 💜",
+   "vistas": 3215269,
+   "dias": 9.0,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -729,23 +842,15 @@
    "id": "vKwWVnLCPTo",
    "titulo": "O mágico sumiu com meu irmão  #roblox",
    "vistas": 1802208,
-   "dias": 4.8,
+   "dias": 5.2,
    "formato": "O",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "yZUpcuhMdgM",
-   "titulo": "MAMÁ NO DEJA QUE MI HERMANO ME ABRACE!!! 💜",
-   "vistas": 3215269,
-   "dias": 8.6,
-   "formato": "B",
    "mecanismo": "otro"
   },
   {
    "id": "TkwBRAoapmI",
    "titulo": "Fui ver quem era minha CRUSH e olha o que descobri...",
    "vistas": 3959598,
-   "dias": 11.6,
+   "dias": 12.0,
    "formato": "A",
    "mecanismo": "obstaculo_crush"
   },
@@ -753,15 +858,7 @@
    "id": "cDjANz_Rd8A",
    "titulo": "Jeśli potwór przeczyta twoje imię poprawnie, znikasz 😱 #roblox #robloxanimation",
    "vistas": 942753,
-   "dias": 2.8,
-   "formato": "O",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "6AkghcOfF04",
-   "titulo": "CADA LETRA DO SEU NOME É UMA COR… E EU SÓ TENHO TRÊS! ✏️😱 - animação roblox",
-   "vistas": 822888,
-   "dias": 2.9,
+   "dias": 3.2,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -769,31 +866,39 @@
    "id": "vZWiUoiVbAg",
    "titulo": "En este pueblo, cada vez que dicen tu nombre ganas 1 dólar… y me llamo Gol 💰 #enestepueblo #shorts",
    "vistas": 3056675,
-   "dias": 11.0,
+   "dias": 11.3,
    "formato": "E",
    "mecanismo": "pago_por_accion"
   },
   {
-   "id": "zbxZwA7_D48",
-   "titulo": "Mi hermano me EMPUJÓ por las escaleras… 😱 #roblox #brookhavenrp #historias",
-   "vistas": 803256,
-   "dias": 3.0,
-   "formato": "B",
+   "id": "6AkghcOfF04",
+   "titulo": "CADA LETRA DO SEU NOME É UMA COR… E EU SÓ TENHO TRÊS! ✏️😱 - animação roblox",
+   "vistas": 822888,
+   "dias": 3.3,
+   "formato": "O",
    "mecanismo": "otro"
   },
   {
    "id": "jXqTv-5Hl8A",
    "titulo": "EU SOU O DIA, ELA É A NOITE 💙🖤 - animação roblox",
    "vistas": 2342436,
-   "dias": 9.0,
+   "dias": 9.4,
    "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "zbxZwA7_D48",
+   "titulo": "Mi hermano me EMPUJÓ por las escaleras… 😱 #roblox #brookhavenrp #historias",
+   "vistas": 803256,
+   "dias": 3.3,
+   "formato": "B",
    "mecanismo": "otro"
   },
   {
    "id": "CEPOEJy6PCQ",
    "titulo": "Mis papás secuestraron a mis hermanos en mi cumpleaños! 😰 #roblox #inthistown #animación",
    "vistas": 1196123,
-   "dias": 5.5,
+   "dias": 5.9,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -801,7 +906,7 @@
    "id": "OKu3NouBNQU",
    "titulo": "En Este Pueblo, mientras ESPERAS a alguien no envejeces 🐶 | Ashtray Blox #shorts",
    "vistas": 1575302,
-   "dias": 8.0,
+   "dias": 8.3,
    "formato": "E",
    "mecanismo": "espera_eterna"
   },
@@ -809,7 +914,7 @@
    "id": "AvAtc9sRRWk",
    "titulo": "No te dejes borrar! #roblox #historiaderoblox #robloxshorts #historias",
    "vistas": 910475,
-   "dias": 4.8,
+   "dias": 5.2,
    "formato": "O",
    "mecanismo": "otro"
   },
@@ -817,7 +922,7 @@
    "id": "4VwQWpFD1UI",
    "titulo": "Le Dije A Mi Hermano Que Era ADOPTADO… Y Aparecieron Sus PADRES DE VERDAD 😱😂",
    "vistas": 988983,
-   "dias": 5.5,
+   "dias": 5.9,
    "formato": "B",
    "mecanismo": "otro"
   },
@@ -825,7 +930,7 @@
    "id": "-lk8SZchXYc",
    "titulo": "Un millón de nosotros en un camaleón gigante 🦎 #camaleon #historias #roblox #animacion3d",
    "vistas": 1113764,
-   "dias": 6.7,
+   "dias": 7.1,
    "formato": "D",
    "mecanismo": "otro"
   },
@@ -833,7 +938,7 @@
    "id": "XGes_hm4BAI",
    "titulo": "El portador del martillo. !!!  #roblox #historiaderoblox #historiasderoblox",
    "vistas": 728338,
-   "dias": 4.5,
+   "dias": 4.9,
    "formato": "O",
    "mecanismo": "otro"
   }
