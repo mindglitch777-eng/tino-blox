@@ -1,11 +1,13 @@
 {
- "hecho": "2026-12-31T22:50+00:00",
- "libres": 43,
+ "hecho": "2027-01-01T20:24+00:00",
+ "libres": 74,
  "stock": {
-  "A": 10,
-  "B": 12,
-  "C": 10,
-  "D": 11
+  "A": 12,
+  "B": 15,
+  "C": 15,
+  "D": 13,
+  "E": 11,
+  "F": 8
  },
  "descartadas": [
   {
@@ -13,223 +15,404 @@
    "motivo": "ya existe en otro canal: EN ESTE PUEBLO, TE PAGAN 100 DÓLARES POR CADA SALTO!!! 🤑"
   }
  ],
+ "encargos": [
+  {
+   "claves": [
+    "fingir"
+   ],
+   "nombre": "Todos fingen",
+   "tenemos": 2,
+   "chicos": {
+    "videos": 7,
+    "canales": 5,
+    "explotaron": 5,
+    "chance": 0.355
+   },
+   "ejemplos": [
+    {
+     "id": "N3P2Bx9z4oE",
+     "titulo": "Un millón de personas fingimos ser un bebé",
+     "canal": "Soña Blox",
+     "vistas": 12357705,
+     "veces": 391.1
+    },
+    {
+     "id": "qR3OLu8z_YM",
+     "titulo": "Un millón de personas fingimos ser una sola novia",
+     "canal": "Soña Blox",
+     "vistas": 4107011,
+     "veces": 170.9
+    },
+    {
+     "id": "MTP9hfYlWJM",
+     "titulo": "Un millón de personas fingimos ser un HUEVO 🥚  #roblox",
+     "canal": "Ceryan",
+     "vistas": 3424007,
+     "veces": 113.5
+    }
+   ]
+  },
+  {
+   "claves": [
+    "espera",
+    "familia"
+   ],
+   "nombre": "La familia + Una espera eterna",
+   "tenemos": 1,
+   "chicos": {
+    "videos": 5,
+    "canales": 4,
+    "explotaron": 3,
+    "chance": 0.279
+   },
+   "ejemplos": [
+    {
+     "id": "OzJ4qYwqxCU",
+     "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
+     "canal": "Noby05",
+     "vistas": 3091616,
+     "veces": 35.7
+    },
+    {
+     "id": "MMKYoCJgy5E",
+     "titulo": "¡MI PAPÁ LLEVA 30 AÑOS AGUANTANDO EL CIELO… Y NUNCA ME HA PODIDO ABRAZAR!!! ☁️",
+     "canal": "Juega Con Foxy",
+     "vistas": 980325,
+     "veces": 15.6
+    },
+    {
+     "id": "eU8LT3yryZU",
+     "titulo": "¡Mi papá dice que NO está perdido! (llevamos 8 años) 🚗  #roblox #historiaderoblox #animacion",
+     "canal": "Noby05",
+     "vistas": 1001946,
+     "veces": 11.8
+    }
+   ]
+  }
+ ],
  "cupo": {
-  "A": 5,
-  "B": 4,
-  "C": 6,
-  "D": 6
+  "A": 3,
+  "B": 3,
+  "C": 3,
+  "D": 2,
+  "E": 2,
+  "F": 8
  },
  "semana": "2027-01-10",
  "plan": [
   {
    "sale": "2027-01-10 12:00",
-   "formato": "A",
-   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
-   "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
-   "pista": "el botón del piso que no existe",
-   "mecanismo": "prohibido",
-   "puntos": 0.151,
-   "novedad": 0.74
-  },
-  {
-   "sale": "2027-01-10 17:00",
-   "formato": "C",
-   "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
-   "escala": "noche en el salón, tribu, la campana se ofende",
-   "pista": "el papelito que ella intentaba mostrar",
-   "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.663,
-   "novedad": 0.85
-  },
-  {
-   "sale": "2027-01-10 21:00",
-   "formato": "D",
-   "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
-   "escala": "cuotas, abogado chanchito, embargo de juguetes",
-   "pista": "la moneda pegada con chicle",
-   "mecanismo": "pago_por_accion",
-   "puntos": 0.142,
-   "novedad": 0.86
-  },
-  {
-   "sale": "2027-01-11 12:00",
-   "formato": "C",
-   "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
-   "escala": "el tránsito, pizarrón en un camión, gradúan a un semáforo",
-   "pista": "la llave era el llavero de la maestra",
-   "mecanismo": "otro",
-   "puntos": 0.356,
-   "novedad": 0.86
-  },
-  {
-   "sale": "2027-01-11 17:00",
-   "formato": "D",
-   "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
-   "escala": "cosquillas legales, payasos, un burro con sombrero",
-   "pista": "el señor nunca se había reído",
-   "mecanismo": "otro",
-   "puntos": 0.027,
-   "novedad": 0.84
-  },
-  {
-   "sale": "2027-01-11 21:00",
-   "formato": "C",
-   "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
-   "escala": "entrenador, porras, relevos, cena en el salón",
-   "pista": "la tortuga ya había entregado",
-   "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.581,
-   "novedad": 0.79
-  },
-  {
-   "sale": "2027-01-12 12:00",
-   "formato": "D",
-   "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
-   "escala": "contador, zapatos, impuesto al paso",
-   "pista": "los pasos dormido de su hermano",
-   "mecanismo": "pago_por_accion",
-   "puntos": 0.135,
-   "novedad": 0.86
-  },
-  {
-   "sale": "2027-01-12 17:00",
-   "formato": "C",
-   "titulo": "Me Tocó Cuidar El HÁMSTER Del Salón... Y Volvió Con Título",
-   "escala": "le enseña matemática, corrige exámenes, da clases",
-   "pista": "la jaula estaba abierta desde el viernes",
-   "mecanismo": "otro",
-   "puntos": 0.35,
-   "novedad": 0.85
-  },
-  {
-   "sale": "2027-01-12 21:00",
-   "formato": "A",
-   "titulo": "Mi CRUSH Me Dijo \"Luego Te Escribo\"... Y Llevo CUATRO Años Mirando El Celular",
-   "escala": "se casa el hermano, cambia la moneda, el celular pasa a ser antigüedad",
-   "pista": "el celular estuvo siempre en modo avión",
-   "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.052,
-   "novedad": 0.84
-  },
-  {
-   "sale": "2027-01-13 12:00",
-   "formato": "B",
-   "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
-   "escala": "secretos de cada piso, el edificio cree que hay un espía",
-   "pista": "los vecinos también escuchaban",
-   "mecanismo": "otro",
-   "puntos": -0.027,
-   "novedad": 0.87
-  },
-  {
-   "sale": "2027-01-13 17:00",
-   "formato": "D",
-   "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
-   "escala": "cumpleaños, retrato de la abuela, juicio",
-   "pista": "el billete falso del comienzo",
-   "mecanismo": "pago_por_accion",
-   "puntos": 0.024,
-   "novedad": 0.77
-  },
-  {
-   "sale": "2027-01-13 21:00",
-   "formato": "A",
-   "titulo": "Mi CRUSH Olvida Mi Nombre Cada MARTES... Y Hoy Es Lunes",
-   "escala": "carteles, camisetas, un avión con el nombre; los demás también lo olvidan",
-   "pista": "ella lo tenía escrito en la mano desde el primer día",
-   "mecanismo": "obstaculo_crush",
-   "puntos": -0.303,
-   "novedad": 0.85
-  },
-  {
-   "sale": "2027-01-14 12:00",
    "formato": "B",
    "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
    "escala": "la historia avanza un minuto por año",
    "pista": "el dato del principio que resuelve todo",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.277,
-   "novedad": 0.86
+   "puntos": 0.512,
+   "novedad": 0.86,
+   "porque": [
+    "familia exagerada rinde 1,2 veces lo normal",
+    "la familia explotó en 18 de 90 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-10 17:00",
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que El Norte Queda ABAJO... Y Nos Fuimos De Excursión",
+   "escala": "el micro al revés, un país equivocado, los reciben como exploradores",
+   "pista": "la brújula rota que le regaló el director",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.718,
+   "novedad": 0.85,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-10 21:00",
+   "formato": "D",
+   "titulo": "Todo Mi Barrio FINGE Que Soy Millonario... Y Hoy Vino El Banco A Verificar",
+   "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
+   "pista": "la alcancía que nadie quiso romper",
+   "mecanismo": "todos_menos_yo",
+   "puntos": 0.837,
+   "novedad": 0.85,
+   "porque": [
+    "regla loca o dinero rinde 1,3 veces lo normal",
+    "todos fingen explotó en 5 de 7 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-11 12:00",
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que La Luna Es PRESTADA... Y Hoy La Vienen A Buscar",
+   "escala": "juntar plata para la luna, una colecta mundial, el camión de mudanza",
+   "pista": "el recibo viejo que usa de señalador",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.715,
+   "novedad": 0.85,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-11 17:00",
+   "formato": "C",
+   "titulo": "El Director PROHIBIÓ Cumplir Años... Y Sigo En Primer Grado Con Barba",
+   "escala": "cumpleaños clandestinos, velas de contrabando, abuelos en el recreo",
+   "pista": "la torta escondida en la oficina del director",
+   "mecanismo": "prohibido",
+   "puntos": 0.802,
+   "novedad": 0.82,
+   "porque": [
+    "escuela absurda rinde 1,4 veces lo normal",
+    "una espera eterna explotó en 6 de 13 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-11 21:00",
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Las Nubes Son De VIDRIO... Y Esa Noche Granizó",
+   "escala": "cascos en el recreo, seguros contra el cielo, un vidriero millonario",
+   "pista": "el pedazo de nube que guarda en el cajón",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.696,
+   "novedad": 0.83,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-12 12:00",
+   "formato": "E",
+   "titulo": "En Este Pueblo Te COBRAN Por Cada Abrazo... Y Mi Abuela Ya Debe Tres Casas",
+   "escala": "abrazos en cuotas, contrabando de abrazos de noche, la abuela presa por cariñosa",
+   "pista": "el papelito que la abuela le mete en el bolsillo a cada uno",
+   "mecanismo": "pago_por_accion",
+   "puntos": -0.086,
+   "novedad": 0.79,
+   "porque": [
+    "pueblo con una regla rinde 1,1 veces lo normal",
+    "la familia explotó en 18 de 90 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
+  },
+  {
+   "sale": "2027-01-12 17:00",
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Los Peces Saben LEER... Y El Mío Reprobó",
+   "escala": "una pecera con pupitre, clases particulares, el pez abogado",
+   "pista": "el pez siempre mira el mismo cartel",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.693,
+   "novedad": 0.83,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-12 21:00",
+   "formato": "A",
+   "titulo": "Toda La Escuela FINGE Que Mi Crush No Existe... Y Yo Ya La Invité A Salir",
+   "escala": "una silla vacía, apuestas, la foto escolar con un hueco",
+   "pista": "ella tampoco ve a la maestra",
+   "mecanismo": "todos_menos_yo",
+   "puntos": 0.41,
+   "novedad": 0.81,
+   "porque": [
+    "crush imposible rinde 1,0 veces lo normal",
+    "todos fingen explotó en 5 de 7 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-13 12:00",
+   "formato": "C",
+   "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
+   "escala": "respuestas inventadas, un libro de texto falso, el presidente cita el libro",
+   "pista": "la única pregunta que ella tampoco supo",
+   "mecanismo": "prohibido",
+   "puntos": 0.762,
+   "novedad": 0.82,
+   "porque": [
+    "escuela absurda rinde 1,4 veces lo normal",
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-13 17:00",
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
+   "escala": "faltan todos el octavo día, el calendario nuevo, un feriado que nadie puede probar",
+   "pista": "el calendario de la maestra tiene una hoja pegada",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.667,
+   "novedad": 0.8,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
+  },
+  {
+   "sale": "2027-01-13 21:00",
+   "formato": "A",
+   "titulo": "Le Mandé FLORES A Mi Crush... Y Llegaron A La Casa Del Director",
+   "escala": "el director cree tener admirador; responde con poemas",
+   "pista": "la tarjeta sin firmar",
+   "mecanismo": "obstaculo_crush",
+   "puntos": -0.325,
+   "novedad": 0.79,
+   "porque": [
+    "crush imposible rinde 1,0 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
+  },
+  {
+   "sale": "2027-01-14 12:00",
+   "formato": "B",
+   "titulo": "Mi Familia PROHIBIÓ Ganarle A Mi ABUELO... Y Llegó Un Nene Que No Sabía",
+   "escala": "partidas amañadas, un árbitro comprado, estadio lleno",
+   "pista": "el abuelo deja siempre una ficha sin mover",
+   "mecanismo": "prohibido",
+   "puntos": 0.481,
+   "novedad": 0.84,
+   "porque": [
+    "familia exagerada rinde 1,2 veces lo normal",
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
   },
   {
    "sale": "2027-01-14 17:00",
-   "formato": "D",
-   "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
-   "escala": "muebles, techos, carritos, el aspirador es rival",
-   "pista": "los calcetines con suela del contrato",
-   "mecanismo": "otro",
-   "puntos": 0.015,
-   "novedad": 0.83
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Dos Más Dos Es PEZ... Y Aprobó Toda La Escuela",
+   "escala": "cuentas con pescado, el supermercado cobra en peces, un banco con pileta",
+   "pista": "la pecera del aula tiene cuatro peces",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.661,
+   "novedad": 0.8,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
   },
   {
    "sale": "2027-01-14 21:00",
-   "formato": "C",
-   "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
-   "escala": "expertos, un museo, la carita aparece en la moneda",
-   "pista": "la caída del lápiz que la dibujó",
+   "formato": "D",
+   "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
+   "escala": "cosquillas legales, payasos, un burro con sombrero",
+   "pista": "el señor nunca se había reído",
    "mecanismo": "otro",
-   "puntos": 0.236,
-   "novedad": 0.76
+   "puntos": 0.248,
+   "novedad": 0.84,
+   "porque": [
+    "regla loca o dinero rinde 1,3 veces lo normal",
+    "plata por hacer algo explotó en 4 de 20 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
   },
   {
    "sale": "2027-01-15 12:00",
    "formato": "A",
-   "titulo": "Mi CRUSH Solo Habla Con Gente Que LLORA... Y Me Quedé Sin Lágrimas",
-   "escala": "cebollas, películas tristes, un grifo escondido; cada truco dura menos",
-   "pista": "la cebolla que guardó en el bolsillo el primer día",
-   "mecanismo": "obstaculo_crush",
-   "puntos": -0.311,
-   "novedad": 0.84
+   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
+   "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
+   "pista": "el botón del piso que no existe",
+   "mecanismo": "prohibido",
+   "puntos": 0.048,
+   "novedad": 0.74,
+   "porque": [
+    "crush imposible rinde 1,0 veces lo normal",
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
   },
   {
    "sale": "2027-01-15 17:00",
-   "formato": "B",
-   "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
-   "escala": "la nieve en verano, las predicciones, la consultan gobiernos",
-   "pista": "la única vez que no la escuchó",
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
+   "escala": "noche en el salón, tribu, la campana se ofende",
+   "pista": "el papelito que ella intentaba mostrar",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.253,
-   "novedad": 0.84
+   "puntos": 0.804,
+   "novedad": 0.85,
+   "porque": [
+    "escuela absurda rinde 1,4 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
   },
   {
    "sale": "2027-01-15 21:00",
-   "formato": "A",
-   "titulo": "Practiqué Con Un ESPEJO Lo Que Le Diría A Mi Crush... Y El Espejo Me Corrigió",
-   "escala": "el espejo cobra, exige, termina yendo él",
-   "pista": "el espejo no reflejaba la camisa correcta",
-   "mecanismo": "obstaculo_crush",
-   "puntos": -0.328,
-   "novedad": 0.83
+   "formato": "E",
+   "titulo": "En Este Pueblo Te Borran Del Mapa Si Te OLVIDAN... Y Hoy Nadie Me Saludó",
+   "escala": "pone su nombre en el pan, desfile propio, su casa empieza a faltar",
+   "pista": "la lista de cumpleaños que lleva la abuela",
+   "mecanismo": "abandono",
+   "puntos": -0.127,
+   "novedad": 0.77,
+   "porque": [
+    "pueblo con una regla rinde 1,1 veces lo normal",
+    "hay algo parecido, pero con otra vuelta"
+   ]
   },
   {
    "sale": "2027-01-16 12:00",
-   "formato": "C",
-   "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
-   "escala": "uniforme, simulador, pasajeros, tormenta",
-   "pista": "el lápiz prestado del primer minuto",
-   "mecanismo": "otro",
-   "puntos": 0.165,
-   "novedad": 0.7
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Las Papas Son ANIMALES... Y Mi Mamá Adoptó Una",
+   "escala": "paseo con correa, veterinario, marcha por los derechos de la papa",
+   "pista": "la papa aparece cada mañana en otro lugar",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.594,
+   "novedad": 0.74,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
   },
   {
    "sale": "2027-01-16 17:00",
    "formato": "B",
-   "titulo": "Mi Familia Dijo \"Un Juego De Mesa Y A Dormir\"... Y Llevamos TRES Inviernos",
-   "escala": "alianzas, banco con intereses reales, abogados",
-   "pista": "la ficha que faltaba la tenía el bebé",
-   "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.223,
-   "novedad": 0.82
+   "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
+   "escala": "secretos de cada piso, el edificio cree que hay un espía",
+   "pista": "los vecinos también escuchaban",
+   "mecanismo": "otro",
+   "puntos": 0.153,
+   "novedad": 0.86,
+   "porque": [
+    "familia exagerada rinde 1,2 veces lo normal",
+    "la familia explotó en 18 de 90 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
   },
   {
    "sale": "2027-01-16 21:00",
-   "formato": "D",
-   "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
-   "escala": "ventiladores, cebollas, apuestas de la ciudad",
-   "pista": "el que tenía ojos pintados en los lentes",
-   "mecanismo": "otro",
-   "puntos": 0.015,
-   "novedad": 0.83
+   "formato": "F",
+   "titulo": "Mi Maestra Dijo Que Tenemos DOS Sombras... Y Me Falta Una",
+   "escala": "carteles de sombra perdida, una sombra impostora, la policía mide sombras",
+   "pista": "la segunda sombra aparece solo cuando miente",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 1.542,
+   "novedad": 0.7,
+   "porque": [
+    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
   }
  ]
 }

@@ -1,74 +1,30 @@
 {
- "hecho": "2027-01-01T20:23+00:00",
- "azar_chicos": 0.134,
- "peso": 0.24,
+ "hecho": "2027-01-01T20:24+00:00",
+ "azar_chicos": 0.145,
+ "peso": 0.18,
  "examen": {
-  "elegidos": 0.202,
-  "al_azar": 0.134,
-  "probados": 403
+  "elegidos": 0.199,
+  "al_azar": 0.145,
+  "probados": 689
  },
  "olas": [
-  {
-   "claves": [
-    "espera"
-   ],
-   "nombre": "Una espera eterna",
-   "videos": 32,
-   "canales": 16,
-   "efecto": 0.464,
-   "chicos": {
-    "videos": 7,
-    "canales": 5,
-    "explotaron": 4,
-    "chance": 0.295
-   },
-   "fase": "quieta",
-   "antes": 0.013,
-   "hoy": 0.014,
-   "suben": 5,
-   "bajan": 6,
-   "ejemplos": [
-    {
-     "id": "OzJ4qYwqxCU",
-     "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
-     "canal": "Noby05",
-     "vistas": 3091616,
-     "veces": 35.8
-    },
-    {
-     "id": "LqZdxvIKlHE",
-     "titulo": "¡DEJÉ A MI AMIGO ESCONDIDO HACE TRES AÑOS! 😱🌳 #roblox  #animacion",
-     "canal": "Noby05",
-     "vistas": 2070370,
-     "veces": 30.4
-    },
-    {
-     "id": "MMKYoCJgy5E",
-     "titulo": "¡MI PAPÁ LLEVA 30 AÑOS AGUANTANDO EL CIELO… Y NUNCA ME HA PODIDO ABRAZAR!!! ☁️",
-     "canal": "Juega Con Foxy",
-     "vistas": 980325,
-     "veces": 15.9
-    }
-   ],
-   "ventaja": 1.139
-  },
   {
    "claves": [
     "fingir"
    ],
    "nombre": "Todos fingen",
-   "videos": 13,
-   "canales": 10,
-   "efecto": 0.989,
+   "videos": 17,
+   "canales": 13,
+   "efecto": 1.32,
    "chicos": {
-    "videos": 5,
-    "canales": 3,
-    "explotaron": 3,
-    "chance": 0.271
+    "videos": 7,
+    "canales": 5,
+    "explotaron": 5,
+    "chance": 0.355
    },
    "fase": "quieta",
    "antes": 0.005,
-   "hoy": 0.026,
+   "hoy": 0.022,
    "suben": 5,
    "bajan": 3,
    "ejemplos": [
@@ -76,553 +32,583 @@
      "id": "N3P2Bx9z4oE",
      "titulo": "Un millón de personas fingimos ser un bebé",
      "canal": "Soña Blox",
-     "vistas": 12331219,
-     "veces": 437.7
+     "vistas": 12357705,
+     "veces": 391.1
     },
     {
      "id": "qR3OLu8z_YM",
      "titulo": "Un millón de personas fingimos ser una sola novia",
      "canal": "Soña Blox",
-     "vistas": 4080106,
-     "veces": 200.4
+     "vistas": 4107011,
+     "veces": 170.9
     },
     {
-     "id": "n0gNP3Ow6vA",
-     "titulo": "Mi pueblo finge ser un solo preso",
-     "canal": "Soña Blox",
-     "vistas": 879460,
-     "veces": 70.1
+     "id": "MTP9hfYlWJM",
+     "titulo": "Un millón de personas fingimos ser un HUEVO 🥚  #roblox",
+     "canal": "Ceryan",
+     "vistas": 3424007,
+     "veces": 113.5
     }
    ],
-   "ventaja": 1.016
+   "ventaja": 1.29
+  },
+  {
+   "claves": [
+    "espera"
+   ],
+   "nombre": "Una espera eterna",
+   "videos": 49,
+   "canales": 25,
+   "efecto": 0.547,
+   "chicos": {
+    "videos": 13,
+    "canales": 11,
+    "explotaron": 6,
+    "chance": 0.31
+   },
+   "fase": "quieta",
+   "antes": 0.013,
+   "hoy": 0.021,
+   "suben": 8,
+   "bajan": 7,
+   "ejemplos": [
+    {
+     "id": "OKu3NouBNQU",
+     "titulo": "En Este Pueblo, mientras ESPERAS a alguien no envejeces 🐶 | Ashtray Blox #shorts",
+     "canal": "StoriunAI",
+     "vistas": 1595130,
+     "veces": 63.2
+    },
+    {
+     "id": "OzJ4qYwqxCU",
+     "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
+     "canal": "Noby05",
+     "vistas": 3091616,
+     "veces": 35.7
+    },
+    {
+     "id": "LqZdxvIKlHE",
+     "titulo": "¡DEJÉ A MI AMIGO ESCONDIDO HACE TRES AÑOS! 😱🌳 #roblox  #animacion",
+     "canal": "Noby05",
+     "vistas": 2070370,
+     "veces": 26.2
+    }
+   ],
+   "ventaja": 1.095
   },
   {
    "claves": [
     "prohibido"
    ],
    "nombre": "Algo prohibido",
-   "videos": 55,
-   "canales": 24,
-   "efecto": 0.445,
+   "videos": 70,
+   "canales": 35,
+   "efecto": 0.364,
    "chicos": {
-    "videos": 20,
-    "canales": 10,
-    "explotaron": 7,
-    "chance": 0.269
+    "videos": 32,
+    "canales": 19,
+    "explotaron": 10,
+    "chance": 0.267
    },
    "fase": "baja",
    "antes": 0.041,
-   "hoy": 0.019,
-   "suben": 4,
-   "bajan": 12,
+   "hoy": 0.018,
+   "suben": 6,
+   "bajan": 14,
    "ejemplos": [
     {
      "id": "IN-ZQJJOkVI",
      "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
      "canal": "StefanyBlox",
-     "vistas": 1413037,
-     "veces": 79.7
+     "vistas": 1416930,
+     "veces": 66.6
     },
     {
      "id": "kAIqLgFsH6c",
      "titulo": "SOLO PODÉS PISAR TU COLOR!!! 🟥🟦",
      "canal": "Zeki Blox",
      "vistas": 1322318,
-     "veces": 44.1
+     "veces": 44.4
     },
     {
-     "id": "9g-hrA5iOZ8",
-     "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
-     "canal": "Soña Blox",
-     "vistas": 884405,
-     "veces": 27.5
+     "id": "TMTKpm6QBjw",
+     "titulo": "¡LA PESA MÁS PEQUEÑA DEL GIMNASIO QUE NADIE PUEDE LEVANTAR! 😳",
+     "canal": "Canelo",
+     "vistas": 951871,
+     "veces": 36.5
     }
    ],
-   "ventaja": 1.005
-  },
-  {
-   "claves": [
-    "dinero"
-   ],
-   "nombre": "Plata por hacer algo",
-   "videos": 48,
-   "canales": 23,
-   "efecto": -0.117,
-   "chicos": {
-    "videos": 17,
-    "canales": 10,
-    "explotaron": 4,
-    "chance": 0.193
-   },
-   "fase": "quieta",
-   "antes": 0.033,
-   "hoy": 0.031,
-   "suben": 6,
-   "bajan": 8,
-   "ejemplos": [
-    {
-     "id": "Irpm0MZRvqM",
-     "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
-     "canal": "Zeki Blox",
-     "vistas": 9573988,
-     "veces": 327.0
-    },
-    {
-     "id": "PDmmWvKJZK8",
-     "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
-     "canal": "StefanyBlox",
-     "vistas": 759019,
-     "veces": 42.3
-    },
-    {
-     "id": "UZkXR9MTYOA",
-     "titulo": "¡SI PISÁS EL PISO, PERDÉS 100 DÓLARES! 💸😱",
-     "canal": "Zeki Blox",
-     "vistas": 670111,
-     "veces": 39.8
-    }
-   ],
-   "ventaja": 0.526
-  },
-  {
-   "claves": [
-    "crush"
-   ],
-   "nombre": "El crush",
-   "videos": 184,
-   "canales": 27,
-   "efecto": 0.09,
-   "chicos": {
-    "videos": 19,
-    "canales": 10,
-    "explotaron": 4,
-    "chance": 0.181
-   },
-   "fase": "quieta",
-   "antes": 0.113,
-   "hoy": 0.108,
-   "suben": 8,
-   "bajan": 13,
-   "ejemplos": [
-    {
-     "id": "qR3OLu8z_YM",
-     "titulo": "Un millón de personas fingimos ser una sola novia",
-     "canal": "Soña Blox",
-     "vistas": 4080106,
-     "veces": 200.4
-    },
-    {
-     "id": "IN-ZQJJOkVI",
-     "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
-     "canal": "StefanyBlox",
-     "vistas": 1413037,
-     "veces": 79.7
-    },
-    {
-     "id": "PDmmWvKJZK8",
-     "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
-     "canal": "StefanyBlox",
-     "vistas": 759019,
-     "veces": 42.3
-    }
-   ],
-   "ventaja": 0.434
-  },
-  {
-   "claves": [
-    "familia"
-   ],
-   "nombre": "La familia",
-   "videos": 266,
-   "canales": 35,
-   "efecto": 0.119,
-   "chicos": {
-    "videos": 47,
-    "canales": 12,
-    "explotaron": 9,
-    "chance": 0.18
-   },
-   "fase": "quieta",
-   "antes": 0.119,
-   "hoy": 0.128,
-   "suben": 17,
-   "bajan": 10,
-   "ejemplos": [
-    {
-     "id": "OzJ4qYwqxCU",
-     "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
-     "canal": "Noby05",
-     "vistas": 3091616,
-     "veces": 35.8
-    },
-    {
-     "id": "lvg6LrgIhKM",
-     "titulo": "mi mamá me dejó escoger quién sería mi nuevo papá 😳❤️ #roblox #brookhaven #shorts",
-     "canal": "Lorenzo Blox",
-     "vistas": 2052342,
-     "veces": 33.8
-    },
-    {
-     "id": "9g-hrA5iOZ8",
-     "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
-     "canal": "Soña Blox",
-     "vistas": 884405,
-     "veces": 27.5
-    }
-   ],
-   "ventaja": 0.426
+   "ventaja": 0.879
   },
   {
    "claves": [
     "maestra"
    ],
    "nombre": "La maestra o la escuela",
-   "videos": 143,
-   "canales": 30,
-   "efecto": 0.028,
+   "videos": 159,
+   "canales": 36,
+   "efecto": 0.127,
    "chicos": {
-    "videos": 22,
-    "canales": 8,
-    "explotaron": 4,
-    "chance": 0.165
+    "videos": 31,
+    "canales": 12,
+    "explotaron": 8,
+    "chance": 0.227
    },
-   "fase": "quieta",
-   "antes": 0.066,
-   "hoy": 0.068,
-   "suben": 12,
-   "bajan": 10,
+   "fase": "sube",
+   "antes": 0.054,
+   "hoy": 0.069,
+   "suben": 15,
+   "bajan": 11,
    "ejemplos": [
+    {
+     "id": "3Ne4e1d3Mlw",
+     "titulo": "Si Mi Maestra Se Ríe, GANAMOS",
+     "canal": "Daniyenex",
+     "vistas": 3252467,
+     "veces": 109.4
+    },
+    {
+     "id": "Ob8csVn_PsE",
+     "titulo": "Fui Un Boxeador Profesional En Secreto🤫",
+     "canal": "CAPIOS",
+     "vistas": 1610305,
+     "veces": 28.1
+    },
     {
      "id": "5SWf-RIv4do",
      "titulo": "Mi Maestra PROHIBIÓ LA CALCULADORA en el EXAMEN 😱",
      "canal": "JorgeBlox115",
      "vistas": 451372,
      "veces": 21.7
-    },
-    {
-     "id": "v4ed6ylo0Fw",
-     "titulo": "¡LA MAESTRA PROHIBIÓ LOS CHICLES    Y SE SENTÓ EN EL MÍO!!!",
-     "canal": "Juega Con Foxy",
-     "vistas": 887189,
-     "veces": 13.6
-    },
-    {
-     "id": "GcVCYU9l8nc",
-     "titulo": "Mi Maestra PROHIBIÓ Ir Al BAÑO... Y Llevé El Mío #roblox  #robloxshorts",
-     "canal": "Custerk Roblox",
-     "vistas": 251564,
-     "veces": 12.6
     }
    ],
-   "ventaja": 0.3
+   "ventaja": 0.645
   },
   {
    "claves": [
-    "menos_yo"
+    "familia"
    ],
-   "nombre": "Todos menos yo",
-   "videos": 36,
-   "canales": 15,
-   "efecto": 0.045,
+   "nombre": "La familia",
+   "videos": 346,
+   "canales": 56,
+   "efecto": 0.318,
    "chicos": {
-    "videos": 23,
-    "canales": 7,
+    "videos": 90,
+    "canales": 26,
+    "explotaron": 18,
+    "chance": 0.194
+   },
+   "fase": "sube",
+   "antes": 0.11,
+   "hoy": 0.143,
+   "suben": 23,
+   "bajan": 13,
+   "ejemplos": [
+    {
+     "id": "JStNC6Lwyks",
+     "titulo": "La última vez que papá me hizo volar… 💔 #roblox #shorts #robloxanimation",
+     "canal": "Sikelpa",
+     "vistas": 3120400,
+     "veces": 254.8
+    },
+    {
+     "id": "10HFjxpgPjc",
+     "titulo": "Si Mamá Grita Tu Nombre, APARECES Con Ella",
+     "canal": "Daniyenex",
+     "vistas": 3445786,
+     "veces": 131.1
+    },
+    {
+     "id": "yZUpcuhMdgM",
+     "titulo": "MAMÁ NO DEJA QUE MI HERMANO ME ABRACE!!! 💜",
+     "canal": "Canelo",
+     "vistas": 3220453,
+     "veces": 92.3
+    }
+   ],
+   "ventaja": 0.419
+  },
+  {
+   "claves": [
+    "dinero"
+   ],
+   "nombre": "Plata por hacer algo",
+   "videos": 56,
+   "canales": 29,
+   "efecto": -0.224,
+   "chicos": {
+    "videos": 20,
+    "canales": 13,
     "explotaron": 4,
-    "chance": 0.16
+    "chance": 0.179
    },
    "fase": "quieta",
-   "antes": 0.043,
-   "hoy": 0.045,
-   "suben": 6,
-   "bajan": 7,
-   "ejemplos": [
-    {
-     "id": "MfINivGcX_M",
-     "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
-     "canal": "Checalita",
-     "vistas": 2557307,
-     "veces": 40.6
-    },
-    {
-     "id": "gn0V182tgiE",
-     "titulo": "En este mundo todos hacen el hus hus hus, excepto yo 🏠💨",
-     "canal": "Jossy con y",
-     "vistas": 2084503,
-     "veces": 36.4
-    },
-    {
-     "id": "Sigyp--EEq8",
-     "titulo": "En este mundo todos hacen el HUS HUS HUS  menos yo 🥊😳",
-     "canal": "Checalita",
-     "vistas": 1362329,
-     "veces": 25.9
-    }
-   ],
-   "ventaja": 0.256
-  },
-  {
-   "claves": [
-    "dijo"
-   ],
-   "nombre": "Una frase tomada al pie de la letra",
-   "videos": 30,
-   "canales": 14,
-   "efecto": 0.58,
-   "chicos": {
-    "videos": 6,
-    "canales": 5,
-    "explotaron": 1,
-    "chance": 0.145
-   },
-   "fase": "quieta",
-   "antes": 0.012,
-   "hoy": 0.01,
-   "suben": 2,
-   "bajan": 3,
-   "ejemplos": [
-    {
-     "id": "8DOztaAuXUU",
-     "titulo": "mi profesora me dijo que era fea frente a todos 😭💔 #roblox #brookhaven #shorts",
-     "canal": "Lorenzo Blox",
-     "vistas": 668939,
-     "veces": 11.1
-    },
-    {
-     "id": "Ka5XJ9etVgQ",
-     "titulo": "Dijo que el azul no existe #roblox",
-     "canal": "BlazeFinn ",
-     "vistas": 3838280,
-     "veces": 51.5
-    },
-    {
-     "id": "I26ccjm4aaU",
-     "titulo": "Mi maestra dijo que el cero no es un número  #roblox",
-     "canal": "BlazeFinn ",
-     "vistas": 2657480,
-     "veces": 20.8
-    }
-   ],
-   "ventaja": 0.114
-  },
-  {
-   "claves": [
-    "pueblo"
-   ],
-   "nombre": "Un pueblo con una regla",
-   "videos": 159,
-   "canales": 22,
-   "efecto": 0.133,
-   "chicos": {
-    "videos": 126,
-    "canales": 14,
-    "explotaron": 16,
-    "chance": 0.128
-   },
-   "fase": "quieta",
-   "antes": 0.173,
-   "hoy": 0.154,
-   "suben": 9,
-   "bajan": 7,
+   "antes": 0.034,
+   "hoy": 0.029,
+   "suben": 7,
+   "bajan": 10,
    "ejemplos": [
     {
      "id": "Irpm0MZRvqM",
      "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
      "canal": "Zeki Blox",
      "vistas": 9573988,
-     "veces": 327.0
+     "veces": 322.6
+    },
+    {
+     "id": "PZZB80tEuvI",
+     "titulo": "¡Tengo que subir 1 MILLÓN de escalones con solo 12 pesos! 😱",
+     "canal": "Te Cuento Blox",
+     "vistas": 2720415,
+     "veces": 39.0
+    },
+    {
+     "id": "PDmmWvKJZK8",
+     "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
+     "canal": "StefanyBlox",
+     "vistas": 760751,
+     "veces": 35.4
+    }
+   ],
+   "ventaja": 0.303
+  },
+  {
+   "claves": [
+    "dijo"
+   ],
+   "nombre": "Una frase tomada al pie de la letra",
+   "videos": 34,
+   "canales": 17,
+   "efecto": 0.808,
+   "chicos": {
+    "videos": 9,
+    "canales": 7,
+    "explotaron": 2,
+    "chance": 0.178
+   },
+   "fase": "quieta",
+   "antes": 0.009,
+   "hoy": 0.008,
+   "suben": 2,
+   "bajan": 3,
+   "ejemplos": [
+    {
+     "id": "XlADamWceS4",
+     "titulo": "Le dijo a su hijo que no mirara 😭 #roblox #shorts #robloxanimation",
+     "canal": "Sikelpa",
+     "vistas": 493466,
+     "veces": 14.0
+    },
+    {
+     "id": "8DOztaAuXUU",
+     "titulo": "mi profesora me dijo que era fea frente a todos 😭💔 #roblox #brookhaven #shorts",
+     "canal": "Lorenzo Blox",
+     "vistas": 668981,
+     "veces": 11.2
+    },
+    {
+     "id": "ggrf-SyoTdI",
+     "titulo": "Mamá Dijo «GUÁRDAME El Sitio En La Cola»… Y Me TOCÓ A MÍ 😱🛒",
+     "canal": "Martin",
+     "vistas": 137728,
+     "veces": 5.2
+    }
+   ],
+   "ventaja": 0.294
+  },
+  {
+   "claves": [
+    "menos_yo"
+   ],
+   "nombre": "Todos menos yo",
+   "videos": 51,
+   "canales": 19,
+   "efecto": -0.104,
+   "chicos": {
+    "videos": 34,
+    "canales": 9,
+    "explotaron": 4,
+    "chance": 0.125
+   },
+   "fase": "quieta",
+   "antes": 0.035,
+   "hoy": 0.035,
+   "suben": 6,
+   "bajan": 5,
+   "ejemplos": [
+    {
+     "id": "MfINivGcX_M",
+     "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
+     "canal": "Checalita",
+     "vistas": 2558266,
+     "veces": 37.4
+    },
+    {
+     "id": "gn0V182tgiE",
+     "titulo": "En este mundo todos hacen el hus hus hus, excepto yo 🏠💨",
+     "canal": "Jossy con y",
+     "vistas": 2087098,
+     "veces": 34.8
+    },
+    {
+     "id": "Sigyp--EEq8",
+     "titulo": "En este mundo todos hacen el HUS HUS HUS  menos yo 🥊😳",
+     "canal": "Checalita",
+     "vistas": 1362540,
+     "veces": 22.3
+    }
+   ],
+   "ventaja": -0.215
+  },
+  {
+   "claves": [
+    "crush"
+   ],
+   "nombre": "El crush",
+   "videos": 218,
+   "canales": 38,
+   "efecto": 0.117,
+   "chicos": {
+    "videos": 35,
+    "canales": 17,
+    "explotaron": 4,
+    "chance": 0.122
+   },
+   "fase": "quieta",
+   "antes": 0.129,
+   "hoy": 0.1,
+   "suben": 10,
+   "bajan": 16,
+   "ejemplos": [
+    {
+     "id": "qR3OLu8z_YM",
+     "titulo": "Un millón de personas fingimos ser una sola novia",
+     "canal": "Soña Blox",
+     "vistas": 4107011,
+     "veces": 170.9
     },
     {
      "id": "IN-ZQJJOkVI",
      "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
      "canal": "StefanyBlox",
-     "vistas": 1413037,
-     "veces": 79.7
+     "vistas": 1416930,
+     "veces": 66.6
     },
     {
-     "id": "n0gNP3Ow6vA",
-     "titulo": "Mi pueblo finge ser un solo preso",
-     "canal": "Soña Blox",
-     "vistas": 879460,
-     "veces": 70.1
+     "id": "PDmmWvKJZK8",
+     "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
+     "canal": "StefanyBlox",
+     "vistas": 760751,
+     "veces": 35.4
     }
    ],
-   "ventaja": -0.066
+   "ventaja": -0.251
   },
   {
    "claves": [
     "amigo"
    ],
    "nombre": "El mejor amigo",
-   "videos": 22,
-   "canales": 13,
-   "efecto": -0.047,
+   "videos": 27,
+   "canales": 16,
+   "efecto": -0.003,
    "chicos": {
-    "videos": 2,
-    "canales": 2,
+    "videos": 5,
+    "canales": 4,
     "explotaron": 0,
-    "chance": 0.115
+    "chance": 0.102
    },
    "fase": "quieta",
-   "antes": 0.013,
-   "hoy": 0.013,
-   "suben": 5,
-   "bajan": 3,
+   "antes": 0.018,
+   "hoy": 0.012,
+   "suben": 4,
+   "bajan": 6,
    "ejemplos": [
     {
      "id": "F2yWa6Rg4JY",
      "titulo": "Mi mejor amigo me debe $100 y llegó con TENIS NUEVOS 💀 #shorts #roblox #humor",
      "canal": "Chris y su pueblo",
      "vistas": 115210,
-     "veces": 5.2
+     "veces": 4.5
+    },
+    {
+     "id": "CnpXGLnIcpc",
+     "titulo": "SU MEJOR AMIGA TENÍA SU MISMA CARA... Y HABÍA UN MOTIVO 😭",
+     "canal": "Canelo",
+     "vistas": 33591,
+     "veces": 3.1
     },
     {
      "id": "tEuKmCggGWk",
      "titulo": "Mi Tío Cachó a Su Novia con Su Mejor Amigo… y Los Casó 🛥️💀",
      "canal": "Kyzux",
      "vistas": 8515601,
-     "veces": 20.4
-    },
-    {
-     "id": "PdUFYeTSO6g",
-     "titulo": "Mi Mejor Amigo Ahora es Mi PAPÁ 💀",
-     "canal": "Kyzux",
-     "vistas": 2133200,
-     "veces": 7.5
+     "veces": 17.0
     }
    ],
-   "ventaja": -0.221
-  },
-  {
-   "claves": [
-    "ultimo"
-   ],
-   "nombre": "El último que se vaya gana",
-   "videos": 13,
-   "canales": 10,
-   "efecto": 0.073,
-   "chicos": {
-    "videos": 5,
-    "canales": 4,
-    "explotaron": 0,
-    "chance": 0.095
-   },
-   "fase": "quieta",
-   "antes": 0.009,
-   "hoy": 0.01,
-   "suben": 4,
-   "bajan": 2,
-   "ejemplos": [
-    {
-     "id": "joNIRRbQCkQ",
-     "titulo": "Nadie sale de mi examen  #roblox",
-     "canal": "BlazeFinn ",
-     "vistas": 2731311,
-     "veces": 14.4
-    },
-    {
-     "id": "QVYe86mDUO4",
-     "titulo": "Nadie Sale Hasta Acabar el EXAMEN 🔥💀",
-     "canal": "Kyzux",
-     "vistas": 4564295,
-     "veces": 13.7
-    },
-    {
-     "id": "YrLqkPDhKQw",
-     "titulo": "SOY EL ÚLTIMO PAPEL HIGIÉNICO DEL BAÑO!!!",
-     "canal": "SoyGelo",
-     "vistas": 22569242,
-     "veces": 3.9
-    }
-   ],
-   "ventaja": -0.496
+   "ventaja": -0.509
   },
   {
    "claves": [
     "miedo"
    ],
    "nombre": "Un monstruo o algo raro",
-   "videos": 42,
-   "canales": 25,
-   "efecto": -0.079,
+   "videos": 53,
+   "canales": 32,
+   "efecto": 0.171,
    "chicos": {
-    "videos": 18,
-    "canales": 9,
-    "explotaron": 1,
-    "chance": 0.087
+    "videos": 25,
+    "canales": 15,
+    "explotaron": 2,
+    "chance": 0.101
    },
    "fase": "nace",
-   "antes": 0.017,
-   "hoy": 0.028,
-   "suben": 11,
-   "bajan": 4,
+   "antes": 0.018,
+   "hoy": 0.03,
+   "suben": 13,
+   "bajan": 6,
    "ejemplos": [
+    {
+     "id": "e8FBbmQVKWo",
+     "titulo": "El Único Monstruo del Pueblo 👹❄️#shorts",
+     "canal": " @KarlaBustillos0.2",
+     "vistas": 1240897,
+     "veces": 20.1
+    },
+    {
+     "id": "yS6GecyOhio",
+     "titulo": "Pedí que Ali desapareciera en mi cumpleaños",
+     "canal": "GueroPlay",
+     "vistas": 990065,
+     "veces": 8.5
+    },
     {
      "id": "DPHXu4kpNwE",
      "titulo": "Si el monstruo te mira, no pestañees",
      "canal": "Soña Blox",
-     "vistas": 42519,
-     "veces": 8.1
-    },
-    {
-     "id": "0bfLS3OI2r8",
-     "titulo": "EL MONSTRUO...",
-     "canal": "Juega Con Foxy",
-     "vistas": 305014,
-     "veces": 6.2
-    },
-    {
-     "id": "h7XpMWuk6IM",
-     "titulo": "Si dices RETO, eres el monstruo 😱 #GardenScience #SmartGardening #NatureSecrets #OrganicGarden",
-     "canal": "En Este Pueblo",
-     "vistas": 67777,
-     "veces": 5.1
+     "vistas": 71403,
+     "veces": 6.4
     }
    ],
-   "ventaja": -0.623
+   "ventaja": -0.523
+  },
+  {
+   "claves": [
+    "pueblo"
+   ],
+   "nombre": "Un pueblo con una regla",
+   "videos": 233,
+   "canales": 37,
+   "efecto": 0.104,
+   "chicos": {
+    "videos": 199,
+    "canales": 28,
+    "explotaron": 19,
+    "chance": 0.098
+   },
+   "fase": "quieta",
+   "antes": 0.192,
+   "hoy": 0.159,
+   "suben": 11,
+   "bajan": 10,
+   "ejemplos": [
+    {
+     "id": "Irpm0MZRvqM",
+     "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
+     "canal": "Zeki Blox",
+     "vistas": 9573988,
+     "veces": 322.6
+    },
+    {
+     "id": "IN-ZQJJOkVI",
+     "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
+     "canal": "StefanyBlox",
+     "vistas": 1416930,
+     "veces": 66.6
+    },
+    {
+     "id": "OKu3NouBNQU",
+     "titulo": "En Este Pueblo, mientras ESPERAS a alguien no envejeces 🐶 | Ashtray Blox #shorts",
+     "canal": "StoriunAI",
+     "vistas": 1595130,
+     "veces": 63.2
+    }
+   ],
+   "ventaja": -0.567
+  },
+  {
+   "claves": [
+    "ultimo"
+   ],
+   "nombre": "El último que se vaya gana",
+   "videos": 17,
+   "canales": 14,
+   "efecto": -0.066,
+   "chicos": {
+    "videos": 8,
+    "canales": 7,
+    "explotaron": 0,
+    "chance": 0.087
+   },
+   "fase": "quieta",
+   "antes": 0.01,
+   "hoy": 0.007,
+   "suben": 3,
+   "bajan": 3,
+   "ejemplos": [
+    {
+     "id": "Us2Ve5zp-J0",
+     "titulo": "El último regalo de papá… 💔 #roblox #shorts #robloxanimation",
+     "canal": "Sikelpa",
+     "vistas": 80149,
+     "veces": 5.1
+    },
+    {
+     "id": "joNIRRbQCkQ",
+     "titulo": "Nadie sale de mi examen  #roblox",
+     "canal": "BlazeFinn ",
+     "vistas": 2731311,
+     "veces": 13.6
+    },
+    {
+     "id": "QVYe86mDUO4",
+     "titulo": "Nadie Sale Hasta Acabar el EXAMEN 🔥💀",
+     "canal": "Kyzux",
+     "vistas": 4564295,
+     "veces": 10.7
+    }
+   ],
+   "ventaja": -0.738
   },
   {
    "claves": [
     "cambio"
    ],
    "nombre": "Alguien se transforma",
-   "videos": 36,
-   "canales": 20,
-   "efecto": -0.186,
+   "videos": 51,
+   "canales": 31,
+   "efecto": -0.238,
    "chicos": {
-    "videos": 7,
-    "canales": 5,
+    "videos": 19,
+    "canales": 15,
     "explotaron": 0,
-    "chance": 0.085
+    "chance": 0.056
    },
-   "fase": "nace",
+   "fase": "quieta",
    "antes": 0.02,
-   "hoy": 0.025,
-   "suben": 9,
-   "bajan": 4,
+   "hoy": 0.021,
+   "suben": 8,
+   "bajan": 6,
    "ejemplos": [
-    {
-     "id": "Z66lSeculpw",
-     "titulo": "Quien logre sacar la espada se convierte en rey",
-     "canal": "Corre Dvd",
-     "vistas": 9492639,
-     "veces": 15.5
-    },
     {
      "id": "720PwQIn1LY",
      "titulo": "Si Despierto A Mi CRUSH Me Comen 🤫",
      "canal": "Jorge Floresss",
      "vistas": 21643895,
-     "veces": 4.5
-    },
-    {
-     "id": "JMXWemUEbwc",
-     "titulo": "EN ESTE PUEBLO, AMANECES VESTIDA COMO EL CHICO QUE TE GUSTA!!!",
-     "canal": "Historias De Gela",
-     "vistas": 7567958,
-     "veces": 3.9
+     "veces": 4.4
     }
    ],
-   "ventaja": -0.657
+   "ventaja": -1.374
   }
  ],
  "mezclas": [
@@ -632,44 +618,44 @@
     "familia"
    ],
    "nombre": "La familia + Una espera eterna",
-   "videos": 9,
-   "canales": 8,
-   "efecto": 0.4,
+   "videos": 11,
+   "canales": 10,
+   "efecto": 0.628,
    "chicos": {
     "videos": 5,
     "canales": 4,
     "explotaron": 3,
-    "chance": 0.271
+    "chance": 0.279
    },
-   "fase": "baja",
-   "antes": 0.007,
+   "fase": "quieta",
+   "antes": 0.005,
    "hoy": 0.003,
    "suben": 1,
-   "bajan": 4,
+   "bajan": 3,
    "ejemplos": [
     {
      "id": "OzJ4qYwqxCU",
      "titulo": "NO HAGAS ESPERAR A TU MAMÁ 😭 #roblox #animación",
      "canal": "Noby05",
      "vistas": 3091616,
-     "veces": 35.8
+     "veces": 35.7
     },
     {
      "id": "MMKYoCJgy5E",
      "titulo": "¡MI PAPÁ LLEVA 30 AÑOS AGUANTANDO EL CIELO… Y NUNCA ME HA PODIDO ABRAZAR!!! ☁️",
      "canal": "Juega Con Foxy",
      "vistas": 980325,
-     "veces": 15.9
+     "veces": 15.6
     },
     {
      "id": "eU8LT3yryZU",
      "titulo": "¡Mi papá dice que NO está perdido! (llevamos 8 años) 🚗  #roblox #historiaderoblox #animacion",
      "canal": "Noby05",
      "vistas": 1001946,
-     "veces": 13.5
+     "veces": 11.8
     }
    ],
-   "ventaja": 1.016
+   "ventaja": 0.943
   },
   {
    "claves": [
@@ -679,15 +665,15 @@
    "nombre": "Algo prohibido + La maestra o la escuela",
    "videos": 11,
    "canales": 6,
-   "efecto": 0.397,
+   "efecto": 0.378,
    "chicos": {
     "videos": 6,
     "canales": 3,
     "explotaron": 3,
-    "chance": 0.256
+    "chance": 0.263
    },
    "fase": "baja",
-   "antes": 0.007,
+   "antes": 0.005,
    "hoy": 0.0,
    "suben": 0,
    "bajan": 3,
@@ -704,17 +690,17 @@
      "titulo": "¡LA MAESTRA PROHIBIÓ LOS CHICLES    Y SE SENTÓ EN EL MÍO!!!",
      "canal": "Juega Con Foxy",
      "vistas": 887189,
-     "veces": 13.6
+     "veces": 13.9
     },
     {
      "id": "GcVCYU9l8nc",
      "titulo": "Mi Maestra PROHIBIÓ Ir Al BAÑO... Y Llevé El Mío #roblox  #robloxshorts",
      "canal": "Custerk Roblox",
-     "vistas": 251564,
-     "veces": 12.6
+     "vistas": 251568,
+     "veces": 12.0
     }
    ],
-   "ventaja": 0.934
+   "ventaja": 0.858
   },
   {
    "claves": [
@@ -724,16 +710,16 @@
    "nombre": "Un pueblo con una regla + El crush",
    "videos": 9,
    "canales": 4,
-   "efecto": 1.038,
+   "efecto": 0.978,
    "chicos": {
     "videos": 7,
     "canales": 3,
     "explotaron": 3,
-    "chance": 0.243
+    "chance": 0.25
    },
    "fase": "quieta",
-   "antes": 0.012,
-   "hoy": 0.007,
+   "antes": 0.009,
+   "hoy": 0.006,
    "suben": 1,
    "bajan": 3,
    "ejemplos": [
@@ -741,25 +727,70 @@
      "id": "IN-ZQJJOkVI",
      "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
      "canal": "StefanyBlox",
-     "vistas": 1413037,
-     "veces": 79.7
+     "vistas": 1416930,
+     "veces": 66.6
     },
     {
      "id": "PDmmWvKJZK8",
      "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
      "canal": "StefanyBlox",
-     "vistas": 759019,
-     "veces": 42.3
+     "vistas": 760751,
+     "veces": 35.4
     },
     {
      "id": "_dg1CbDc89A",
      "titulo": "Historias de Roblox: en este pueblo nadie gana el beso de Ximena",
      "canal": "Soña Blox",
-     "vistas": 287315,
-     "veces": 8.8
+     "vistas": 287334,
+     "veces": 8.9
     }
    ],
-   "ventaja": 0.859
+   "ventaja": 0.785
+  },
+  {
+   "claves": [
+    "prohibido",
+    "pueblo"
+   ],
+   "nombre": "Un pueblo con una regla + Algo prohibido",
+   "videos": 26,
+   "canales": 18,
+   "efecto": 0.164,
+   "chicos": {
+    "videos": 20,
+    "canales": 14,
+    "explotaron": 5,
+    "chance": 0.211
+   },
+   "fase": "baja",
+   "antes": 0.019,
+   "hoy": 0.005,
+   "suben": 3,
+   "bajan": 8,
+   "ejemplos": [
+    {
+     "id": "IN-ZQJJOkVI",
+     "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
+     "canal": "StefanyBlox",
+     "vistas": 1416930,
+     "veces": 66.6
+    },
+    {
+     "id": "9g-hrA5iOZ8",
+     "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
+     "canal": "Soña Blox",
+     "vistas": 884447,
+     "veces": 27.5
+    },
+    {
+     "id": "H0382eqLfsE",
+     "titulo": "En este pueblo está prohibido decir 6 7… y hoy empieza 2027 🚫🎆 #enestepueblo #shorts",
+     "canal": "En Este Pueblo",
+     "vistas": 80191,
+     "veces": 15.6
+    }
+   ],
+   "ventaja": 0.54
   },
   {
    "claves": [
@@ -767,14 +798,14 @@
     "prohibido"
    ],
    "nombre": "Algo prohibido + La familia",
-   "videos": 5,
-   "canales": 5,
-   "efecto": -0.175,
+   "videos": 6,
+   "canales": 6,
+   "efecto": -0.185,
    "chicos": {
     "videos": 1,
     "canales": 1,
     "explotaron": 1,
-    "chance": 0.201
+    "chance": 0.211
    },
    "fase": "quieta",
    "antes": 0.001,
@@ -786,101 +817,11 @@
      "id": "9g-hrA5iOZ8",
      "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
      "canal": "Soña Blox",
-     "vistas": 884405,
+     "vistas": 884447,
      "veces": 27.5
     }
    ],
-   "ventaja": 0.585
-  },
-  {
-   "claves": [
-    "menos_yo",
-    "pueblo"
-   ],
-   "nombre": "Un pueblo con una regla + Todos menos yo",
-   "videos": 20,
-   "canales": 9,
-   "efecto": 0.237,
-   "chicos": {
-    "videos": 17,
-    "canales": 7,
-    "explotaron": 4,
-    "chance": 0.193
-   },
-   "fase": "quieta",
-   "antes": 0.034,
-   "hoy": 0.032,
-   "suben": 4,
-   "bajan": 5,
-   "ejemplos": [
-    {
-     "id": "MfINivGcX_M",
-     "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
-     "canal": "Checalita",
-     "vistas": 2557307,
-     "veces": 40.6
-    },
-    {
-     "id": "gn0V182tgiE",
-     "titulo": "En este mundo todos hacen el hus hus hus, excepto yo 🏠💨",
-     "canal": "Jossy con y",
-     "vistas": 2084503,
-     "veces": 36.4
-    },
-    {
-     "id": "Sigyp--EEq8",
-     "titulo": "En este mundo todos hacen el HUS HUS HUS  menos yo 🥊😳",
-     "canal": "Checalita",
-     "vistas": 1362329,
-     "veces": 25.9
-    }
-   ],
-   "ventaja": 0.526
-  },
-  {
-   "claves": [
-    "prohibido",
-    "pueblo"
-   ],
-   "nombre": "Un pueblo con una regla + Algo prohibido",
-   "videos": 18,
-   "canales": 12,
-   "efecto": 0.404,
-   "chicos": {
-    "videos": 12,
-    "canales": 8,
-    "explotaron": 3,
-    "chance": 0.192
-   },
-   "fase": "quieta",
-   "antes": 0.013,
-   "hoy": 0.009,
-   "suben": 3,
-   "bajan": 5,
-   "ejemplos": [
-    {
-     "id": "IN-ZQJJOkVI",
-     "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
-     "canal": "StefanyBlox",
-     "vistas": 1413037,
-     "veces": 79.7
-    },
-    {
-     "id": "9g-hrA5iOZ8",
-     "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
-     "canal": "Soña Blox",
-     "vistas": 884405,
-     "veces": 27.5
-    },
-    {
-     "id": "e5YfjemdeBk",
-     "titulo": "¡EN ESTE PUEBLO NADIE PUEDE TOCAR EL PASTO… Y HOY SALTÉ DE CABEZA!!! 🌿",
-     "canal": "Juega Con Foxy",
-     "vistas": 915814,
-     "veces": 14.9
-    }
-   ],
-   "ventaja": 0.519
+   "ventaja": 0.54
   },
   {
    "claves": [
@@ -890,16 +831,16 @@
    "nombre": "Algo prohibido + El crush",
    "videos": 7,
    "canales": 5,
-   "efecto": 0.504,
+   "efecto": 0.561,
    "chicos": {
     "videos": 2,
     "canales": 2,
     "explotaron": 1,
-    "chance": 0.186
+    "chance": 0.196
    },
    "fase": "quieta",
-   "antes": 0.006,
-   "hoy": 0.001,
+   "antes": 0.004,
+   "hoy": 0.0,
    "suben": 0,
    "bajan": 2,
    "ejemplos": [
@@ -907,11 +848,11 @@
      "id": "IN-ZQJJOkVI",
      "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
      "canal": "StefanyBlox",
-     "vistas": 1413037,
-     "veces": 79.7
+     "vistas": 1416930,
+     "veces": 66.6
     }
    ],
-   "ventaja": 0.473
+   "ventaja": 0.433
   },
   {
    "claves": [
@@ -921,16 +862,16 @@
    "nombre": "La maestra o la escuela + Una frase tomada al pie de la letra",
    "videos": 13,
    "canales": 7,
-   "efecto": 1.407,
+   "efecto": 1.358,
    "chicos": {
     "videos": 3,
     "canales": 3,
     "explotaron": 1,
-    "chance": 0.174
+    "chance": 0.183
    },
    "fase": "quieta",
-   "antes": 0.005,
-   "hoy": 0.005,
+   "antes": 0.004,
+   "hoy": 0.004,
    "suben": 1,
    "bajan": 1,
    "ejemplos": [
@@ -938,70 +879,63 @@
      "id": "8DOztaAuXUU",
      "titulo": "mi profesora me dijo que era fea frente a todos 😭💔 #roblox #brookhaven #shorts",
      "canal": "Lorenzo Blox",
-     "vistas": 668939,
-     "veces": 11.1
+     "vistas": 668981,
+     "veces": 11.2
     },
     {
      "id": "I26ccjm4aaU",
      "titulo": "Mi maestra dijo que el cero no es un número  #roblox",
      "canal": "BlazeFinn ",
-     "vistas": 2657480,
-     "veces": 20.8
+     "vistas": 2765367,
+     "veces": 18.4
     },
     {
      "id": "5Lli6EUa__M",
      "titulo": "Mi maestra dijo que vivimos en Júpiter #roblox",
      "canal": "SnowyMax",
      "vistas": 4017432,
-     "veces": 16.9
+     "veces": 15.6
     }
    ],
-   "ventaja": 0.377
+   "ventaja": 0.334
   },
   {
    "claves": [
-    "dinero",
+    "espera",
     "pueblo"
    ],
-   "nombre": "Un pueblo con una regla + Plata por hacer algo",
-   "videos": 11,
-   "canales": 7,
-   "efecto": 0.572,
+   "nombre": "Un pueblo con una regla + Una espera eterna",
+   "videos": 4,
+   "canales": 4,
+   "efecto": 0.754,
    "chicos": {
-    "videos": 10,
-    "canales": 6,
-    "explotaron": 2,
-    "chance": 0.164
+    "videos": 3,
+    "canales": 3,
+    "explotaron": 1,
+    "chance": 0.183
    },
    "fase": "quieta",
-   "antes": 0.01,
-   "hoy": 0.01,
-   "suben": 3,
-   "bajan": 2,
+   "antes": 0.001,
+   "hoy": 0.006,
+   "suben": 2,
+   "bajan": 1,
    "ejemplos": [
     {
-     "id": "Irpm0MZRvqM",
-     "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
-     "canal": "Zeki Blox",
-     "vistas": 9573988,
-     "veces": 327.0
+     "id": "OKu3NouBNQU",
+     "titulo": "En Este Pueblo, mientras ESPERAS a alguien no envejeces 🐶 | Ashtray Blox #shorts",
+     "canal": "StoriunAI",
+     "vistas": 1595130,
+     "veces": 63.2
     },
     {
-     "id": "PDmmWvKJZK8",
-     "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
-     "canal": "StefanyBlox",
-     "vistas": 759019,
-     "veces": 42.3
-    },
-    {
-     "id": "X3zKr4XCVQk",
-     "titulo": "En este pueblo te pagan $100 cada vez que parpadeás 👁️💸",
-     "canal": "Zeki Blox",
-     "vistas": 82830,
-     "veces": 6.4
+     "id": "cjfogd9vDgU",
+     "titulo": "Todos Nacemos Con ALAS, Pero A Los SIETE AÑOS Nos Las QUITAN… Mañana Le Toca A MI HERMANA 🪽💔",
+     "canal": "Gufy Green",
+     "vistas": 791122,
+     "veces": 3.0
     }
    ],
-   "ventaja": 0.292
+   "ventaja": 0.334
   },
   {
    "claves": [
@@ -1009,18 +943,18 @@
     "pueblo"
    ],
    "nombre": "Un pueblo con una regla + La familia",
-   "videos": 8,
-   "canales": 6,
-   "efecto": 0.758,
+   "videos": 9,
+   "canales": 7,
+   "efecto": 0.734,
    "chicos": {
-    "videos": 4,
-    "canales": 3,
+    "videos": 5,
+    "canales": 4,
     "explotaron": 1,
-    "chance": 0.163
+    "chance": 0.161
    },
    "fase": "quieta",
-   "antes": 0.005,
-   "hoy": 0.006,
+   "antes": 0.004,
+   "hoy": 0.004,
    "suben": 3,
    "bajan": 2,
    "ejemplos": [
@@ -1028,25 +962,108 @@
      "id": "9g-hrA5iOZ8",
      "titulo": "En este pueblo solo puedes decir \"Mamacita\"",
      "canal": "Soña Blox",
-     "vistas": 884405,
+     "vistas": 884447,
      "veces": 27.5
-    },
-    {
-     "id": "oGt_o6HsODA",
-     "titulo": "En este Pueblo NACES ATADO A TU HERMANO!!",
-     "canal": "JorgeBlox115",
-     "vistas": 27041,
-     "veces": 3.0
     },
     {
      "id": "cjfogd9vDgU",
      "titulo": "Todos Nacemos Con ALAS, Pero A Los SIETE AÑOS Nos Las QUITAN… Mañana Le Toca A MI HERMANA 🪽💔",
      "canal": "Gufy Green",
      "vistas": 791122,
-     "veces": 3.7
+     "veces": 3.0
     }
    ],
-   "ventaja": 0.283
+   "ventaja": 0.15
+  },
+  {
+   "claves": [
+    "dinero",
+    "pueblo"
+   ],
+   "nombre": "Un pueblo con una regla + Plata por hacer algo",
+   "videos": 13,
+   "canales": 9,
+   "efecto": 0.431,
+   "chicos": {
+    "videos": 12,
+    "canales": 8,
+    "explotaron": 2,
+    "chance": 0.156
+   },
+   "fase": "quieta",
+   "antes": 0.008,
+   "hoy": 0.006,
+   "suben": 2,
+   "bajan": 3,
+   "ejemplos": [
+    {
+     "id": "Irpm0MZRvqM",
+     "titulo": "EN ESTE PUEBLO, POR CADA ESCALÓN QUE BAJÁS, TE PAGAN 100 DÓLARES!!! 🤑",
+     "canal": "Zeki Blox",
+     "vistas": 9573988,
+     "veces": 322.6
+    },
+    {
+     "id": "PDmmWvKJZK8",
+     "titulo": "En Este Pueblo Subir Escaleras CUESTA DINERO... Y Mi Crush Vive Hasta Arriba 💔",
+     "canal": "StefanyBlox",
+     "vistas": 760751,
+     "veces": 35.4
+    },
+    {
+     "id": "X3zKr4XCVQk",
+     "titulo": "En este pueblo te pagan $100 cada vez que parpadeás 👁️💸",
+     "canal": "Zeki Blox",
+     "vistas": 82894,
+     "veces": 5.2
+    }
+   ],
+   "ventaja": 0.104
+  },
+  {
+   "claves": [
+    "menos_yo",
+    "pueblo"
+   ],
+   "nombre": "Un pueblo con una regla + Todos menos yo",
+   "videos": 29,
+   "canales": 10,
+   "efecto": 0.139,
+   "chicos": {
+    "videos": 26,
+    "canales": 8,
+    "explotaron": 4,
+    "chance": 0.151
+   },
+   "fase": "quieta",
+   "antes": 0.026,
+   "hoy": 0.025,
+   "suben": 4,
+   "bajan": 5,
+   "ejemplos": [
+    {
+     "id": "MfINivGcX_M",
+     "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
+     "canal": "Checalita",
+     "vistas": 2558266,
+     "veces": 37.4
+    },
+    {
+     "id": "gn0V182tgiE",
+     "titulo": "En este mundo todos hacen el hus hus hus, excepto yo 🏠💨",
+     "canal": "Jossy con y",
+     "vistas": 2087098,
+     "veces": 34.8
+    },
+    {
+     "id": "Sigyp--EEq8",
+     "titulo": "En este mundo todos hacen el HUS HUS HUS  menos yo 🥊😳",
+     "canal": "Checalita",
+     "vistas": 1362540,
+     "veces": 22.3
+    }
+   ],
+   "ventaja": 0.057
   },
   {
    "claves": [
@@ -1056,16 +1073,16 @@
    "nombre": "El crush + La maestra o la escuela",
    "videos": 8,
    "canales": 6,
-   "efecto": 0.799,
+   "efecto": 0.731,
    "chicos": {
     "videos": 0,
     "canales": 0,
     "explotaron": 0,
-    "chance": 0.134
+    "chance": 0.145
    },
    "fase": "quieta",
    "antes": 0.004,
-   "hoy": 0.004,
+   "hoy": 0.003,
    "suben": 2,
    "bajan": 3,
    "ejemplos": [
@@ -1074,174 +1091,129 @@
      "titulo": "La maestra se enamoró de mi papá  #roblox",
      "canal": "PopiAlex",
      "vistas": 13108904,
-     "veces": 19.6
+     "veces": 19.8
     },
     {
      "id": "3IsW6U30fCI",
      "titulo": "La Directora Se Enamoró de Mi PAPÁ 💀😍",
      "canal": "Kyzux",
      "vistas": 6465643,
-     "veces": 15.7
+     "veces": 12.9
     },
     {
      "id": "dzdVoy9V-Z0",
      "titulo": "El Director Nuevo Se Enamoró de Mi MAMÁ 💀😍",
      "canal": "Kyzux",
      "vistas": 1720809,
-     "veces": 5.7
+     "veces": 4.4
     }
    ],
-   "ventaja": 0.0
-  },
-  {
-   "claves": [
-    "crush",
-    "familia"
-   ],
-   "nombre": "El crush + La familia",
-   "videos": 18,
-   "canales": 7,
-   "efecto": 0.279,
-   "chicos": {
-    "videos": 0,
-    "canales": 0,
-    "explotaron": 0,
-    "chance": 0.134
-   },
-   "fase": "quieta",
-   "antes": 0.009,
-   "hoy": 0.01,
-   "suben": 2,
-   "bajan": 2,
-   "ejemplos": [
-    {
-     "id": "lGtaqv-b4Ds",
-     "titulo": "La maestra se enamoró de mi papá  #roblox",
-     "canal": "PopiAlex",
-     "vistas": 13108904,
-     "veces": 19.6
-    },
-    {
-     "id": "3IsW6U30fCI",
-     "titulo": "La Directora Se Enamoró de Mi PAPÁ 💀😍",
-     "canal": "Kyzux",
-     "vistas": 6465643,
-     "veces": 15.7
-    },
-    {
-     "id": "MBuxld5J3SA",
-     "titulo": "Mi Novia Le Dio la Silla de Mi Abuelo a su \"Amigo\" del Gym 💀🎄",
-     "canal": "Kyzux",
-     "vistas": 3422687,
-     "veces": 7.9
-    }
-   ],
-   "ventaja": 0.0
+   "ventaja": -0.001
   }
  ],
  "frases": [
   {
+   "frase": "en mi pueblo",
+   "canales": 7,
+   "antes": 2,
+   "efecto": 0.11,
+   "ejemplo": {
+    "id": "8Syt6ylNGSQ",
+    "titulo": "En Mi Pueblo La CULPA De TODO La Tiene MI HERMANA… POR LEY 😤📖",
+    "canal": "Gufy Green",
+    "vistas": 507353,
+    "veces": 2.1
+   }
+  },
+  {
    "frase": "todo lo que",
    "canales": 7,
    "antes": 3,
-   "efecto": 0.475,
+   "efecto": 0.357,
    "ejemplo": {
     "id": "0ish43p9Fe0",
     "titulo": "Todo lo que Dibuja Mi Hermana se Vuelve REAL 🖍️💀",
     "canal": "FaaatX",
     "vistas": 3501600,
-    "veces": 13.5
+    "veces": 10.8
+   }
+  },
+  {
+   "frase": "en este pueblo",
+   "canales": 18,
+   "antes": 14,
+   "efecto": 0.22,
+   "ejemplo": {
+    "id": "IN-ZQJJOkVI",
+    "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
+    "canal": "StefanyBlox",
+    "vistas": 1416930,
+    "veces": 66.6
+   }
+  },
+  {
+   "frase": "todos nacemos con",
+   "canales": 3,
+   "antes": 0,
+   "efecto": 0.187,
+   "ejemplo": {
+    "id": "mvqq9NGA8BM",
+    "titulo": "Todos Nacemos con un PRECIO en la Frente 💰💀",
+    "canal": "FaaatX",
+    "vistas": 1214880,
+    "veces": 3.9
    }
   },
   {
    "frase": "mi mama se",
    "canales": 4,
    "antes": 1,
-   "efecto": 0.048,
+   "efecto": -0.019,
    "ejemplo": {
     "id": "roubI1-VhxA",
     "titulo": "Mi MAMA se CONVIRTIÓ en PIGGY 😱",
     "canal": "HolaDupper",
     "vistas": 12261752,
-    "veces": 1.6
+    "veces": 1.4
+   }
+  },
+  {
+   "frase": "soy el unico",
+   "canales": 4,
+   "antes": 1,
+   "efecto": -0.065,
+   "ejemplo": {
+    "id": "Yjpoaep5-MY",
+    "titulo": "Soy el único alumno de mi escuela  #roblox",
+    "canal": "SnowyMax",
+    "vistas": 1061736,
+    "veces": 7.5
    }
   },
   {
    "frase": "mi crush es",
    "canales": 5,
    "antes": 2,
-   "efecto": -0.22,
+   "efecto": -0.401,
    "ejemplo": {
     "id": "EGEIsE2touM",
     "titulo": "Mi Crush Es La Presa Más Peligrosa Del Mundo",
     "canal": "FrabyESP",
-    "vistas": 4052923,
-    "veces": 1.6
+    "vistas": 4259411,
+    "veces": 1.4
    }
   },
   {
    "frase": "le dije a",
    "canales": 4,
    "antes": 1,
-   "efecto": -0.394,
+   "efecto": -0.434,
    "ejemplo": {
     "id": "5w2cvnq9Un8",
     "titulo": "Le Dije A Mi Abuelita 'Tengo HAMBRE'... Y No Paró #roblox  #robloxshorts",
     "canal": "Custerk Roblox",
-    "vistas": 31267,
-    "veces": 1.7
-   }
-  },
-  {
-   "frase": "en este pueblo si",
-   "canales": 6,
-   "antes": 4,
-   "efecto": 0.762,
-   "ejemplo": {
-    "id": "x1wIIG5SQmQ",
-    "titulo": "En este pueblo, si dos dicen «fusión»… se fusionan 😱🧍",
-    "canal": "Jossy con y",
-    "vistas": 1249524,
-    "veces": 22.8
-   }
-  },
-  {
-   "frase": "en este pueblo te",
-   "canales": 3,
-   "antes": 1,
-   "efecto": 0.504,
-   "ejemplo": {
-    "id": "X3zKr4XCVQk",
-    "titulo": "En este pueblo te pagan $100 cada vez que parpadeás 👁️💸",
-    "canal": "Zeki Blox",
-    "vistas": 82830,
-    "veces": 6.4
-   }
-  },
-  {
-   "frase": "en mi pueblo",
-   "canales": 4,
-   "antes": 2,
-   "efecto": -0.037,
-   "ejemplo": {
-    "id": "8Syt6ylNGSQ",
-    "titulo": "En Mi Pueblo La CULPA De TODO La Tiene MI HERMANA… POR LEY 😤📖",
-    "canal": "Gufy Green",
-    "vistas": 507353,
-    "veces": 2.5
-   }
-  },
-  {
-   "frase": "mi papa me",
-   "canales": 3,
-   "antes": 1,
-   "efecto": -0.56,
-   "ejemplo": {
-    "id": "bD0VPLrmAWU",
-    "titulo": "MI PAPA ME TRAICIONO PERO ME ENSEÑO BOXEO... #roblox",
-    "canal": "GATUXPRO",
-    "vistas": 8452002,
-    "veces": 3.3
+    "vistas": 31268,
+    "veces": 1.5
    }
   }
  ]

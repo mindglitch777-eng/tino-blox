@@ -1,69 +1,69 @@
 {
- "hecho": "2027-01-01T20:23+00:00",
+ "hecho": "2027-01-01T20:24+00:00",
  "modelo_de": "2027-01-01",
- "normal": 6339,
+ "normal": 5033,
  "formatos": {
   "A": {
-   "efecto": 0.016,
+   "efecto": -0.012,
    "duda": 0.8,
    "propios": 0
   },
   "B": {
-   "efecto": -0.047,
+   "efecto": 0.243,
    "duda": 0.716,
    "propios": 1
   },
   "C": {
-   "efecto": 0.272,
+   "efecto": 0.52,
    "duda": 0.533,
    "propios": 5
   },
   "D": {
-   "efecto": 0.326,
+   "efecto": 0.388,
    "duda": 0.716,
    "propios": 1
   },
   "E": {
-   "efecto": 0.403,
+   "efecto": 0.147,
    "duda": 0.8,
    "propios": 0
   },
   "F": {
-   "efecto": 1.518,
+   "efecto": 1.439,
    "duda": 0.8,
    "propios": 0
   }
  },
  "duraciones": {
   "60 a 90 s": {
-   "efecto": -0.032,
+   "efecto": -0.155,
    "duda": 0.8,
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.15,
+   "efecto": 0.242,
    "duda": 0.605,
    "propios": 3
   },
   "110 a 125 s": {
-   "efecto": 0.905,
+   "efecto": 0.98,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.401,
+   "efecto": 0.468,
    "duda": 0.716,
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.293,
+   "efecto": -0.178,
    "duda": 0.653,
    "propios": 2
   },
   "21:00": {
-   "efecto": 0.222,
+   "efecto": 0.345,
    "duda": 0.566,
    "propios": 4
   }
@@ -110,8 +110,8 @@
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
-   "veces": 4.02,
-   "y": 2.0071369446063794,
+   "veces": 5.06,
+   "y": 2.339866517200664,
    "retencion": null
   },
   {
@@ -134,8 +134,8 @@
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 4.17,
-   "y": 2.060261346649439,
+   "veces": 5.25,
+   "y": 2.3929817371515423,
    "retencion": null
   },
   {
@@ -158,8 +158,8 @@
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
-   "veces": 0.79,
-   "y": -0.3326924012261131,
+   "veces": 1.0,
+   "y": 0.0,
    "retencion": null
   },
   {
@@ -180,8 +180,8 @@
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 0.76,
-   "y": -0.40081047179012885,
+   "veces": 0.95,
+   "y": -0.0680933834024493,
    "retencion": null
   },
   {
@@ -191,8 +191,8 @@
    "vistas": 3026,
    "likes": 59,
    "dias": 1.8,
-   "maduras": 6862,
-   "impulso": 1535,
+   "maduras": 6846,
+   "impulso": 1533,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -204,19 +204,19 @@
    "mecanismo": "otro",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 1.08,
-   "y": 0.11441658495970874,
+   "veces": 1.36,
+   "y": 0.4436877709989778,
    "retencion": null
   },
   {
    "id": "Um_I1KNzqJc",
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
-   "vistas": 1423,
+   "vistas": 1435,
    "likes": 18,
    "dias": 1.0,
-   "maduras": 2355,
-   "impulso": 373,
+   "maduras": 2400,
+   "impulso": 386,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -227,8 +227,8 @@
    "mecanismo": "al_pie_de_la_letra",
    "banda": "menos de 60 s",
    "hora": "17:00",
-   "veces": 0.37,
-   "y": -1.4281862964067618,
+   "veces": 0.48,
+   "y": -1.068359037516993,
    "retencion": null
   },
   {
@@ -238,7 +238,7 @@
    "vistas": 1198,
    "likes": 19,
    "dias": 0.8,
-   "maduras": 6339,
+   "maduras": 5011,
    "impulso": null,
    "momento": "midiendo",
    "etapa": "en prueba",
@@ -251,12 +251,12 @@
    "banda": "menos de 60 s",
    "hora": "21:00",
    "veces": 1.0,
-   "y": 0.0,
+   "y": -0.006262616300574751,
    "retencion": null
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,17 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,25 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]
