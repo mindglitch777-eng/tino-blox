@@ -1,7 +1,7 @@
 {
- "hecho": "2027-01-01T10:54+00:00",
+ "hecho": "2027-01-01T10:55+00:00",
  "modelo_de": "2027-01-01",
- "normal": 8967,
+ "normal": 8963,
  "formatos": {
   "A": {
    "efecto": 0.016,
@@ -14,7 +14,7 @@
    "propios": 1
   },
   "C": {
-   "efecto": 0.565,
+   "efecto": 0.566,
    "duda": 0.566,
    "propios": 4
   },
@@ -36,7 +36,7 @@
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.21,
+   "efecto": 0.211,
    "duda": 0.605,
    "propios": 3
   },
@@ -85,13 +85,13 @@
    "vistas": 25465,
    "likes": 359,
    "dias": 5.7,
-   "maduras": 37960,
+   "maduras": 37957,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 4.23,
-   "y": 2.0816681450606827
+   "y": 2.0822186263753886
   },
   {
    "id": "DwT5H4N92Ks",
@@ -100,13 +100,13 @@
    "vistas": 26189,
    "likes": 489,
    "dias": 4.2,
-   "maduras": 44258,
+   "maduras": 44257,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
    "veces": 4.94,
-   "y": 2.3031410042978377
+   "y": 2.3037701241896538
   },
   {
    "id": "pUr0lxMBUqg",
@@ -121,7 +121,7 @@
    "banda": "90 a 110 s",
    "hora": "17:00",
    "veces": 0.94,
-   "y": -0.09316504577150869
+   "y": -0.09253701337214863
   },
   {
    "id": "TSkNJGfE--M",
@@ -136,7 +136,7 @@
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.93,
-   "y": -0.10561807722185772
+   "y": -0.10499065196937889
   },
   {
    "id": "bPLees2RJCc",
@@ -145,7 +145,7 @@
    "vistas": 3010,
    "likes": 58,
    "dias": 1.4,
-   "maduras": 8967,
+   "maduras": 8963,
    "formato": "C",
    "mecanismo": "otro",
    "banda": "90 a 110 s",
