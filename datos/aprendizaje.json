@@ -1,7 +1,7 @@
 {
- "hecho": "2027-01-01T22:49+00:00",
+ "hecho": "2027-01-01T23:06+00:00",
  "modelo_de": "2027-01-01",
- "normal": 5048,
+ "normal": 5046,
  "formatos": {
   "A": {
    "efecto": -0.012,
@@ -14,12 +14,12 @@
    "propios": 1
   },
   "C": {
-   "efecto": 0.503,
+   "efecto": 0.501,
    "duda": 0.533,
    "propios": 5
   },
   "D": {
-   "efecto": 0.343,
+   "efecto": 0.338,
    "duda": 0.716,
    "propios": 1
   },
@@ -41,7 +41,7 @@
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.23,
+   "efecto": 0.229,
    "duda": 0.605,
    "propios": 3
   },
@@ -58,12 +58,12 @@
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.189,
+   "efecto": -0.19,
    "duda": 0.653,
    "propios": 2
   },
   "21:00": {
-   "efecto": 0.306,
+   "efecto": 0.302,
    "duda": 0.566,
    "propios": 4
   }
@@ -111,7 +111,7 @@
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 5.05,
-   "y": 2.3356801193682823,
+   "y": 2.3362579204039617,
    "retencion": null
   },
   {
@@ -121,8 +121,8 @@
    "vistas": 26211,
    "likes": 491,
    "dias": 4.7,
-   "maduras": 26416,
-   "impulso": 82,
+   "maduras": 26413,
+   "impulso": 81,
    "momento": "frenado",
    "etapa": "tope de la prueba",
    "ingredientes": [
@@ -135,7 +135,7 @@
    "banda": "110 a 125 s",
    "hora": "21:00",
    "veces": 5.23,
-   "y": 2.387601234490958,
+   "y": 2.388054883356091,
    "retencion": null
   },
   {
@@ -145,8 +145,8 @@
    "vistas": 4873,
    "likes": 77,
    "dias": 4.1,
-   "maduras": 5048,
-   "impulso": 70,
+   "maduras": 5046,
+   "impulso": 69,
    "momento": "frenado",
    "etapa": "no pasó la prueba",
    "ingredientes": [
@@ -169,7 +169,7 @@
    "vistas": 4746,
    "likes": 87,
    "dias": 3.8,
-   "maduras": 4796,
+   "maduras": 4795,
    "impulso": 20,
    "momento": "frenado",
    "etapa": "no pasó la prueba",
@@ -181,7 +181,7 @@
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.95,
-   "y": -0.0739045552758071,
+   "y": -0.07349583123341735,
    "retencion": null
   },
   {
@@ -191,8 +191,8 @@
    "vistas": 3032,
    "likes": 59,
    "dias": 1.9,
-   "maduras": 6494,
-   "impulso": 1385,
+   "maduras": 6453,
+   "impulso": 1369,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -204,8 +204,8 @@
    "mecanismo": "otro",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 1.29,
-   "y": 0.36345056702816503,
+   "veces": 1.28,
+   "y": 0.3550264658392828,
    "retencion": null
   },
   {
@@ -215,8 +215,8 @@
    "vistas": 1435,
    "likes": 18,
    "dias": 1.1,
-   "maduras": 2303,
-   "impulso": 347,
+   "maduras": 2292,
+   "impulso": 343,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -227,8 +227,8 @@
    "mecanismo": "al_pie_de_la_letra",
    "banda": "menos de 60 s",
    "hora": "17:00",
-   "veces": 0.46,
-   "y": -1.132167827402919,
+   "veces": 0.45,
+   "y": -1.1379465863364213,
    "retencion": null
   },
   {
@@ -238,7 +238,7 @@
    "vistas": 1212,
    "likes": 20,
    "dias": 1.0,
-   "maduras": 4298,
+   "maduras": 4223,
    "impulso": null,
    "momento": "midiendo",
    "etapa": "en prueba",
@@ -250,8 +250,8 @@
    "mecanismo": "otro",
    "banda": "menos de 60 s",
    "hora": "21:00",
-   "veces": 0.85,
-   "y": -0.23174952805984408,
+   "veces": 0.84,
+   "y": -0.2566738059834041,
    "retencion": null
   }
  ],
