@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T20:24+00:00",
+ "hecho": "2027-01-01T20:28+00:00",
  "libres": 74,
  "stock": {
   "A": 12,
@@ -91,27 +91,27 @@
   }
  ],
  "cupo": {
-  "A": 3,
+  "A": 4,
   "B": 3,
   "C": 3,
   "D": 2,
-  "E": 2,
-  "F": 8
+  "E": 3,
+  "F": 6
  },
  "semana": "2027-01-10",
  "plan": [
   {
    "sale": "2027-01-10 12:00",
-   "formato": "B",
-   "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
-   "escala": "la historia avanza un minuto por año",
-   "pista": "el dato del principio que resuelve todo",
-   "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.512,
-   "novedad": 0.86,
+   "formato": "A",
+   "titulo": "Toda La Escuela FINGE Que Mi Crush No Existe... Y Yo Ya La Invité A Salir",
+   "escala": "una silla vacía, apuestas, la foto escolar con un hueco",
+   "pista": "ella tampoco ve a la maestra",
+   "mecanismo": "todos_menos_yo",
+   "puntos": 0.41,
+   "novedad": 0.81,
    "porque": [
-    "familia exagerada rinde 1,2 veces lo normal",
-    "la familia explotó en 18 de 90 videos de canales chicos",
+    "crush imposible rinde 1,0 veces lo normal",
+    "todos fingen explotó en 5 de 7 videos de canales chicos",
     "nadie lo hizo parecido"
    ]
   },
@@ -132,16 +132,16 @@
   },
   {
    "sale": "2027-01-10 21:00",
-   "formato": "D",
-   "titulo": "Todo Mi Barrio FINGE Que Soy Millonario... Y Hoy Vino El Banco A Verificar",
-   "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
-   "pista": "la alcancía que nadie quiso romper",
-   "mecanismo": "todos_menos_yo",
-   "puntos": 0.837,
-   "novedad": 0.85,
+   "formato": "E",
+   "titulo": "En Este Pueblo Está PROHIBIDO Ayudar... Y Mi Maestra Se Cayó En Un Pozo",
+   "escala": "ayudas disfrazadas de accidente, el pozo se vuelve turístico, media escuela adentro",
+   "pista": "el cartel de la ley tiene una palabra tapada con barro",
+   "mecanismo": "prohibido",
+   "puntos": 0.382,
+   "novedad": 0.81,
    "porque": [
-    "regla loca o dinero rinde 1,3 veces lo normal",
-    "todos fingen explotó en 5 de 7 videos de canales chicos",
+    "pueblo con una regla rinde 1,1 veces lo normal",
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
     "nadie lo hizo parecido"
    ]
   },
@@ -162,16 +162,16 @@
   },
   {
    "sale": "2027-01-11 17:00",
-   "formato": "C",
-   "titulo": "El Director PROHIBIÓ Cumplir Años... Y Sigo En Primer Grado Con Barba",
-   "escala": "cumpleaños clandestinos, velas de contrabando, abuelos en el recreo",
-   "pista": "la torta escondida en la oficina del director",
-   "mecanismo": "prohibido",
-   "puntos": 0.802,
-   "novedad": 0.82,
+   "formato": "D",
+   "titulo": "Todo Mi Barrio FINGE Que Soy Millonario... Y Hoy Vino El Banco A Verificar",
+   "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
+   "pista": "la alcancía que nadie quiso romper",
+   "mecanismo": "todos_menos_yo",
+   "puntos": 0.839,
+   "novedad": 0.85,
    "porque": [
-    "escuela absurda rinde 1,4 veces lo normal",
-    "una espera eterna explotó en 6 de 13 videos de canales chicos",
+    "regla loca o dinero rinde 1,3 veces lo normal",
+    "todos fingen explotó en 5 de 7 videos de canales chicos",
     "nadie lo hizo parecido"
    ]
   },
@@ -192,17 +192,17 @@
   },
   {
    "sale": "2027-01-12 12:00",
-   "formato": "E",
-   "titulo": "En Este Pueblo Te COBRAN Por Cada Abrazo... Y Mi Abuela Ya Debe Tres Casas",
-   "escala": "abrazos en cuotas, contrabando de abrazos de noche, la abuela presa por cariñosa",
-   "pista": "el papelito que la abuela le mete en el bolsillo a cada uno",
-   "mecanismo": "pago_por_accion",
-   "puntos": -0.086,
-   "novedad": 0.79,
+   "formato": "D",
+   "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
+   "escala": "cosquillas legales, payasos, un burro con sombrero",
+   "pista": "el señor nunca se había reído",
+   "mecanismo": "otro",
+   "puntos": 0.25,
+   "novedad": 0.84,
    "porque": [
-    "pueblo con una regla rinde 1,1 veces lo normal",
-    "la familia explotó en 18 de 90 videos de canales chicos",
-    "hay algo parecido, pero con otra vuelta"
+    "regla loca o dinero rinde 1,3 veces lo normal",
+    "plata por hacer algo explotó en 4 de 20 videos de canales chicos",
+    "nadie lo hizo parecido"
    ]
   },
   {
@@ -223,35 +223,80 @@
   {
    "sale": "2027-01-12 21:00",
    "formato": "A",
-   "titulo": "Toda La Escuela FINGE Que Mi Crush No Existe... Y Yo Ya La Invité A Salir",
-   "escala": "una silla vacía, apuestas, la foto escolar con un hueco",
-   "pista": "ella tampoco ve a la maestra",
-   "mecanismo": "todos_menos_yo",
-   "puntos": 0.41,
-   "novedad": 0.81,
+   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
+   "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
+   "pista": "el botón del piso que no existe",
+   "mecanismo": "prohibido",
+   "puntos": 0.048,
+   "novedad": 0.74,
    "porque": [
     "crush imposible rinde 1,0 veces lo normal",
-    "todos fingen explotó en 5 de 7 videos de canales chicos",
-    "nadie lo hizo parecido"
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
    ]
   },
   {
    "sale": "2027-01-13 12:00",
-   "formato": "C",
-   "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
-   "escala": "respuestas inventadas, un libro de texto falso, el presidente cita el libro",
-   "pista": "la única pregunta que ella tampoco supo",
-   "mecanismo": "prohibido",
-   "puntos": 0.762,
-   "novedad": 0.82,
+   "formato": "B",
+   "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
+   "escala": "secretos de cada piso, el edificio cree que hay un espía",
+   "pista": "los vecinos también escuchaban",
+   "mecanismo": "otro",
+   "puntos": 0.153,
+   "novedad": 0.86,
    "porque": [
-    "escuela absurda rinde 1,4 veces lo normal",
-    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "familia exagerada rinde 1,2 veces lo normal",
+    "la familia explotó en 18 de 90 videos de canales chicos",
     "nadie lo hizo parecido"
    ]
   },
   {
    "sale": "2027-01-13 17:00",
+   "formato": "E",
+   "titulo": "En Este Pueblo Te COBRAN Por Cada Abrazo... Y Mi Abuela Ya Debe Tres Casas",
+   "escala": "abrazos en cuotas, contrabando de abrazos de noche, la abuela presa por cariñosa",
+   "pista": "el papelito que la abuela le mete en el bolsillo a cada uno",
+   "mecanismo": "pago_por_accion",
+   "puntos": -0.086,
+   "novedad": 0.79,
+   "porque": [
+    "pueblo con una regla rinde 1,1 veces lo normal",
+    "la familia explotó en 18 de 90 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
+  },
+  {
+   "sale": "2027-01-13 21:00",
+   "formato": "B",
+   "titulo": "Mi Abuelo Dijo \"Te Lo Cuento RÁPIDO\"... Y Ya Terminé La Secundaria",
+   "escala": "la historia avanza un minuto por año",
+   "pista": "el dato del principio que resuelve todo",
+   "mecanismo": "al_pie_de_la_letra",
+   "puntos": 0.512,
+   "novedad": 0.86,
+   "porque": [
+    "familia exagerada rinde 1,2 veces lo normal",
+    "la familia explotó en 18 de 90 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-14 12:00",
+   "formato": "A",
+   "titulo": "Está PROHIBIDO Mirar A Mi Crush Más De TRES Segundos... Y Parpadeo Lento",
+   "escala": "lentes de sol, un cronómetro oficial, un juicio por cuatro segundos",
+   "pista": "ella siempre cuenta en voz baja",
+   "mecanismo": "prohibido",
+   "puntos": 0.031,
+   "novedad": 0.73,
+   "porque": [
+    "crush imposible rinde 1,0 veces lo normal",
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "hay algo parecido, pero con otra vuelta"
+   ]
+  },
+  {
+   "sale": "2027-01-14 17:00",
    "formato": "F",
    "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
    "escala": "faltan todos el octavo día, el calendario nuevo, un feriado que nadie puede probar",
@@ -266,7 +311,22 @@
    ]
   },
   {
-   "sale": "2027-01-13 21:00",
+   "sale": "2027-01-14 21:00",
+   "formato": "C",
+   "titulo": "Me Tocó Cuidar El HÁMSTER Del Salón... Y Volvió Con Título",
+   "escala": "le enseña matemática, corrige exámenes, da clases",
+   "pista": "la jaula estaba abierta desde el viernes",
+   "mecanismo": "otro",
+   "puntos": 0.464,
+   "novedad": 0.86,
+   "porque": [
+    "escuela absurda rinde 1,4 veces lo normal",
+    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-15 12:00",
    "formato": "A",
    "titulo": "Le Mandé FLORES A Mi Crush... Y Llegaron A La Casa Del Director",
    "escala": "el director cree tener admirador; responde con poemas",
@@ -277,66 +337,6 @@
    "porque": [
     "crush imposible rinde 1,0 veces lo normal",
     "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
-    "hay algo parecido, pero con otra vuelta"
-   ]
-  },
-  {
-   "sale": "2027-01-14 12:00",
-   "formato": "B",
-   "titulo": "Mi Familia PROHIBIÓ Ganarle A Mi ABUELO... Y Llegó Un Nene Que No Sabía",
-   "escala": "partidas amañadas, un árbitro comprado, estadio lleno",
-   "pista": "el abuelo deja siempre una ficha sin mover",
-   "mecanismo": "prohibido",
-   "puntos": 0.481,
-   "novedad": 0.84,
-   "porque": [
-    "familia exagerada rinde 1,2 veces lo normal",
-    "algo prohibido explotó en 10 de 32 videos de canales chicos",
-    "nadie lo hizo parecido"
-   ]
-  },
-  {
-   "sale": "2027-01-14 17:00",
-   "formato": "F",
-   "titulo": "Mi Maestra Dijo Que Dos Más Dos Es PEZ... Y Aprobó Toda La Escuela",
-   "escala": "cuentas con pescado, el supermercado cobra en peces, un banco con pileta",
-   "pista": "la pecera del aula tiene cuatro peces",
-   "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.661,
-   "novedad": 0.8,
-   "porque": [
-    "la maestra dice un disparate rinde 2,7 veces lo normal",
-    "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
-    "nadie lo hizo parecido"
-   ]
-  },
-  {
-   "sale": "2027-01-14 21:00",
-   "formato": "D",
-   "titulo": "Un Señor Me Paga Por NO Reírme... Y Contrató A Mi Tío",
-   "escala": "cosquillas legales, payasos, un burro con sombrero",
-   "pista": "el señor nunca se había reído",
-   "mecanismo": "otro",
-   "puntos": 0.248,
-   "novedad": 0.84,
-   "porque": [
-    "regla loca o dinero rinde 1,3 veces lo normal",
-    "plata por hacer algo explotó en 4 de 20 videos de canales chicos",
-    "nadie lo hizo parecido"
-   ]
-  },
-  {
-   "sale": "2027-01-15 12:00",
-   "formato": "A",
-   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
-   "escala": "citas de nueve segundos, muebles adentro, boda de su maestra adentro",
-   "pista": "el botón del piso que no existe",
-   "mecanismo": "prohibido",
-   "puntos": 0.048,
-   "novedad": 0.74,
-   "porque": [
-    "crush imposible rinde 1,0 veces lo normal",
-    "algo prohibido explotó en 10 de 32 videos de canales chicos",
     "hay algo parecido, pero con otra vuelta"
    ]
   },
@@ -357,6 +357,21 @@
   },
   {
    "sale": "2027-01-15 21:00",
+   "formato": "B",
+   "titulo": "Mi Familia PROHIBIÓ Ganarle A Mi ABUELO... Y Llegó Un Nene Que No Sabía",
+   "escala": "partidas amañadas, un árbitro comprado, estadio lleno",
+   "pista": "el abuelo deja siempre una ficha sin mover",
+   "mecanismo": "prohibido",
+   "puntos": 0.481,
+   "novedad": 0.84,
+   "porque": [
+    "familia exagerada rinde 1,2 veces lo normal",
+    "algo prohibido explotó en 10 de 32 videos de canales chicos",
+    "nadie lo hizo parecido"
+   ]
+  },
+  {
+   "sale": "2027-01-16 12:00",
    "formato": "E",
    "titulo": "En Este Pueblo Te Borran Del Mapa Si Te OLVIDAN... Y Hoy Nadie Me Saludó",
    "escala": "pone su nombre en el pan, desfile propio, su casa empieza a faltar",
@@ -370,48 +385,33 @@
    ]
   },
   {
-   "sale": "2027-01-16 12:00",
-   "formato": "F",
-   "titulo": "Mi Maestra Dijo Que Las Papas Son ANIMALES... Y Mi Mamá Adoptó Una",
-   "escala": "paseo con correa, veterinario, marcha por los derechos de la papa",
-   "pista": "la papa aparece cada mañana en otro lugar",
+   "sale": "2027-01-16 17:00",
+   "formato": "C",
+   "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
+   "escala": "entrenador, porras, relevos, cena en el salón",
+   "pista": "la tortuga ya había entregado",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.594,
-   "novedad": 0.74,
+   "puntos": 0.721,
+   "novedad": 0.79,
    "porque": [
-    "la maestra dice un disparate rinde 2,7 veces lo normal",
+    "escuela absurda rinde 1,4 veces lo normal",
     "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
     "hay algo parecido, pero con otra vuelta"
-   ]
-  },
-  {
-   "sale": "2027-01-16 17:00",
-   "formato": "B",
-   "titulo": "Mi Mamá Puso La Tele Más BAJITO... Y Escuchamos Todo Lo Que Dicen Los Vecinos",
-   "escala": "secretos de cada piso, el edificio cree que hay un espía",
-   "pista": "los vecinos también escuchaban",
-   "mecanismo": "otro",
-   "puntos": 0.153,
-   "novedad": 0.86,
-   "porque": [
-    "familia exagerada rinde 1,2 veces lo normal",
-    "la familia explotó en 18 de 90 videos de canales chicos",
-    "nadie lo hizo parecido"
    ]
   },
   {
    "sale": "2027-01-16 21:00",
    "formato": "F",
-   "titulo": "Mi Maestra Dijo Que Tenemos DOS Sombras... Y Me Falta Una",
-   "escala": "carteles de sombra perdida, una sombra impostora, la policía mide sombras",
-   "pista": "la segunda sombra aparece solo cuando miente",
+   "titulo": "Mi Maestra Dijo Que Dos Más Dos Es PEZ... Y Aprobó Toda La Escuela",
+   "escala": "cuentas con pescado, el supermercado cobra en peces, un banco con pileta",
+   "pista": "la pecera del aula tiene cuatro peces",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.542,
-   "novedad": 0.7,
+   "puntos": 1.661,
+   "novedad": 0.8,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
     "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
-    "hay algo parecido, pero con otra vuelta"
+    "nadie lo hizo parecido"
    ]
   }
  ]

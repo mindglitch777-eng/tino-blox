@@ -2,8 +2,8 @@
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "9 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -13,19 +13,17 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
-   "resumen": "1053 videos de 73 canales por RSS público",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
+   "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
-   "notas": [
-    "falta el secreto YT_API_KEY"
-   ]
+   "notas": []
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -33,8 +31,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "267 videos explotaron en 14 días; el formato más fuerte es la maestra dice un disparate",
    "bien": true,
    "error": null,
@@ -42,8 +40,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "aprendió de 7 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
@@ -51,17 +49,17 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
-   "resumen": "74 premisas listas; semana del 10/1 con 3 de crush imposible, 3 de familia exagerada, 3 de escuela absurda, 2 de regla loca o dinero, 2 de pueblo con una regla, 8 de la maestra dice un disparate",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
+   "resumen": "74 premisas listas; semana del 10/1 con 4 de crush imposible, 3 de familia exagerada, 3 de escuela absurda, 2 de regla loca o dinero, 3 de pueblo con una regla, 6 de la maestra dice un disparate",
    "bien": true,
    "error": null,
    "notas": []
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
@@ -69,8 +67,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -78,8 +76,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -87,8 +85,8 @@
   },
   "olero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:24+00:00",
-   "intento": "2027-01-01T20:24+00:00",
+   "ultimo_ok": "2027-01-01T20:28+00:00",
+   "intento": "2027-01-01T20:28+00:00",
    "resumen": "2582 videos leídos; lo que más hace explotar a canales chicos: todos fingen (5 de 7)",
    "bien": true,
    "error": null,

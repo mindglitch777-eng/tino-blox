@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T20:24+00:00",
+ "hecho": "2027-01-01T20:28+00:00",
  "modelo_de": "2027-01-01",
  "normal": 5033,
  "formatos": {
@@ -19,7 +19,7 @@
    "propios": 5
   },
   "D": {
-   "efecto": 0.388,
+   "efecto": 0.39,
    "duda": 0.716,
    "propios": 1
   },
@@ -63,7 +63,7 @@
    "propios": 2
   },
   "21:00": {
-   "efecto": 0.345,
+   "efecto": 0.346,
    "duda": 0.566,
    "propios": 4
   }
@@ -111,7 +111,7 @@
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 5.06,
-   "y": 2.339866517200664,
+   "y": 2.3400146365961976,
    "retencion": null
   },
   {
@@ -121,7 +121,7 @@
    "vistas": 26211,
    "likes": 491,
    "dias": 4.6,
-   "maduras": 26439,
+   "maduras": 26438,
    "impulso": 91,
    "momento": "frenado",
    "etapa": "tope de la prueba",
@@ -135,7 +135,7 @@
    "banda": "110 a 125 s",
    "hora": "21:00",
    "veces": 5.25,
-   "y": 2.3929817371515423,
+   "y": 2.3930932720907503,
    "retencion": null
   },
   {
@@ -181,7 +181,7 @@
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.95,
-   "y": -0.0680933834024493,
+   "y": -0.06799500655363655,
    "retencion": null
   },
   {
@@ -191,8 +191,8 @@
    "vistas": 3026,
    "likes": 59,
    "dias": 1.8,
-   "maduras": 6846,
-   "impulso": 1533,
+   "maduras": 6838,
+   "impulso": 1529,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -205,7 +205,7 @@
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 1.36,
-   "y": 0.4436877709989778,
+   "y": 0.4422518487362631,
    "retencion": null
   },
   {
@@ -215,8 +215,8 @@
    "vistas": 1435,
    "likes": 18,
    "dias": 1.0,
-   "maduras": 2400,
-   "impulso": 386,
+   "maduras": 2397,
+   "impulso": 385,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -228,17 +228,17 @@
    "banda": "menos de 60 s",
    "hora": "17:00",
    "veces": 0.48,
-   "y": -1.068359037516993,
+   "y": -1.0699982918411857,
    "retencion": null
   },
   {
    "id": "BKymsFNfTYY",
    "titulo": "Mi Hermano Me VENDIÓ Por Un Helado... Y Terminé Valiendo Un MILLÓN",
    "publicado": "2027-01-01T00:00:14+00:00",
-   "vistas": 1198,
-   "likes": 19,
-   "dias": 0.8,
-   "maduras": 5011,
+   "vistas": 1209,
+   "likes": 20,
+   "dias": 0.9,
+   "maduras": 5033,
    "impulso": null,
    "momento": "midiendo",
    "etapa": "en prueba",
@@ -251,7 +251,7 @@
    "banda": "menos de 60 s",
    "hora": "21:00",
    "veces": 1.0,
-   "y": -0.006262616300574751,
+   "y": -5.088759769335611e-05,
    "retencion": null
   }
  ],
