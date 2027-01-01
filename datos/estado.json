@@ -1,31 +1,33 @@
 {
- "hecho": "2027-01-01T03:48+00:00",
+ "hecho": "2027-01-01T10:50+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
-   "seguidas": 1,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "6 videos del canal por RSS público",
-   "bien": false,
-   "error": "SinDatos: falta el secreto YT_API_KEY; el RSS de YouTube no respondió para ningún canal",
+   "seguidas": 0,
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "7 videos del canal por RSS público",
+   "bien": true,
+   "error": null,
    "notas": [
     "falta el secreto YT_API_KEY"
    ]
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "el nicho ya se midió hoy",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "594 videos de 42 canales por RSS público",
    "bien": true,
    "error": null,
-   "notas": []
+   "notas": [
+    "falta el secreto YT_API_KEY"
+   ]
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -33,17 +35,17 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "199 videos explotaron en 14 días; el formato más fuerte es regla loca o dinero",
    "bien": true,
    "error": null,
    "notas": []
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "aprendió de 5 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
@@ -51,8 +53,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "viernes: el plan de la semana del 10/1 queda fijo para producirlo",
    "bien": true,
    "error": null,
@@ -60,17 +62,17 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "21 partituras de 117 segundos, unas 390 palabras cada una",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
    "notas": []
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -78,8 +80,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2026-12-31T22:50+00:00",
+   "ultimo_ok": "2027-01-01T03:48+00:00",
+   "intento": "2027-01-01T03:48+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -87,8 +89,8 @@
   }
  },
  "pruebas": {
-  "hecho": "2026-12-31T22:50+00:00",
-  "pasaron": 69,
+  "hecho": "2027-01-01T10:50+00:00",
+  "pasaron": 71,
   "fallaron": 0
  },
  "canal": [
@@ -101,12 +103,29 @@
  ],
  "videos": [
   {
+   "id": "BKymsFNfTYY",
+   "titulo": "Mi Hermano Me VENDIÓ Por Un Helado... Y Terminé Valiendo Un MILLÓN",
+   "publicado": "2027-01-01T00:00:14+00:00",
+   "dura": null,
+   "vistas": 1191,
+   "likes": 19,
+   "comentarios": null,
+   "veces": null,
+   "formato": null,
+   "serie": [
+    [
+     "2027-01-01T10:50+00:00",
+     1191
+    ]
+   ]
+  },
+  {
    "id": "Um_I1KNzqJc",
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
    "dura": null,
-   "vistas": 1088,
-   "likes": 17,
+   "vistas": 1428,
+   "likes": 16,
    "comentarios": null,
    "veces": null,
    "formato": null,
@@ -114,6 +133,10 @@
     [
      "2026-12-31T22:50+00:00",
      1088
+    ],
+    [
+     "2027-01-01T10:50+00:00",
+     1428
     ]
    ]
   },
@@ -122,10 +145,10 @@
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
    "dura": 107,
-   "vistas": 1648,
-   "likes": 51,
+   "vistas": 3010,
+   "likes": 58,
    "comentarios": null,
-   "veces": 0.63,
+   "veces": 1.0,
    "formato": "C",
    "serie": [
     [
@@ -155,6 +178,10 @@
     [
      "2026-12-31T22:50+00:00",
      1648
+    ],
+    [
+     "2027-01-01T10:50+00:00",
+     3010
     ]
    ]
   },
@@ -163,10 +190,10 @@
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
    "dura": 105,
-   "vistas": 4726,
+   "vistas": 4743,
    "likes": 87,
    "comentarios": null,
-   "veces": 1.0,
+   "veces": 0.93,
    "formato": "B",
    "serie": [
     [
@@ -196,6 +223,10 @@
     [
      "2026-12-31T22:50+00:00",
      4726
+    ],
+    [
+     "2027-01-01T10:50+00:00",
+     4743
     ]
    ]
   },
@@ -204,10 +235,10 @@
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
    "dura": 107,
-   "vistas": 4803,
+   "vistas": 4850,
    "likes": 76,
    "comentarios": null,
-   "veces": 0.99,
+   "veces": 0.94,
    "formato": "C",
    "serie": [
     [
@@ -237,6 +268,10 @@
     [
      "2026-12-31T22:50+00:00",
      4803
+    ],
+    [
+     "2027-01-01T10:50+00:00",
+     4850
     ]
    ]
   },
@@ -245,10 +280,10 @@
    "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
    "publicado": "2026-12-28T05:24:18Z",
    "dura": 114,
-   "vistas": 26129,
-   "likes": 487,
+   "vistas": 26194,
+   "likes": 489,
    "comentarios": null,
-   "veces": 4.84,
+   "veces": 4.93,
    "formato": "C",
    "serie": [
     [
@@ -278,6 +313,10 @@
     [
      "2026-12-31T22:50+00:00",
      26129
+    ],
+    [
+     "2027-01-01T10:50+00:00",
+     26194
     ]
    ]
   },
@@ -286,10 +325,10 @@
    "titulo": "Mi Maestra PROHIBIÓ Llegar TARDE... Y Nunca  #shorts #roblox #historias #niños #historyshorts",
    "publicado": "2026-12-26T17:10:19Z",
    "dura": 112,
-   "vistas": 25456,
+   "vistas": 25465,
    "likes": 359,
    "comentarios": null,
-   "veces": 3.82,
+   "veces": 4.23,
    "formato": "C",
    "serie": [
     [
@@ -297,59 +336,59 @@
      25453
     ],
     [
-     "2026-12-31T22:50+00:00",
-     25456
+     "2027-01-01T10:50+00:00",
+     25465
     ]
    ]
   }
  ],
  "nicho": {
-  "medido": "2026-12-31T10:02+00:00",
+  "medido": "2027-01-01T10:50+00:00",
   "canales": 42,
-  "videos": 2087
+  "videos": 2192
  },
  "formatos": {
   "O": {
-   "efecto": 0.006,
-   "explota": 0.128,
-   "videos": 618,
-   "canales": 38,
-   "mediana": 751623
+   "efecto": 0.016,
+   "explota": 0.135,
+   "videos": 646,
+   "canales": 37,
+   "mediana": 831653
   },
   "C": {
-   "efecto": 0.169,
-   "explota": 0.268,
-   "videos": 97,
-   "canales": 24,
-   "mediana": 1161687
-  },
-  "B": {
-   "efecto": 0.166,
-   "explota": 0.214,
-   "videos": 192,
-   "canales": 30,
-   "mediana": 964582
-  },
-  "E": {
-   "efecto": 0.235,
-   "explota": 0.248,
-   "videos": 113,
-   "canales": 18,
-   "mediana": 52954
+   "efecto": 0.058,
+   "explota": 0.282,
+   "videos": 103,
+   "canales": 26,
+   "mediana": 1188669
   },
   "A": {
-   "efecto": -0.049,
-   "explota": 0.106,
-   "videos": 104,
-   "canales": 18,
-   "mediana": 2467632
+   "efecto": 0.016,
+   "explota": 0.112,
+   "videos": 116,
+   "canales": 19,
+   "mediana": 2195142
+  },
+  "B": {
+   "efecto": 0.041,
+   "explota": 0.177,
+   "videos": 215,
+   "canales": 32,
+   "mediana": 724495
+  },
+  "E": {
+   "efecto": 0.403,
+   "explota": 0.248,
+   "videos": 117,
+   "canales": 17,
+   "mediana": 56555
   },
   "D": {
-   "efecto": 0.224,
-   "explota": 0.156,
-   "videos": 32,
-   "canales": 17,
-   "mediana": 1010485
+   "efecto": 0.408,
+   "explota": 0.171,
+   "videos": 35,
+   "canales": 18,
+   "mediana": 988455
   }
  },
  "outliers": [
@@ -358,10 +397,10 @@
    "titulo": "Un millón de personas fingimos ser un bebé",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
-   "vistas": 12013688,
-   "dias": 6.7,
+   "vistas": 12331219,
+   "dias": 7.8,
    "dura": 120,
-   "veces": 442.5,
+   "veces": 437.7,
    "formato": "D",
    "mecanismo": "todos_menos_yo"
   },
@@ -371,9 +410,9 @@
    "canal": "Zeki Blox",
    "cid": "UCoqlECDNQxpHHIL_CPMpFHA",
    "vistas": 9573988,
-   "dias": 11.5,
+   "dias": 12.5,
    "dura": 87,
-   "veces": 340.7,
+   "veces": 327.0,
    "formato": "E",
    "mecanismo": "pago_por_accion"
   },
@@ -382,22 +421,46 @@
    "titulo": "Un millón de personas fingimos ser una sola novia",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
-   "vistas": 3938059,
-   "dias": 3.7,
+   "vistas": 4080106,
+   "dias": 4.7,
    "dura": 141,
-   "veces": 200.0,
+   "veces": 200.4,
    "formato": "D",
    "mecanismo": "todos_menos_yo"
+  },
+  {
+   "id": "x1EFMglPhGQ",
+   "titulo": "Una Señora Me ROBÓ Mi Silla de Ruedas 🦽💀",
+   "canal": "Kyzux",
+   "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
+   "vistas": 4200828,
+   "dias": 0.7,
+   "dura": null,
+   "veces": 57.5,
+   "formato": "O",
+   "mecanismo": "otro"
+  },
+  {
+   "id": "Ka5XJ9etVgQ",
+   "titulo": "Dijo que el azul no existe #roblox",
+   "canal": "BlazeFinn ",
+   "cid": "UCYR2QYi9kw3toQb2ENLYYsQ",
+   "vistas": 3838280,
+   "dias": 1.5,
+   "dura": 93,
+   "veces": 51.5,
+   "formato": "O",
+   "mecanismo": "al_pie_de_la_letra"
   },
   {
    "id": "IN-ZQJJOkVI",
    "titulo": "En Este Pueblo Solo Puedes Pisar TU COLOR... Y Mi Crush Es De Otro 💔",
    "canal": "StefanyBlox",
    "cid": "UCAIA4hApZyK540jKInVwkTQ",
-   "vistas": 1381119,
-   "dias": 3.4,
+   "vistas": 1413037,
+   "dias": 4.4,
    "dura": 113,
-   "veces": 75.7,
+   "veces": 79.7,
    "formato": "E",
    "mecanismo": "prohibido"
   },
@@ -406,10 +469,10 @@
    "titulo": "Mi Abuelo Le Dejó TODO a Su GATO 🐱💀",
    "canal": "FaaatX",
    "cid": "UCctoHzWAHc6lE4nGPguY55Q",
-   "vistas": 7715554,
-   "dias": 3.6,
+   "vistas": 8039340,
+   "dias": 4.6,
    "dura": 111,
-   "veces": 31.9,
+   "veces": 31.3,
    "formato": "B",
    "mecanismo": "abandono"
   },
@@ -418,48 +481,48 @@
    "titulo": "¡¡¡SI ESTE AUTOBÚS SE PARA, MORIMOS TODOS!!! 🚌🧟 #roblox",
    "canal": "En Este Pueblo",
    "cid": "UCIHhFcvn1XksAQlcvBSNe5Q",
-   "vistas": 3418896,
-   "dias": 11.6,
+   "vistas": 3419209,
+   "dias": 12.6,
    "dura": 123,
-   "veces": 42.3,
+   "veces": 40.6,
    "formato": "O",
    "mecanismo": "otro"
-  },
-  {
-   "id": "PQco44RuOes",
-   "titulo": "A Los DIEZ AÑOS Eliges A Tu PADRE O A Tu MADRE… Y Al Otro LO OLVIDAS 💔",
-   "canal": "Gufy Green",
-   "cid": "UCy6SjqTZH0ow-7PCiEap5mg",
-   "vistas": 4706896,
-   "dias": 1.5,
-   "dura": 118,
-   "veces": 33.4,
-   "formato": "B",
-   "mecanismo": "espera_eterna"
   },
   {
    "id": "kj3RHvxbawc",
    "titulo": "Le reventamos los granos a un gigante",
    "canal": "Soña Blox",
    "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
-   "vistas": 1385207,
-   "dias": 4.7,
+   "vistas": 1414985,
+   "dias": 5.7,
    "dura": 110,
-   "veces": 60.2,
+   "veces": 62.6,
    "formato": "O",
    "mecanismo": "otro"
   },
   {
-   "id": "tEuKmCggGWk",
-   "titulo": "Mi Tío Cachó a Su Novia con Su Mejor Amigo… y Los Casó 🛥️💀",
-   "canal": "Kyzux",
-   "cid": "UCgJrFC3lF9cmDJVKcExXsrg",
-   "vistas": 8515601,
-   "dias": 6.9,
-   "dura": 103,
-   "veces": 22.3,
-   "formato": "B",
-   "mecanismo": "otro"
+   "id": "n0gNP3Ow6vA",
+   "titulo": "Mi pueblo finge ser un solo preso",
+   "canal": "Soña Blox",
+   "cid": "UCaGn7Jjjp5gBIgiZob4O6mQ",
+   "vistas": 879460,
+   "dias": 1.6,
+   "dura": 119,
+   "veces": 70.1,
+   "formato": "E",
+   "mecanismo": "todos_menos_yo"
+  },
+  {
+   "id": "MfINivGcX_M",
+   "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
+   "canal": "Checalita",
+   "cid": "UCk0sD7G5OBgr-f_dq2whllg",
+   "vistas": 2557307,
+   "dias": 8.3,
+   "dura": 93,
+   "veces": 40.6,
+   "formato": "E",
+   "mecanismo": "todos_menos_yo"
   },
   {
    "id": "OzJ4qYwqxCU",
@@ -467,95 +530,71 @@
    "canal": "Noby05",
    "cid": "UCbBfVt8dSGhFR5V43X6mKfw",
    "vistas": 3091616,
-   "dias": 12.8,
+   "dias": 13.8,
    "dura": 171,
-   "veces": 33.4,
+   "veces": 35.8,
    "formato": "B",
    "mecanismo": "espera_eterna"
-  },
-  {
-   "id": "9TgfKr1DiFE",
-   "titulo": "Mi Ángel de la Guarda Era la MUERTE 💀",
-   "canal": "FaaatX",
-   "cid": "UCctoHzWAHc6lE4nGPguY55Q",
-   "vistas": 7194364,
-   "dias": 6.7,
-   "dura": 94,
-   "veces": 21.1,
-   "formato": "O",
-   "mecanismo": "otro"
-  },
-  {
-   "id": "MfINivGcX_M",
-   "titulo": "En este mundo todos hacen el HUS HUS HUS menos yo 😳💃",
-   "canal": "Checalita",
-   "cid": "UCk0sD7G5OBgr-f_dq2whllg",
-   "vistas": 2551547,
-   "dias": 7.3,
-   "dura": 93,
-   "veces": 34.1,
-   "formato": "E",
-   "mecanismo": "todos_menos_yo"
   }
  ],
  "aprendizaje": {
   "formatos": {
    "A": {
-    "efecto": -0.049,
+    "efecto": 0.016,
     "duda": 0.8,
     "propios": 0
    },
    "B": {
-    "efecto": 0.133,
+    "efecto": 0.011,
     "duda": 0.716,
     "propios": 1
    },
    "C": {
-    "efecto": 0.526,
+    "efecto": 0.565,
     "duda": 0.566,
     "propios": 4
    },
    "D": {
-    "efecto": 0.224,
+    "efecto": 0.408,
     "duda": 0.8,
     "propios": 0
    },
    "E": {
-    "efecto": 0.235,
+    "efecto": 0.403,
     "duda": 0.8,
     "propios": 0
    }
   },
   "duraciones": {
    "60 a 90 s": {
-    "efecto": 0.005,
+    "efecto": -0.032,
     "duda": 0.8,
     "propios": 0
    },
    "90 a 110 s": {
-    "efecto": 0.106,
+    "efecto": 0.21,
     "duda": 0.605,
     "propios": 3
    },
    "110 a 125 s": {
-    "efecto": 0.993,
+    "efecto": 0.957,
     "duda": 0.653,
     "propios": 2
    }
   },
   "horas": {
    "12:00": {
-    "efecto": 0.387,
+    "efecto": 0.416,
     "duda": 0.716,
     "propios": 1
    },
    "17:00": {
-    "efecto": -0.004,
+    "efecto": -0.019,
     "duda": 0.716,
     "propios": 1
    },
    "21:00": {
-    "efecto": 0.231,
+    "efecto": 0.313,
     "duda": 0.605,
     "propios": 3
    }
@@ -570,11 +609,11 @@
   "acierto_propio": null,
   "confianza": 0.027,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,84 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,93 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 9191
+  "normal": 8984
  },
  "ideas": {
   "libres": 43,
@@ -809,8 +848,8 @@
   "titulo": "Mi CRUSH Y Yo Solo Podemos Vernos En El ASCENSOR... Y Lo Van A Cambiar Por Escaleras",
   "formato": "A",
   "sale": "2027-01-10 12:00",
-  "segundos": 117,
-  "palabras": 390,
+  "segundos": 115,
+  "palabras": 383,
   "escenas": 33,
   "partes": [
    {
@@ -825,95 +864,95 @@
     "parte": "Regla",
     "escenas": "2 a 3",
     "desde": 3.5,
-    "hasta": 10.6,
-    "palabras": 24,
+    "hasta": 10.5,
+    "palabras": 23,
     "que": "Cómo empezó y qué dijo exactamente el adulto o el contrato. Esa frase vuelve al final."
    },
    {
     "parte": "Pista",
     "escenas": "4",
-    "desde": 10.6,
-    "hasta": 14.2,
+    "desde": 10.5,
+    "hasta": 13.9,
     "palabras": 12,
     "que": "Mostrar al pasar, como un chiste: el botón del piso que no existe. No explicar que importa."
    },
    {
     "parte": "Primera vuelta",
     "escenas": "5 a 7",
-    "desde": 14.2,
-    "hasta": 24.8,
+    "desde": 13.9,
+    "hasta": 24.4,
     "palabras": 35,
     "que": "La versión más chica y creíble del problema. Termina con un remate de 4 palabras o menos."
    },
    {
     "parte": "Segunda vuelta",
     "escenas": "8 a 11",
-    "desde": 24.8,
-    "hasta": 39.0,
-    "palabras": 47,
+    "desde": 24.4,
+    "hasta": 38.3,
+    "palabras": 46,
     "que": "Sube el absurdo: citas de nueve segundos. Entra un segundo personaje que se lo toma en serio."
    },
    {
     "parte": "Tercera vuelta",
     "escenas": "12 a 15",
-    "desde": 39.0,
-    "hasta": 53.2,
-    "palabras": 47,
+    "desde": 38.3,
+    "hasta": 52.3,
+    "palabras": 46,
     "que": "Sube otra vez: muebles adentro. Un número concreto y ridículo."
    },
    {
     "parte": "Se va de las manos",
     "escenas": "16 a 19",
-    "desde": 53.2,
-    "hasta": 67.4,
-    "palabras": 47,
+    "desde": 52.3,
+    "hasta": 66.2,
+    "palabras": 46,
     "que": "Ya se enteró todo el mundo: boda de su maestra adentro. Repetir el estribillo con un cambio."
    },
    {
     "parte": "Todo perdido",
     "escenas": "20 a 22",
-    "desde": 67.4,
-    "hasta": 78.0,
+    "desde": 66.2,
+    "hasta": 76.7,
     "palabras": 35,
     "que": "Tino pierde lo que más quería. Un segundo de calma y una frase sincera, sin chiste."
    },
    {
     "parte": "Se acuerda",
     "escenas": "23 a 24",
-    "desde": 78.0,
-    "hasta": 85.1,
-    "palabras": 24,
+    "desde": 76.7,
+    "hasta": 83.6,
+    "palabras": 23,
     "que": "Vuelve la pista: el botón del piso que no existe."
    },
    {
     "parte": "Contraataque",
     "escenas": "25 a 28",
-    "desde": 85.1,
-    "hasta": 99.3,
-    "palabras": 47,
+    "desde": 83.6,
+    "hasta": 97.6,
+    "palabras": 46,
     "que": "Usa la pista contra la regla. Ritmo más rápido, frases de 3 o 4 palabras."
    },
    {
     "parte": "El adulto se rompe",
     "escenas": "29 a 31",
-    "desde": 99.3,
-    "hasta": 109.9,
+    "desde": 97.6,
+    "hasta": 108.0,
     "palabras": 35,
     "que": "Le devuelven su propia frase, palabra por palabra."
    },
    {
     "parte": "Remate",
     "escenas": "32",
-    "desde": 109.9,
-    "hasta": 113.5,
+    "desde": 108.0,
+    "hasta": 111.5,
     "palabras": 12,
     "que": "Un último giro que cambia lo que se creía. Tiene que sorprender aunque ya se haya ganado."
    },
    {
     "parte": "Cierre",
     "escenas": "33",
-    "desde": 113.5,
-    "hasta": 117.0,
+    "desde": 111.5,
+    "hasta": 115.0,
     "palabras": 12,
     "que": "«Suscríbete» metido en el chiste. Cortar ahí, sin despedida."
    }

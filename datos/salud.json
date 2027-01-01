@@ -1,29 +1,31 @@
 {
  "robots": {
   "medidor": {
-   "seguidas": 1,
-   "ultimo_ok": "2026-12-31T22:50+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "6 videos del canal por RSS público",
-   "bien": false,
-   "error": "SinDatos: falta el secreto YT_API_KEY; el RSS de YouTube no respondió para ningún canal",
+   "seguidas": 0,
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "7 videos del canal por RSS público",
+   "bien": true,
+   "error": null,
    "notas": [
     "falta el secreto YT_API_KEY"
    ]
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "el nicho ya se midió hoy",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "594 videos de 42 canales por RSS público",
    "bien": true,
    "error": null,
-   "notas": []
+   "notas": [
+    "falta el secreto YT_API_KEY"
+   ]
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -31,17 +33,17 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "187 videos explotaron en 14 días; el formato más fuerte es pueblo con una regla",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "199 videos explotaron en 14 días; el formato más fuerte es regla loca o dinero",
    "bien": true,
    "error": null,
    "notas": []
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "aprendió de 5 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
@@ -49,8 +51,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "viernes: el plan de la semana del 10/1 queda fijo para producirlo",
    "bien": true,
    "error": null,
@@ -58,17 +60,17 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
-   "resumen": "21 partituras de 117 segundos, unas 390 palabras cada una",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
+   "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
    "notas": []
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -76,8 +78,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,

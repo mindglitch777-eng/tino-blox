@@ -1,64 +1,64 @@
 {
- "hecho": "2027-01-01T03:48+00:00",
+ "hecho": "2027-01-01T10:50+00:00",
  "modelo_de": "2027-01-01",
- "normal": 9191,
+ "normal": 8984,
  "formatos": {
   "A": {
-   "efecto": -0.049,
+   "efecto": 0.016,
    "duda": 0.8,
    "propios": 0
   },
   "B": {
-   "efecto": 0.133,
+   "efecto": 0.011,
    "duda": 0.716,
    "propios": 1
   },
   "C": {
-   "efecto": 0.526,
+   "efecto": 0.565,
    "duda": 0.566,
    "propios": 4
   },
   "D": {
-   "efecto": 0.224,
+   "efecto": 0.408,
    "duda": 0.8,
    "propios": 0
   },
   "E": {
-   "efecto": 0.235,
+   "efecto": 0.403,
    "duda": 0.8,
    "propios": 0
   }
  },
  "duraciones": {
   "60 a 90 s": {
-   "efecto": 0.005,
+   "efecto": -0.032,
    "duda": 0.8,
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.106,
+   "efecto": 0.21,
    "duda": 0.605,
    "propios": 3
   },
   "110 a 125 s": {
-   "efecto": 0.993,
+   "efecto": 0.957,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.387,
+   "efecto": 0.416,
    "duda": 0.716,
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.004,
+   "efecto": -0.019,
    "duda": 0.716,
    "propios": 1
   },
   "21:00": {
-   "efecto": 0.231,
+   "efecto": 0.313,
    "duda": 0.605,
    "propios": 3
   }
@@ -74,87 +74,88 @@
  "confianza": 0.027,
  "predicciones": {
   "bPLees2RJCc": 0.175,
-  "Um_I1KNzqJc": 0.535
+  "Um_I1KNzqJc": 0.535,
+  "BKymsFNfTYY": 0.402
  },
  "videos": [
   {
    "id": "K-ZbWMghZoo",
    "titulo": "Mi Maestra PROHIBIÓ Llegar TARDE... Y Nunca  #shorts #roblox #historias #niños #historyshorts",
    "publicado": "2026-12-26T17:10:19Z",
-   "vistas": 25456,
+   "vistas": 25465,
    "likes": 359,
-   "dias": 5.2,
-   "maduras": 35128,
+   "dias": 5.7,
+   "maduras": 37973,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
-   "veces": 3.82,
-   "y": 1.9342012425830344
+   "veces": 4.23,
+   "y": 2.0794631918853397
   },
   {
    "id": "DwT5H4N92Ks",
    "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
    "publicado": "2026-12-28T05:24:18Z",
-   "vistas": 26129,
-   "likes": 487,
-   "dias": 3.7,
-   "maduras": 44500,
+   "vistas": 26194,
+   "likes": 489,
+   "dias": 4.2,
+   "maduras": 44272,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 4.84,
-   "y": 2.27538298901447
+   "veces": 4.93,
+   "y": 2.3008968206143865
   },
   {
    "id": "pUr0lxMBUqg",
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
-   "vistas": 4803,
+   "vistas": 4850,
    "likes": 76,
-   "dias": 3.1,
-   "maduras": 9078,
+   "dias": 3.6,
+   "maduras": 8407,
    "formato": "C",
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
-   "veces": 0.99,
-   "y": -0.017933774533527846
+   "veces": 0.94,
+   "y": -0.09568029167213878
   },
   {
    "id": "TSkNJGfE--M",
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
-   "vistas": 4726,
+   "vistas": 4743,
    "likes": 87,
-   "dias": 2.8,
-   "maduras": 9191,
+   "dias": 3.3,
+   "maduras": 8337,
    "formato": "B",
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 1.0,
-   "y": 0.0
+   "veces": 0.93,
+   "y": -0.10782668856941865
   },
   {
    "id": "bPLees2RJCc",
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
-   "vistas": 1648,
-   "likes": 51,
-   "dias": 0.9,
-   "maduras": 5827,
+   "vistas": 3010,
+   "likes": 58,
+   "dias": 1.4,
+   "maduras": 8984,
    "formato": "C",
    "mecanismo": "otro",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 0.63,
-   "y": -0.6574867122164996
+   "veces": 1.0,
+   "y": 0.0
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,84 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,93 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]
