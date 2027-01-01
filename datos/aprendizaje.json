@@ -1,7 +1,7 @@
 {
- "hecho": "2027-01-01T10:50+00:00",
+ "hecho": "2027-01-01T10:54+00:00",
  "modelo_de": "2027-01-01",
- "normal": 8984,
+ "normal": 8967,
  "formatos": {
   "A": {
    "efecto": 0.016,
@@ -9,7 +9,7 @@
    "propios": 0
   },
   "B": {
-   "efecto": 0.011,
+   "efecto": 0.012,
    "duda": 0.716,
    "propios": 1
   },
@@ -41,7 +41,7 @@
    "propios": 3
   },
   "110 a 125 s": {
-   "efecto": 0.957,
+   "efecto": 0.958,
    "duda": 0.653,
    "propios": 2
   }
@@ -58,7 +58,7 @@
    "propios": 1
   },
   "21:00": {
-   "efecto": 0.313,
+   "efecto": 0.314,
    "duda": 0.605,
    "propios": 3
   }
@@ -85,28 +85,28 @@
    "vistas": 25465,
    "likes": 359,
    "dias": 5.7,
-   "maduras": 37973,
+   "maduras": 37960,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
    "veces": 4.23,
-   "y": 2.0794631918853397
+   "y": 2.0816681450606827
   },
   {
    "id": "DwT5H4N92Ks",
    "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
    "publicado": "2026-12-28T05:24:18Z",
-   "vistas": 26194,
+   "vistas": 26189,
    "likes": 489,
    "dias": 4.2,
-   "maduras": 44272,
+   "maduras": 44258,
    "formato": "C",
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 4.93,
-   "y": 2.3008968206143865
+   "veces": 4.94,
+   "y": 2.3031410042978377
   },
   {
    "id": "pUr0lxMBUqg",
@@ -115,28 +115,28 @@
    "vistas": 4850,
    "likes": 76,
    "dias": 3.6,
-   "maduras": 8407,
+   "maduras": 8406,
    "formato": "C",
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
    "veces": 0.94,
-   "y": -0.09568029167213878
+   "y": -0.09316504577150869
   },
   {
    "id": "TSkNJGfE--M",
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
-   "vistas": 4743,
+   "vistas": 4742,
    "likes": 87,
    "dias": 3.3,
-   "maduras": 8337,
+   "maduras": 8334,
    "formato": "B",
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.93,
-   "y": -0.10782668856941865
+   "y": -0.10561807722185772
   },
   {
    "id": "bPLees2RJCc",
@@ -145,7 +145,7 @@
    "vistas": 3010,
    "likes": 58,
    "dias": 1.4,
-   "maduras": 8984,
+   "maduras": 8967,
    "formato": "C",
    "mecanismo": "otro",
    "banda": "90 a 110 s",
@@ -155,7 +155,7 @@
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,93 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,94 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]

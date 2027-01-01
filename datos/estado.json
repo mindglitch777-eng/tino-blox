@@ -1,11 +1,11 @@
 {
- "hecho": "2027-01-01T10:50+00:00",
+ "hecho": "2027-01-01T10:54+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "7 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,19 +15,17 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
-   "resumen": "594 videos de 42 canales por RSS público",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
+   "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
-   "notas": [
-    "falta el secreto YT_API_KEY"
-   ]
+   "notas": []
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -35,8 +33,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "199 videos explotaron en 14 días; el formato más fuerte es regla loca o dinero",
    "bien": true,
    "error": null,
@@ -44,8 +42,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "aprendió de 5 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
@@ -53,8 +51,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "viernes: el plan de la semana del 10/1 queda fijo para producirlo",
    "bien": true,
    "error": null,
@@ -62,8 +60,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
@@ -71,8 +69,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T10:50+00:00",
-   "intento": "2027-01-01T10:50+00:00",
+   "ultimo_ok": "2027-01-01T10:54+00:00",
+   "intento": "2027-01-01T10:54+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -80,8 +78,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T03:48+00:00",
-   "intento": "2027-01-01T03:48+00:00",
+   "ultimo_ok": "2027-01-01T10:50+00:00",
+   "intento": "2027-01-01T10:50+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -89,7 +87,7 @@
   }
  },
  "pruebas": {
-  "hecho": "2027-01-01T10:50+00:00",
+  "hecho": "2027-01-01T10:54+00:00",
   "pasaron": 71,
   "fallaron": 0
  },
@@ -107,7 +105,7 @@
    "titulo": "Mi Hermano Me VENDIÓ Por Un Helado... Y Terminé Valiendo Un MILLÓN",
    "publicado": "2027-01-01T00:00:14+00:00",
    "dura": null,
-   "vistas": 1191,
+   "vistas": 1188,
    "likes": 19,
    "comentarios": null,
    "veces": null,
@@ -116,6 +114,10 @@
     [
      "2027-01-01T10:50+00:00",
      1191
+    ],
+    [
+     "2027-01-01T10:54+00:00",
+     1188
     ]
    ]
   },
@@ -124,7 +126,7 @@
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
    "dura": null,
-   "vistas": 1428,
+   "vistas": 1419,
    "likes": 16,
    "comentarios": null,
    "veces": null,
@@ -137,6 +139,10 @@
     [
      "2027-01-01T10:50+00:00",
      1428
+    ],
+    [
+     "2027-01-01T10:54+00:00",
+     1419
     ]
    ]
   },
@@ -182,6 +188,10 @@
     [
      "2027-01-01T10:50+00:00",
      3010
+    ],
+    [
+     "2027-01-01T10:54+00:00",
+     3010
     ]
    ]
   },
@@ -190,7 +200,7 @@
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
    "dura": 105,
-   "vistas": 4743,
+   "vistas": 4742,
    "likes": 87,
    "comentarios": null,
    "veces": 0.93,
@@ -227,6 +237,10 @@
     [
      "2027-01-01T10:50+00:00",
      4743
+    ],
+    [
+     "2027-01-01T10:54+00:00",
+     4742
     ]
    ]
   },
@@ -272,6 +286,10 @@
     [
      "2027-01-01T10:50+00:00",
      4850
+    ],
+    [
+     "2027-01-01T10:54+00:00",
+     4850
     ]
    ]
   },
@@ -280,10 +298,10 @@
    "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
    "publicado": "2026-12-28T05:24:18Z",
    "dura": 114,
-   "vistas": 26194,
+   "vistas": 26189,
    "likes": 489,
    "comentarios": null,
-   "veces": 4.93,
+   "veces": 4.94,
    "formato": "C",
    "serie": [
     [
@@ -317,6 +335,10 @@
     [
      "2027-01-01T10:50+00:00",
      26194
+    ],
+    [
+     "2027-01-01T10:54+00:00",
+     26189
     ]
    ]
   },
@@ -337,6 +359,10 @@
     ],
     [
      "2027-01-01T10:50+00:00",
+     25465
+    ],
+    [
+     "2027-01-01T10:54+00:00",
      25465
     ]
    ]
@@ -545,7 +571,7 @@
     "propios": 0
    },
    "B": {
-    "efecto": 0.011,
+    "efecto": 0.012,
     "duda": 0.716,
     "propios": 1
    },
@@ -577,7 +603,7 @@
     "propios": 3
    },
    "110 a 125 s": {
-    "efecto": 0.957,
+    "efecto": 0.958,
     "duda": 0.653,
     "propios": 2
    }
@@ -594,7 +620,7 @@
     "propios": 1
    },
    "21:00": {
-    "efecto": 0.313,
+    "efecto": 0.314,
     "duda": 0.605,
     "propios": 3
    }
@@ -609,11 +635,11 @@
   "acierto_propio": null,
   "confianza": 0.027,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,93 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 4,94 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 8984
+  "normal": 8967
  },
  "ideas": {
   "libres": 43,
