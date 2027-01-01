@@ -1,11 +1,11 @@
 {
- "hecho": "2027-01-01T20:29+00:00",
+ "hecho": "2027-01-01T20:30+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "9 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,8 +15,8 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
@@ -24,8 +24,8 @@
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -33,8 +33,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "267 videos explotaron en 14 días; el formato más fuerte es la maestra dice un disparate",
    "bien": true,
    "error": null,
@@ -42,8 +42,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "aprendió de 7 videos nuestros; confianza en su predictor de títulos: 3%",
    "bien": true,
    "error": null,
@@ -51,8 +51,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "74 premisas listas; semana del 10/1 con 4 de crush imposible, 3 de familia exagerada, 3 de escuela absurda, 2 de regla loca o dinero, 3 de pueblo con una regla, 6 de la maestra dice un disparate",
    "bien": true,
    "error": null,
@@ -60,8 +60,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "21 partituras de 115 segundos, unas 383 palabras cada una",
    "bien": true,
    "error": null,
@@ -69,8 +69,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -87,8 +87,8 @@
   },
   "olero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-01T20:28+00:00",
-   "intento": "2027-01-01T20:28+00:00",
+   "ultimo_ok": "2027-01-01T20:30+00:00",
+   "intento": "2027-01-01T20:30+00:00",
    "resumen": "2582 videos leídos; lo que más hace explotar a canales chicos: todos fingen (5 de 7)",
    "bien": true,
    "error": null,
@@ -96,7 +96,7 @@
   }
  },
  "pruebas": {
-  "hecho": "2027-01-01T20:28+00:00",
+  "hecho": "2027-01-01T20:30+00:00",
   "pasaron": 88,
   "fallaron": 0
  },
@@ -120,7 +120,7 @@
    "titulo": "Mandé Un CLON A La Escuela... Y Mi Mamá Se Quedó Con ÉL",
    "publicado": "2027-01-01T20:00:22+00:00",
    "dura": null,
-   "vistas": 232,
+   "vistas": 243,
    "likes": 4,
    "comentarios": null,
    "veces": null,
@@ -145,6 +145,10 @@
     [
      "2027-01-01T20:28+00:00",
      232
+    ],
+    [
+     "2027-01-01T20:30+00:00",
+     243
     ]
    ]
   },
@@ -153,7 +157,7 @@
    "titulo": "Reté A Mi Maestra A Una BATALLA De AURA... Y Vino Toda La Ciudad",
    "publicado": "2027-01-01T15:00:01+00:00",
    "dura": null,
-   "vistas": 1141,
+   "vistas": 1170,
    "likes": 29,
    "comentarios": null,
    "veces": null,
@@ -177,6 +181,10 @@
     [
      "2027-01-01T20:28+00:00",
      1141
+    ],
+    [
+     "2027-01-01T20:30+00:00",
+     1170
     ]
    ]
   },
@@ -188,7 +196,7 @@
    "vistas": 1209,
    "likes": 20,
    "comentarios": null,
-   "veces": 1.0,
+   "veces": 0.99,
    "formato": "D",
    "momento": "midiendo",
    "impulso": null,
@@ -222,6 +230,10 @@
     [
      "2027-01-01T20:28+00:00",
      1209
+    ],
+    [
+     "2027-01-01T20:30+00:00",
+     1209
     ]
    ]
   },
@@ -230,10 +242,10 @@
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
    "dura": null,
-   "vistas": 1435,
+   "vistas": 1436,
    "likes": 18,
    "comentarios": null,
-   "veces": 0.48,
+   "veces": 0.47,
    "formato": "C",
    "momento": "creciendo",
    "impulso": 385,
@@ -271,6 +283,10 @@
     [
      "2027-01-01T20:28+00:00",
      1435
+    ],
+    [
+     "2027-01-01T20:30+00:00",
+     1436
     ]
    ]
   },
@@ -279,13 +295,13 @@
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
    "dura": 107,
-   "vistas": 3026,
+   "vistas": 3031,
    "likes": 59,
    "comentarios": null,
-   "veces": 1.36,
+   "veces": 1.35,
    "formato": "C",
    "momento": "creciendo",
-   "impulso": 1529,
+   "impulso": 1532,
    "etapa": "en prueba",
    "ingredientes": [
     "crush",
@@ -345,6 +361,10 @@
     [
      "2027-01-01T20:28+00:00",
      3026
+    ],
+    [
+     "2027-01-01T20:30+00:00",
+     3031
     ]
    ]
   },
@@ -353,13 +373,13 @@
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
    "dura": 105,
-   "vistas": 4746,
+   "vistas": 4749,
    "likes": 87,
    "comentarios": null,
    "veces": 0.95,
    "formato": "B",
    "momento": "frenado",
-   "impulso": 22,
+   "impulso": 25,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "familia"
@@ -417,6 +437,10 @@
     [
      "2027-01-01T20:28+00:00",
      4746
+    ],
+    [
+     "2027-01-01T20:30+00:00",
+     4749
     ]
    ]
   },
@@ -425,13 +449,13 @@
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
    "dura": 107,
-   "vistas": 4864,
+   "vistas": 4872,
    "likes": 77,
    "comentarios": null,
    "veces": 1.0,
    "formato": "C",
    "momento": "frenado",
-   "impulso": 68,
+   "impulso": 76,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "maestra",
@@ -481,8 +505,8 @@
      4850
     ],
     [
-     "2027-01-01T20:28+00:00",
-     4864
+     "2027-01-01T20:30+00:00",
+     4872
     ]
    ]
   },
@@ -494,7 +518,7 @@
    "vistas": 26211,
    "likes": 491,
    "comentarios": null,
-   "veces": 5.25,
+   "veces": 5.22,
    "formato": "C",
    "momento": "frenado",
    "impulso": 91,
@@ -539,7 +563,7 @@
      26194
     ],
     [
-     "2027-01-01T20:28+00:00",
+     "2027-01-01T20:30+00:00",
      26211
     ]
    ]
@@ -552,7 +576,7 @@
    "vistas": 25465,
    "likes": 359,
    "comentarios": null,
-   "veces": 5.06,
+   "veces": 5.03,
    "formato": "C",
    "momento": "frenado",
    "impulso": 7,
@@ -572,7 +596,7 @@
      25465
     ],
     [
-     "2027-01-01T20:28+00:00",
+     "2027-01-01T20:30+00:00",
      25465
     ]
    ]
@@ -858,17 +882,17 @@
     "propios": 0
    },
    "B": {
-    "efecto": 0.243,
+    "efecto": 0.242,
     "duda": 0.716,
     "propios": 1
    },
    "C": {
-    "efecto": 0.52,
+    "efecto": 0.516,
     "duda": 0.533,
     "propios": 5
    },
    "D": {
-    "efecto": 0.39,
+    "efecto": 0.387,
     "duda": 0.716,
     "propios": 1
    },
@@ -890,29 +914,29 @@
     "propios": 0
    },
    "90 a 110 s": {
-    "efecto": 0.242,
+    "efecto": 0.24,
     "duda": 0.605,
     "propios": 3
    },
    "110 a 125 s": {
-    "efecto": 0.98,
+    "efecto": 0.977,
     "duda": 0.653,
     "propios": 2
    }
   },
   "horas": {
    "12:00": {
-    "efecto": 0.468,
+    "efecto": 0.466,
     "duda": 0.716,
     "propios": 1
    },
    "17:00": {
-    "efecto": -0.178,
+    "efecto": -0.18,
     "duda": 0.653,
     "propios": 2
    },
    "21:00": {
-    "efecto": 0.346,
+    "efecto": 0.342,
     "duda": 0.566,
     "propios": 4
    }
@@ -927,13 +951,13 @@
   "acierto_propio": null,
   "confianza": 0.027,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,25 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,22 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
   ],
-  "normal": 5033,
+  "normal": 5063,
   "diagnostico": [
-   "YouTube muestra cada video por tandas. 4 videos ya se frenaron: el que menos hizo 4.746 vistas y el que más 26.211. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
+   "YouTube muestra cada video por tandas. 4 videos ya se frenaron: el que menos hizo 4.749 vistas y el que más 26.211. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
    "Lo que tienen los 2 mejores y casi ningún otro: algo prohibido.",
    "Los que tuvieron pocas vistas reciben casi los mismos me gusta por vista que los mejores: a quien los ve le gustan parecido, la diferencia está en a cuánta gente se los mostró YouTube.",
    "Falta la retención de cada video para saber si la gente se va al principio o si el tema no atrae."
@@ -1103,7 +1127,7 @@
    "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
    "pista": "la alcancía que nadie quiso romper",
    "mecanismo": "todos_menos_yo",
-   "puntos": 0.842,
+   "puntos": 0.839,
    "novedad": 0.85,
    "porque": [
     "regla loca o dinero rinde 1,3 veces lo normal",
@@ -1133,7 +1157,7 @@
    "escala": "cosquillas legales, payasos, un burro con sombrero",
    "pista": "el señor nunca se había reído",
    "mecanismo": "otro",
-   "puntos": 0.25,
+   "puntos": 0.247,
    "novedad": 0.84,
    "porque": [
     "regla loca o dinero rinde 1,3 veces lo normal",
@@ -1178,7 +1202,7 @@
    "escala": "secretos de cada piso, el edificio cree que hay un espía",
    "pista": "los vecinos también escuchaban",
    "mecanismo": "otro",
-   "puntos": 0.152,
+   "puntos": 0.151,
    "novedad": 0.86,
    "porque": [
     "familia exagerada rinde 1,2 veces lo normal",
@@ -1208,7 +1232,7 @@
    "escala": "la historia avanza un minuto por año",
    "pista": "el dato del principio que resuelve todo",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.512,
+   "puntos": 0.511,
    "novedad": 0.86,
    "porque": [
     "familia exagerada rinde 1,2 veces lo normal",
@@ -1253,7 +1277,7 @@
    "escala": "le enseña matemática, corrige exámenes, da clases",
    "pista": "la jaula estaba abierta desde el viernes",
    "mecanismo": "otro",
-   "puntos": 0.464,
+   "puntos": 0.46,
    "novedad": 0.86,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",
@@ -1283,7 +1307,7 @@
    "escala": "noche en el salón, tribu, la campana se ofende",
    "pista": "el papelito que ella intentaba mostrar",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.804,
+   "puntos": 0.8,
    "novedad": 0.85,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",
@@ -1298,7 +1322,7 @@
    "escala": "partidas amañadas, un árbitro comprado, estadio lleno",
    "pista": "el abuelo deja siempre una ficha sin mover",
    "mecanismo": "prohibido",
-   "puntos": 0.481,
+   "puntos": 0.48,
    "novedad": 0.84,
    "porque": [
     "familia exagerada rinde 1,2 veces lo normal",
@@ -1327,7 +1351,7 @@
    "escala": "entrenador, porras, relevos, cena en el salón",
    "pista": "la tortuga ya había entregado",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.72,
+   "puntos": 0.716,
    "novedad": 0.79,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",

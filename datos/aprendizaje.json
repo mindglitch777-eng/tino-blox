@@ -1,7 +1,7 @@
 {
- "hecho": "2027-01-01T20:28+00:00",
+ "hecho": "2027-01-01T20:30+00:00",
  "modelo_de": "2027-01-01",
- "normal": 5033,
+ "normal": 5063,
  "formatos": {
   "A": {
    "efecto": -0.012,
@@ -9,17 +9,17 @@
    "propios": 0
   },
   "B": {
-   "efecto": 0.243,
+   "efecto": 0.242,
    "duda": 0.716,
    "propios": 1
   },
   "C": {
-   "efecto": 0.52,
+   "efecto": 0.516,
    "duda": 0.533,
    "propios": 5
   },
   "D": {
-   "efecto": 0.39,
+   "efecto": 0.387,
    "duda": 0.716,
    "propios": 1
   },
@@ -41,29 +41,29 @@
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.242,
+   "efecto": 0.24,
    "duda": 0.605,
    "propios": 3
   },
   "110 a 125 s": {
-   "efecto": 0.98,
+   "efecto": 0.977,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.468,
+   "efecto": 0.466,
    "duda": 0.716,
    "propios": 1
   },
   "17:00": {
-   "efecto": -0.178,
+   "efecto": -0.18,
    "duda": 0.653,
    "propios": 2
   },
   "21:00": {
-   "efecto": 0.346,
+   "efecto": 0.342,
    "duda": 0.566,
    "propios": 4
   }
@@ -78,7 +78,7 @@
  "acierto_propio": null,
  "confianza": 0.027,
  "diagnostico": [
-  "YouTube muestra cada video por tandas. 4 videos ya se frenaron: el que menos hizo 4.746 vistas y el que más 26.211. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
+  "YouTube muestra cada video por tandas. 4 videos ya se frenaron: el que menos hizo 4.749 vistas y el que más 26.211. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
   "Lo que tienen los 2 mejores y casi ningún otro: algo prohibido.",
   "Los que tuvieron pocas vistas reciben casi los mismos me gusta por vista que los mejores: a quien los ve le gustan parecido, la diferencia está en a cuánta gente se los mostró YouTube.",
   "Falta la retención de cada video para saber si la gente se va al principio o si el tema no atrae."
@@ -110,8 +110,8 @@
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
-   "veces": 5.06,
-   "y": 2.3400146365961976,
+   "veces": 5.03,
+   "y": 2.331470503129298,
    "retencion": null
   },
   {
@@ -134,19 +134,19 @@
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 5.25,
-   "y": 2.3930932720907503,
+   "veces": 5.22,
+   "y": 2.3845309322747514,
    "retencion": null
   },
   {
    "id": "pUr0lxMBUqg",
    "titulo": "Mi maestra dijo que no se sumar hasta que vino mi abuela 😂 #roblox #historias #humor #niños #funny",
    "publicado": "2026-12-28T19:38:03Z",
-   "vistas": 4864,
+   "vistas": 4872,
    "likes": 77,
    "dias": 4.0,
-   "maduras": 5033,
-   "impulso": 68,
+   "maduras": 5063,
+   "impulso": 76,
    "momento": "frenado",
    "etapa": "no pasó la prueba",
    "ingredientes": [
@@ -166,11 +166,11 @@
    "id": "TSkNJGfE--M",
    "titulo": "Mi niñera se fue de fiesta y esto fue lo PEOR #historias #historiaderoblox #roblox #historiass",
    "publicado": "2026-12-29T03:16:21Z",
-   "vistas": 4746,
+   "vistas": 4749,
    "likes": 87,
    "dias": 3.7,
-   "maduras": 4801,
-   "impulso": 22,
+   "maduras": 4812,
+   "impulso": 25,
    "momento": "frenado",
    "etapa": "no pasó la prueba",
    "ingredientes": [
@@ -181,18 +181,18 @@
    "banda": "90 a 110 s",
    "hora": "21:00",
    "veces": 0.95,
-   "y": -0.06799500655363655,
+   "y": -0.07317021351396724,
    "retencion": null
   },
   {
    "id": "bPLees2RJCc",
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
-   "vistas": 3026,
+   "vistas": 3031,
    "likes": 59,
    "dias": 1.8,
-   "maduras": 6838,
-   "impulso": 1529,
+   "maduras": 6846,
+   "impulso": 1532,
    "momento": "creciendo",
    "etapa": "en prueba",
    "ingredientes": [
@@ -204,18 +204,18 @@
    "mecanismo": "otro",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 1.36,
-   "y": 0.4422518487362631,
+   "veces": 1.35,
+   "y": 0.43529820993912566,
    "retencion": null
   },
   {
    "id": "Um_I1KNzqJc",
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
-   "vistas": 1435,
+   "vistas": 1436,
    "likes": 18,
    "dias": 1.0,
-   "maduras": 2397,
+   "maduras": 2399,
    "impulso": 385,
    "momento": "creciendo",
    "etapa": "en prueba",
@@ -227,8 +227,8 @@
    "mecanismo": "al_pie_de_la_letra",
    "banda": "menos de 60 s",
    "hora": "17:00",
-   "veces": 0.48,
-   "y": -1.0699982918411857,
+   "veces": 0.47,
+   "y": -1.077164970134898,
    "retencion": null
   },
   {
@@ -238,7 +238,7 @@
    "vistas": 1209,
    "likes": 20,
    "dias": 0.9,
-   "maduras": 5033,
+   "maduras": 5020,
    "impulso": null,
    "momento": "midiendo",
    "etapa": "en prueba",
@@ -250,13 +250,13 @@
    "mecanismo": "otro",
    "banda": "menos de 60 s",
    "hora": "21:00",
-   "veces": 1.0,
-   "y": -5.088759769335611e-05,
+   "veces": 0.99,
+   "y": -0.012143236515047312,
    "retencion": null
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,25 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,22 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 16%; al azar, el 14%."
  ]
