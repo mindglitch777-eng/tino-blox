@@ -122,7 +122,7 @@ def correr():
     t = ahora().astimezone(AR)
     dom = semana_siguiente(t, cfg.get("primera_semana", "2027-01-10"))
     previo = leer("ideas.json", {"semana": None, "plan": []})
-    if previo["plan"] and previo["semana"] == dom.isoformat() and t.weekday() == 4:
+    if previo["plan"] and previo["semana"] == dom.isoformat() and t.weekday() == 4 and t.hour < 9:
         return f"viernes: el plan de la semana del {dom.day}/{dom.month} queda fijo para producirlo", []
     if previo["plan"] and previo["semana"] and previo["semana"] < dom.isoformat():     # la semana cerrada pasa a usadas
         usadas = leer("usadas.json", [])

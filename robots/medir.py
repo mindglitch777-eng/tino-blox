@@ -46,9 +46,10 @@ def podar(m, publicado):
 
 def nicho(fuentes=None, horas=float(os.environ.get("NICHO_HORAS", 20))):
     n = leer("nicho.json", {"medido": None, "canales": {}, "videos": {}})
-    if n["medido"] and edad(n["medido"]) * 24 < horas:
-        return "el nicho ya se midió hoy", []
     lista = [c for c in leer("canales.json", []) if c != CANAL]
+    nuevos = sum(c not in n["canales"] for c in lista) > len(lista) * .1        # si se sumaron canales, no se espera a mañana
+    if n["medido"] and edad(n["medido"]) * 24 < (2 if nuevos else horas):
+        return "el nicho ya se midió hoy", []
     (canales, videos), fuente, motivos = primera(lambda f: f.traer(lista, 2 if f.nombre.startswith("API") else 1), fuentes)
     if len(canales) < len(lista) * .3:
         raise SinDatos(f"solo respondieron {len(canales)} de {len(lista)} canales: se conservan los datos anteriores")
