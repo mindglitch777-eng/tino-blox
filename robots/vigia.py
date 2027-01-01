@@ -1,4 +1,4 @@
-"""Robot 7, vigía. Busca lo que se rompió o está por romperse y dice, en criollo, qué hacer."""
+"""Robot 8, vigía. Busca lo que se rompió o está por romperse y dice, en criollo, qué hacer."""
 from .comun import ahora, edad, fecha, guardar, leer, parecido
 
 
@@ -29,6 +29,9 @@ def revisar():
     v = [f for f in a["videos"] if f["dias"] >= 1.5][-4:]
     if len(v) == 4 and all(f["veces"] < .4 for f in v):
         alerta("aviso", "Los últimos cuatro videos rinden menos de la mitad de lo normal.", "El aprendiz ya les baja el peso; conviene mirar la retención.")
+    fr = [f for f in sorted(a["videos"], key=lambda f: f["publicado"]) if f.get("momento") == "frenado"][-3:]
+    if len(fr) == 3 and all(f["vistas"] < a.get("normal", 0) * .5 for f in fr):
+        alerta("aviso", "Los últimos tres videos se frenaron rápido.", "Claude revisa comienzo y tema antes de seguir produciendo.")
     if i["libres"] < cfg.get("stock_minimo", 21):
         alerta("aviso", f"Quedan {i['libres']} premisas sin usar.", "Claude suma premisas nuevas en la corrida del viernes.")
     flojos = [f for f, x in i.get("stock", {}).items() if x < cfg.get("piso_por_formato", 3)]

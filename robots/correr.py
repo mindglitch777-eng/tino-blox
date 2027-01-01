@@ -2,10 +2,10 @@
 import os
 import sys
 
-from . import aprender, guion, ideas, medir, panel, radar, vigia
+from . import aprender, guion, ideas, medir, olas, panel, radar, vigia
 from .comun import ahora, edad, guardar, leer
 
-ROBOTS = (("medidor", medir.propio), ("nicho", medir.nicho), ("explorador", medir.explorar), ("radar", radar.correr),
+ROBOTS = (("medidor", medir.propio), ("nicho", medir.nicho), ("explorador", medir.explorar), ("radar", radar.correr), ("olero", olas.correr),
           ("aprendiz", aprender.correr), ("ideólogo", ideas.correr), ("guionista", guion.correr), ("vigía", vigia.correr))
 
 

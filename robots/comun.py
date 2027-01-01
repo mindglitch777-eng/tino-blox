@@ -87,8 +87,9 @@ def palabras(s, todas=False):
 
 
 FORMATOS = {"A": "Crush imposible", "B": "Familia exagerada", "C": "Escuela absurda",
-            "D": "Regla loca o dinero", "E": "Pueblo con una regla", "O": "Otro"}
+            "D": "Regla loca o dinero", "E": "Pueblo con una regla", "F": "La maestra dice un disparate", "O": "Otro"}
 _REGLAS = (("E", r"\b(en )?(este|un|mi) (pueblo|mundo|planeta|ciudad)\b|\btodos nacemos\b"),
+           ("F", r"\bmaestra dijo que (?!no (podiamos|se|puedo|sabia)\b)"),
            ("A", r"\bcrush\b"),
            ("C", r"\bmaestr|\bprofe|\bescuela|\bexamen|\bsalon\b|\bclase\b|\bdirector|\balumn|\btarea\b|\brecreo\b|\bcolegio|"
                  r"\blapic|\bmate\w*tica|\breprob"),
@@ -118,12 +119,47 @@ def mecanismo(titulo):
     return next((m for m, r in _MECANISMOS if re.search(r, t)), "otro")
 
 
+# Los ingredientes de una historia. Un título puede tener varios: «En este pueblo te pagan por...» es pueblo + dinero.
+INGREDIENTES = {
+    "pueblo": ("Un pueblo con una regla", r"\b(en )?(este|un|mi|nuestro) (pueblo|mundo|planeta|ciudad)\b|\btodos nacemos\b"),
+    "dinero": ("Plata por hacer algo", r"\bdolar(es)?\b|\bmillon(ario|aria)?\b(?! de (personas|nosotros))|\bpagan?\b|\$|\bcuestan?\b|\bprecio\b|\bpesos\b|\bdinero\b|\bcobra"),
+    "prohibido": ("Algo prohibido", r"\bprohib|\bnadie puede\b|\bsolo pued|\bsolo pod|\bno (se )?pued"),
+    "crush": ("El crush", r"\bcrush\b|\bnovi[oa]s?\b|\bte gusta\b|\bme gusta\b|\benamor|\bbesos?\b"),
+    "maestra": ("La maestra o la escuela", r"\bmaestr|\bprofe|\bescuela|\bexamen|\bsalon\b|\bclase\b|\bdirector|\bcolegio"),
+    "familia": ("La familia", r"\bmama|\bpapa\b|\bherman|\babuel|\bsuegr|\bniñera\b"),
+    "dijo": ("Una frase tomada al pie de la letra", r"\bdijo\b|\bhice caso\b"),
+    "menos_yo": ("Todos menos yo", r"\b(menos|excepto) (yo|a mi)\b|\bsoy (el|la) unic[oa]\b"),
+    "fingir": ("Todos fingen", r"\bfing"),
+    "ultimo": ("El último que se vaya gana", r"\bultimo\b|\bnadie sale\b"),
+    "espera": ("Una espera eterna", r"\baños\b|\bcada semana\b|\btodos los dias\b|\besper"),
+    "cambio": ("Alguien se transforma", r"\bconvier|\bconvert|\bdespert|\bdespiert|\bamanec"),
+    "miedo": ("Un monstruo o algo raro", r"\bmonstruo|\bfantasma|\bdesaparec|\bmiedo\b"),
+    "amigo": ("El mejor amigo", r"\bmejor amig"),
+}
+
+
+def ingredientes(titulo):
+    t = llano(re.sub(r"#\w+", " ", titulo or ""))
+    return [k for k, (_, r) in INGREDIENTES.items() if re.search(r, t)]
+
+
 BANDAS = ((0, 60, "menos de 60 s"), (60, 90, "60 a 90 s"), (90, 110, "90 a 110 s"),
           (110, 125, "110 a 125 s"), (125, 181, "más de 125 s"))
 
 
 def banda(seg):
     return next((n for a, b, n in BANDAS if a <= (seg or 0) < b), None)
+
+
+# Las vistas de los Shorts del nicho no se reparten parejo: hay un bulto en unas 30 mil, un valle en unas 140 mil y otro bulto arriba del millón.
+def etapa(vistas, momento="frenado"):
+    if vistas >= 300000:
+        return "explotó"
+    if vistas >= 100000:
+        return "cruzando"
+    if momento != "frenado":
+        return "en prueba"
+    return "tope de la prueba" if vistas >= 15000 else "no pasó la prueba"
 
 
 def log2(x):

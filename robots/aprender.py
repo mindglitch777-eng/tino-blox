@@ -6,11 +6,45 @@ import random
 import re
 from collections import Counter, defaultdict
 
-from .comun import AR, FORMATOS, ahora, banda, edad, fecha, formato, guardar, leer, log2, mecanismo, mediana, palabras, ruta
+from .comun import AR, FORMATOS, INGREDIENTES, ahora, banda, edad, etapa, fecha, formato, guardar, ingredientes, leer, log2, mecanismo, mediana, palabras, ruta
 from .radar import madurez
 
 PESO_NICHO = 4        # el nicho vale como 4 videos nuestros: manda al principio y se diluye con resultados propios
 RUIDO = 1.6           # cuánto varía, en log2, un Short contra otro del mismo formato (medido en el nicho)
+
+
+def impulso(m):
+    """Vistas que sumó en las últimas 24 horas medidas, o None si todavía no hay 16 horas de mediciones."""
+    t1, v1 = fecha(m[-1][0]), m[-1][1]
+    previos = [(h, x[1]) for x in m[:-1] if (h := (t1 - fecha(x[0])).total_seconds() / 3600) >= 16]
+    if not previos:
+        return None
+    h, v0 = min(previos, key=lambda p: abs(p[0] - 24))
+    return max(0, v1 - v0) * 24 / h
+
+
+def proyeccion(vistas, dias, g, imp):
+    """Dónde va a terminar un video. YouTube empuja por tandas: si ya se frenó, no se le regalan vistas que no van a venir."""
+    techo = vistas / madurez(g, dias)
+    return techo if imp is None else min(techo, vistas + 2.5 * imp)
+
+
+def momento(vistas, dias, imp):
+    if imp is None:
+        return "midiendo"
+    return "creciendo" if imp >= max(60, vistas * .05) else "frenado"
+
+
+def sumar_retencion(filas):
+    """Si hay retención cargada, un video que se mira más que los otros sube hasta medio punto, aunque YouTube lo haya mostrado poco."""
+    r = leer("retencion.json", {"videos": {}})["videos"]
+    pct = [r[f["id"]]["pct"] for f in filas if "pct" in r.get(f["id"], {})]
+    med = mediana(pct) if len(pct) >= 4 else None
+    for f in filas:
+        f["retencion"] = r.get(f["id"], {}).get("pct")
+        if med and f["retencion"]:
+            f["y"] += max(-.5, min(.5, (f["retencion"] - med) / 20))
+    return med
 
 
 def resultados():
@@ -27,14 +61,16 @@ def resultados():
         if d < .7:                       # recién publicado: todavía no dice nada
             continue
         h = fecha(v["publicado"]).astimezone(AR).hour
+        imp = impulso(m)
         filas.append({"id": i, "titulo": v["titulo"], "publicado": v["publicado"], "vistas": vistas, "likes": m[-1][2], "dias": round(d, 1),
-                      "maduras": vistas / madurez(g, d), "formato": formato(v["titulo"]), "mecanismo": mecanismo(v["titulo"]),
+                      "maduras": proyeccion(vistas, d, g, imp), "impulso": None if imp is None else round(imp), "momento": momento(vistas, d, imp), "etapa": etapa(vistas, momento(vistas, d, imp)), "ingredientes": ingredientes(v["titulo"]), "formato": formato(v["titulo"]), "mecanismo": mecanismo(v["titulo"]),
                       "banda": banda(v["dura"]), "hora": "12:00" if 10 <= h < 15 else "17:00" if 15 <= h < 19 else "21:00"})
     normal = mediana([f["maduras"] for f in filas], 1) or 1
     for f in filas:
         f["veces"] = round(f["maduras"] / normal, 2)
         f["y"] = max(-4.0, min(4.0, log2(f["maduras"] / normal))) if f["maduras"] else -4.0
         f["maduras"] = int(f["maduras"])
+    sumar_retencion(filas)
     return filas, normal
 
 
@@ -183,8 +219,40 @@ def correr():
     guardar("aprendizaje.json", {
         "hecho": ahora().isoformat(timespec="minutes"), "modelo_de": hoy if modelo else "", "normal": int(normal), "formatos": formatos,
         "duraciones": duras, "horas": horas, "examen": ex, "acierto_propio": propio, "confianza": round(confianza, 3),
-        "predicciones": pred, "videos": sorted(filas, key=lambda f: f["publicado"]), "lecciones": lecciones})
+        "diagnostico": diagnostico(filas), "predicciones": pred, "videos": sorted(filas, key=lambda f: f["publicado"]), "lecciones": lecciones})
     return f"aprendió de {len(filas)} videos nuestros; confianza en su predictor de títulos: {confianza:.0%}", []
+
+
+def plural(n, uno, varios):
+    return f"{n} {uno if n == 1 else varios}"
+
+
+def diagnostico(filas):
+    """Por qué rinden distinto nuestros videos, separando lo medido de lo que falta medir."""
+    s = []
+    fr = [f for f in filas if f["momento"] == "frenado"]
+    if fr:
+        x = sorted(f["vistas"] for f in fr)
+        miles = lambda v: f"{v:,}".replace(",", ".")
+        s.append(f"YouTube muestra cada video por tandas. {plural(len(fr), 'video ya se frenó', 'videos ya se frenaron')}: el que menos hizo {miles(x[0])} vistas "
+                 f"y el que más {miles(x[-1])}. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.")
+    if len(filas) >= 4:
+        o = sorted(filas, key=lambda f: -f["maduras"])
+        arriba, resto = o[:max(2, len(o) // 3)], o[max(2, len(o) // 3):]
+        com = set.intersection(*(set(f["ingredientes"]) for f in arriba))
+        solo = [k for k in INGREDIENTES if k in com and sum(k in f["ingredientes"] for f in resto) <= len(resto) / 3]
+        if solo:
+            s.append(f"Lo que tienen los {len(arriba)} mejores y casi ningún otro: " + " y ".join(INGREDIENTES[k][0].lower() for k in solo) + ".")
+        li = [(f["likes"] / f["vistas"], f) for f in filas if f["likes"] and f["vistas"] > 500]
+        if len(li) >= 4:
+            a = mediana([p for p, f in li if f in arriba])
+            b = mediana([p for p, f in li if f in resto], a)
+            if a and .7 <= b / a <= 1.4:
+                s.append("Los que tuvieron pocas vistas reciben casi los mismos me gusta por vista que los mejores: a quien los ve le gustan parecido, "
+                         "la diferencia está en a cuánta gente se los mostró YouTube.")
+    if sum(f["retencion"] is not None for f in filas) < 4:
+        s.append("Falta la retención de cada video para saber si la gente se va al principio o si el tema no atrae.")
+    return s
 
 
 def redactar(filas, formatos, ex):

@@ -1,0 +1,188 @@
+[
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Está PROHIBIDO Estornudar... Y Soy Alérgico Al Alcalde",
+  "escala": "pinzas en la nariz, clase de estornudo mudo, un juicio con pañuelos",
+  "pista": "el ramo de flores que el alcalde siempre lleva puesto"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Solo Puedes Mentir Los MARTES... Y Mi Crush Me Dijo Que Sí Un Martes",
+  "escala": "un calendario en cada pared, parejas que se separan el miércoles, el pueblo entero esperando la medianoche",
+  "pista": "el reloj de la plaza atrasa un día"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Te COBRAN Por Cada Abrazo... Y Mi Abuela Ya Debe Tres Casas",
+  "escala": "abrazos en cuotas, contrabando de abrazos de noche, la abuela presa por cariñosa",
+  "pista": "el papelito que la abuela le mete en el bolsillo a cada uno"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Nadie Puede Decir ADIÓS... Y Llevo Nueve Años En Una Fiesta",
+  "escala": "una segunda cena, los invitados tienen hijos, la fiesta pide ser país",
+  "pista": "la palabra que el abuelo usa en lugar de adiós"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Todos Escuchan Lo Que PIENSAS... Menos Lo Que Piensa Mi Crush",
+  "escala": "pensar en números para taparse, clases de mente en blanco, un concierto de pensamientos",
+  "pista": "ella tararea siempre la misma canción"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo El Que Llega ÚLTIMO Es El Alcalde... Y Nadie Quiere Llegar",
+  "escala": "todos caminan para atrás, carreras de lentitud, un caracol con guardaespaldas",
+  "pista": "Tino se olvidó la mochila en la línea de salida"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Cada Risa Cuesta UN Dólar... Y Mi Papá Cuenta Chistes Malos",
+  "escala": "la familia en quiebra, humoristas perseguidos, un banco de risas",
+  "pista": "el único chiste que el papá nunca termina"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Está PROHIBIDO Ayudar... Y Mi Maestra Se Cayó En Un Pozo",
+  "escala": "ayudas disfrazadas de accidente, el pozo se vuelve turístico, media escuela adentro",
+  "pista": "el cartel de la ley tiene una palabra tapada con barro"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Te Borran Del Mapa Si Te OLVIDAN... Y Hoy Nadie Me Saludó",
+  "escala": "pone su nombre en el pan, desfile propio, su casa empieza a faltar",
+  "pista": "la lista de cumpleaños que lleva la abuela"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo Solo Hay UNA Silla... Y Mi Crush Está Sentada",
+  "escala": "turnos de un minuto, reventa de turnos, guerra de almohadones",
+  "pista": "la silla tiene el nombre de Tino grabado abajo"
+ },
+ {
+  "formato": "E",
+  "titulo": "En Este Pueblo La Lluvia Cae En MONEDAS... Y Mi Mamá Prohibió El Paraguas",
+  "escala": "cascos de olla, techos millonarios, cae un billete del tamaño de una cuadra",
+  "pista": "el balde roto que nadie quiso arreglar"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
+  "escala": "respuestas inventadas, un libro de texto falso, el presidente cita el libro",
+  "pista": "la única pregunta que ella tampoco supo"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra PROHIBIÓ Los Ruidos... Y Traje Una BANDA De Mimos",
+  "escala": "zapatos de algodón, recreo en señas, examen oral mudo",
+  "pista": "la silla que chilla es la de ella"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Escuela Solo Permite UNA Pregunta Por Año... Y La Gasté En El Baño",
+  "escala": "mercado de preguntas, una pregunta heredada, subasta mundial",
+  "pista": "el vale de la pregunta está escrito con lápiz"
+ },
+ {
+  "formato": "C",
+  "titulo": "El Director PROHIBIÓ Cumplir Años... Y Sigo En Primer Grado Con Barba",
+  "escala": "cumpleaños clandestinos, velas de contrabando, abuelos en el recreo",
+  "pista": "la torta escondida en la oficina del director"
+ },
+ {
+  "formato": "C",
+  "titulo": "Mi Maestra PROHIBIÓ La Letra E... Y Mi Nombre Ahora Es Un Problema",
+  "escala": "frases imposibles, mafia de la letra, el diccionario huye",
+  "pista": "el apellido de la maestra"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Familia PROHIBIÓ Ganarle A Mi ABUELO... Y Llegó Un Nene Que No Sabía",
+  "escala": "partidas amañadas, un árbitro comprado, estadio lleno",
+  "pista": "el abuelo deja siempre una ficha sin mover"
+ },
+ {
+  "formato": "B",
+  "titulo": "Mi Mamá Dijo \"Cuando Llegue Tu PAPÁ Vas A Ver\"... Y Llevo Seis Años Esperando",
+  "escala": "una valija lista, aniversarios de la espera, el barrio hace apuestas",
+  "pista": "el papá estuvo siempre en el garaje"
+ },
+ {
+  "formato": "B",
+  "titulo": "En Mi Casa Solo Se Puede Hablar CANTANDO... Y Hoy Vino La Policía",
+  "escala": "pedir la sal en ópera, el perro desafina, interrogatorio a coro",
+  "pista": "el timbre suena en la misma nota que la abuela"
+ },
+ {
+  "formato": "A",
+  "titulo": "Toda La Escuela FINGE Que Mi Crush No Existe... Y Yo Ya La Invité A Salir",
+  "escala": "una silla vacía, apuestas, la foto escolar con un hueco",
+  "pista": "ella tampoco ve a la maestra"
+ },
+ {
+  "formato": "A",
+  "titulo": "Está PROHIBIDO Mirar A Mi Crush Más De TRES Segundos... Y Parpadeo Lento",
+  "escala": "lentes de sol, un cronómetro oficial, un juicio por cuatro segundos",
+  "pista": "ella siempre cuenta en voz baja"
+ },
+ {
+  "formato": "D",
+  "titulo": "Todo Mi Barrio FINGE Que Soy Millonario... Y Hoy Vino El Banco A Verificar",
+  "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
+  "pista": "la alcancía que nadie quiso romper"
+ },
+ {
+  "formato": "D",
+  "titulo": "Me Pagan Un Millón Si Nadie Me RECONOCE Por Un Día... Y Mi Mamá Me Está Buscando",
+  "escala": "bigote, voz grave, cirugía de gorra; carteles con su cara en toda la ciudad",
+  "pista": "la gorra de hélice gira sola cuando miente"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
+  "escala": "faltan todos el octavo día, el calendario nuevo, un feriado que nadie puede probar",
+  "pista": "el calendario de la maestra tiene una hoja pegada"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que Los Peces Saben LEER... Y El Mío Reprobó",
+  "escala": "una pecera con pupitre, clases particulares, el pez abogado",
+  "pista": "el pez siempre mira el mismo cartel"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que El Norte Queda ABAJO... Y Nos Fuimos De Excursión",
+  "escala": "el micro al revés, un país equivocado, los reciben como exploradores",
+  "pista": "la brújula rota que le regaló el director"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que Las Papas Son ANIMALES... Y Mi Mamá Adoptó Una",
+  "escala": "paseo con correa, veterinario, marcha por los derechos de la papa",
+  "pista": "la papa aparece cada mañana en otro lugar"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que Las Nubes Son De VIDRIO... Y Esa Noche Granizó",
+  "escala": "cascos en el recreo, seguros contra el cielo, un vidriero millonario",
+  "pista": "el pedazo de nube que guarda en el cajón"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que Tenemos DOS Sombras... Y Me Falta Una",
+  "escala": "carteles de sombra perdida, una sombra impostora, la policía mide sombras",
+  "pista": "la segunda sombra aparece solo cuando miente"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que La Luna Es PRESTADA... Y Hoy La Vienen A Buscar",
+  "escala": "juntar plata para la luna, una colecta mundial, el camión de mudanza",
+  "pista": "el recibo viejo que usa de señalador"
+ },
+ {
+  "formato": "F",
+  "titulo": "Mi Maestra Dijo Que Dos Más Dos Es PEZ... Y Aprobó Toda La Escuela",
+  "escala": "cuentas con pescado, el supermercado cobra en peces, un banco con pileta",
+  "pista": "la pecera del aula tiene cuatro peces"
+ }
+]

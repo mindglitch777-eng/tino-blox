@@ -6,7 +6,7 @@ import urllib.error
 
 import pytest
 
-from robots import aprender, control, correr, fuentes, guion, ideas, medir, panel, radar, vigia
+from robots import aprender, control, correr, fuentes, guion, ideas, medir, olas, panel, radar, retencion, vigia
 from robots.comun import CANAL, ahora, fecha, guardar, leer, parecido, ruta
 
 
@@ -92,7 +92,7 @@ def test_reintenta_los_cortes_pero_no_los_rechazos(monkeypatch):
 # ---------- los archivos se rompen ----------
 
 @pytest.mark.parametrize("nombre", ["canal.json", "nicho.json", "nuevos.json", "radar.json", "aprendizaje.json", "modelo.json", "ideas.json",
-                                    "usadas.json", "alertas.json", "salud.json", "partituras.json", "base.json.gz", "semillas.json"])
+                                    "usadas.json", "alertas.json", "salud.json", "partituras.json", "olas.json", "retencion.json", "base.json.gz", "semillas.json"])
 @pytest.mark.parametrize("dano", ["borrado", "cortado"])
 def test_un_archivo_danado_no_frena_la_corrida(mesa, monkeypatch, nombre, dano):
     p = ruta(nombre)
@@ -258,10 +258,28 @@ def test_sin_premisas_avisa_y_no_se_cae(mesa):
     assert any("premisas" in a["texto"] for a in vigia.revisar())
 
 
+def test_formatos_y_etapas():
+    from robots.comun import etapa, formato
+    assert [formato(t) for t in ("Mi maestra dijo que tenemos once dedos", "Mi Maestra Dijo Que No Podíamos HABLAR", "Mi maestra dijo que no se sumar",
+                                 "En este pueblo mi maestra dijo que no")] == ["F", "C", "C", "E"]
+    assert [etapa(*x) for x in ((900, "midiendo"), (4000,), (26000,), (200000,), (2000000,))] == [
+        "en prueba", "no pasó la prueba", "tope de la prueba", "cruzando", "explotó"]
+
+
 def test_partitura_completa():
-    p = guion.partitura({"titulo": "T", "formato": "A", "escala": "uno", "pista": "la llave"}, 105)
-    assert p["partes"][-1]["hasta"] == pytest.approx(105, abs=.2) and p["escenas"] == 33
-    assert "{" not in json.dumps([x["que"] for x in p["partes"]])
+    for e in guion.ESTRUCTURAS:
+        p = guion.partitura({"titulo": "T", "formato": "A", "escala": "uno", "pista": "la llave"}, 105, estructura=e)
+        assert p["partes"][-1]["hasta"] == pytest.approx(105, abs=.2) and p["partes"][-1]["escenas"] == "33", e
+        assert "{" not in json.dumps([x["que"] for x in p["partes"]])
+        assert all(x["abierta"] for x in p["partes"][:-1])
+
+
+def test_las_estructuras_no_se_repiten_tres_veces():
+    import random
+    for s in range(100):
+        rnd = random.Random(s)
+        u = guion.repartir_estructuras([{"formato": rnd.choice("ABCDE")} for _ in range(21)])
+        assert all(len(set(u[i:i + 3])) > 1 for i in range(19))
 
 
 BUENO = "# Mi Maestra Perdió La LLAVE\n" + "\n".join(
@@ -341,3 +359,85 @@ def test_si_la_medicion_fallo_la_proxima_cita_reintenta(mesa, monkeypatch):
     Tiempo(monkeypatch).mas(minutes=30)
     correr.main([("medidor", lambda: n.append(1) or ("ok", []))])
     assert n
+
+
+# ---------- olas, retención y lectura honesta de nuestros números ----------
+
+def nicho_falso(mesa, titulo):
+    """12 canales chicos: cada uno con videos parejos; `titulo(canal, k, dias)` decide cómo se llama cada video."""
+    t, vs = ahora(), {}
+    for c in range(12):
+        for k in range(20):
+            d = 1 + k * 1.9
+            x, veces = titulo(c, k, d)
+            vs[f"{c}-{k}"] = {"titulo": x, "canal": f"c{c}", "publicado": (t - dt.timedelta(days=d)).isoformat(), "dura": 100,
+                              "vistas": int(5000 * veces), "likes": 1, "comentarios": None, "idioma": "es"}
+    guardar("nicho.json", {"medido": t.isoformat(), "canales": {f"c{c}": {"nombre": f"C{c}"} for c in range(12)}, "videos": vs})
+    olas.correr()
+    return {o["claves"][0]: o for o in leer("olas.json")["olas"]}
+
+
+def test_ve_la_ola_que_sube_y_la_que_baja(mesa):
+    o = nicho_falso(mesa, lambda c, k, d: ("En este pueblo algo" if d <= 10 and k % 2 else "Mi crush algo" if d > 10 and k % 2 else "Cosa", 1))
+    assert o["pueblo"]["fase"] in ("nace", "sube") and o["crush"]["fase"] == "baja" and o["maestra"]["fase"] == "quieta"
+
+
+def test_guardar_mas_videos_nuevos_no_parece_una_ola(mesa):
+    """El error real del 1/1: de las semanas viejas había menos videos guardados y todo parecía crecer."""
+    nicho_falso(mesa, lambda c, k, d: ("En este pueblo algo" if (k + c) % 4 == 0 else "Cosa", 1))
+    n = leer("nicho.json")
+    n["videos"] = {i: v for i, v in n["videos"].items() if (ahora() - fecha(v["publicado"])).days < 11 or int(i.split("-")[1]) % 8 < 4}
+    guardar("nicho.json", n)
+    olas.correr()
+    assert {x["claves"][0]: x["fase"] for x in leer("olas.json")["olas"]}["pueblo"] == "quieta"
+
+
+def test_un_golpe_de_suerte_no_es_una_receta(mesa):
+    o = nicho_falso(mesa, lambda c, k, d: ("El mejor amigo algo", 400) if (c, k) == (0, 2) else ("Mi maestra algo", 12 if c % 2 else 1) if k % 5 == 0 else ("Cosa", 1))
+    assert o["maestra"]["ventaja"] > o["amigo"]["ventaja"] and o["amigo"]["chicos"]["chance"] < .25
+
+
+def test_las_olas_sin_datos_no_rompen_nada(mesa):
+    guardar("nicho.json", {"medido": None, "canales": {}, "videos": {}})
+    with pytest.raises(RuntimeError):
+        olas.correr()
+    assert olas.ventaja("Mi maestra", {}) == 0 and ideas.evaluar()
+
+
+def test_un_video_frenado_no_se_proyecta_para_arriba():
+    g = [[1, .25], [8, .8], [75, 1.0]]
+    t = ahora()
+    quieto = [[(t - dt.timedelta(hours=h)).isoformat(), v] for h, v in ((48, 25000), (24, 25010), (0, 25020))]
+    vivo = [[(t - dt.timedelta(hours=h)).isoformat(), v] for h, v in ((24, 1500), (0, 3000))]
+    assert aprender.proyeccion(25020, 4, g, aprender.impulso(quieto)) < 25200 and aprender.momento(25020, 4, aprender.impulso(quieto)) == "frenado"
+    assert 5000 < aprender.proyeccion(3000, 2, g, aprender.impulso(vivo)) < 9000 and aprender.momento(3000, 2, aprender.impulso(vivo)) == "creciendo"
+    assert aprender.impulso(quieto[-1:]) is None
+
+
+def test_la_retencion_solo_acepta_datos_creibles(mesa):
+    i = next(iter(leer("canal.json")["videos"]))
+    n, fuera = retencion.cargar([{"id": i, "pct": 81.2, "seg": 91}, {"id": "ajeno", "pct": 50}, {"id": i, "pct": 9999}, {"id": i, "pct": "x"}, 7, None])
+    assert n == 1 and len(fuera) == 5 and leer("retencion.json")["videos"][i]["pct"] == 81.2
+    assert retencion.cargar({"error": "sin créditos"}) == (0, [])
+
+
+def test_la_retencion_inclina_pero_no_manda(mesa):
+    vs = list(leer("canal.json")["videos"])[:5]
+    radar.correr()
+    antes = {f["id"]: f["y"] for f in aprender.resultados()[0]}
+    retencion.cargar([{"id": v, "pct": 60 + 10 * k} for k, v in enumerate(vs)])
+    dif = [f["y"] - antes[f["id"]] for f in aprender.resultados()[0] if f["retencion"]]
+    assert len(dif) >= 4 and max(dif) > 0 > min(dif) and all(abs(d) <= .5 for d in dif)
+
+
+def test_pide_las_premisas_que_faltan(mesa):
+    nicho_falso(mesa, lambda c, k, d: ("Todos fingen algo", 20 if c % 2 else 1) if k % 5 == 0 else ("Cosa", 1))
+    e = ideas.encargos([])
+    assert e[0]["claves"] == ["fingir"] and e[0]["tenemos"] == 0
+    assert not ideas.encargos([{"titulo": "Todos fingen que existo"}] * 3)
+
+
+def test_el_inspector_marca_donde_se_aburren():
+    lento = "# Mi LLAVE\n" + "\n".join(f"{i}|N|Mi llave estaba guardada en aquel lugar de siempre y nadie la miraba nunca" for i in range(1, 31))
+    assert any("pasa poco" in x for x in control.revisar(lento)[1]) and any("primeros 10 segundos" in x for x in control.revisar(lento)[1])
+    assert any("presentando" in x for x in control.revisar(BUENO.replace("1|N|Mi", "1|N|Hola, mi", 1))[0])

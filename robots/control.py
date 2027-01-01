@@ -1,4 +1,4 @@
-"""Robot 6, inspector. Revisa un guion terminado antes de gastar tiempo en animarlo.
+"""Robot 7, inspector. Revisa un guion terminado antes de gastar tiempo en animarlo.
 
 uso: python -m robots.control guion.txt [otros_guiones.txt ...]      (sale con error si algo grave falla)
 Formato: primera línea "# Título"; después "escena|voz|frase".
@@ -31,6 +31,22 @@ def leer_guion(texto):
 def tramas(lineas, n=4):
     k = palabras(" ".join(f for _, _, f in lineas), True)
     return {tuple(k[i:i + n]) for i in range(len(k) - n + 1)}
+
+
+RITMO = 205 / 60       # palabras por segundo de nuestras voces
+
+
+def tramos(lineas, seg=10):
+    """Corta el guion cada 10 segundos y cuenta qué pasa en cada uno: escenas nuevas, voces y golpes (preguntas, gritos, números, diálogo)."""
+    sal, pal = [], 0
+    for e, v, f in lineas:
+        k = int(pal / RITMO // seg)
+        while len(sal) <= k:
+            sal.append({"escenas": set(), "golpes": 0})
+        sal[k]["escenas"].add(e)
+        sal[k]["golpes"] += (v != "N") + len(re.findall(r"[¿¡]|\d|\b(?:dos|tres|cuatro|cinco|diez|cien|mil|millon)\b", llano(f))) + sum(cuenta(x) <= 3 for x in re.split(r"[.!?]+", f) if x.strip())
+        pal += cuenta(f)
+    return [{"desde": i * seg, "escenas": len(t["escenas"]), "golpes": t["golpes"]} for i, t in enumerate(sal)]
 
 
 def revisar(texto, otros=()):
@@ -74,6 +90,19 @@ def revisar(texto, otros=()):
         g.append("nada del principio vuelve en el final: falta cobrar la pista")
     if "suscrib" not in llano(" ".join(f for *_, f in L[-3:])):
         a.append("no hay «suscríbete» en el cierre")
+    if re.match(r"(hola|habia una vez|erase|un dia\b|me llamo|soy tino|bienvenid)", llano(L[0][2]).lstrip("¡¿ ")):
+        g.append("arranca presentando: la primera frase tiene que ser el problema")
+    tr = tramos(L)
+    for t in tr[:-1]:                     # el último tramo suele estar incompleto
+        if t["escenas"] < 2 or (t["escenas"] < 3 and not t["golpes"]):
+            a.append(f"del segundo {t['desde']} al {t['desde'] + 10} pasa poco: sumar un cambio de escena o un remate")
+    if tr and tr[0]["golpes"] == 0:
+        a.append("en los primeros 10 segundos no hay ningún golpe: ahí es donde más gente se va")
+    fin_l = " ".join(f for *_, f in L[-3:])
+    cola = cuenta(re.split(r"suscrib\w*", llano(fin_l))[-1]) if "suscrib" in llano(fin_l) else 0
+    if cola > 14:
+        a.append(f"quedan {cola} palabras después de «suscríbete»: cortar antes")
+    m["tramos"] = tr
     malas = sorted(set(re.findall(FEAS, llano(" ".join(f for *_, f in L) + " " + titulo))))
     if malas:
         g.append("palabras que no van: " + ", ".join(malas))
@@ -93,7 +122,9 @@ def main(args):
         return 2
     otros = [(Path(p).name, Path(p).read_text(encoding="utf-8")) for p in args[1:] if Path(p).resolve() != Path(args[0]).resolve()]
     g, a, m = revisar(Path(args[0]).read_text(encoding="utf-8"), otros)
-    print(" · ".join(f"{k}: {v}" for k, v in m.items()))
+    print(" · ".join(f"{k}: {v}" for k, v in m.items() if k != "tramos"))
+    for t in m.get("tramos", []):
+        print(f"  {t['desde']:>3} s  {t['escenas']} escenas  {'#' * t['golpes']}")
     for x in g:
         print("FALLA ", x)
     for x in a:

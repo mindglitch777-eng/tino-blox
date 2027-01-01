@@ -1,4 +1,4 @@
-"""Robot 4, ideólogo. Puntúa las premisas disponibles, descarta las repetidas y arma la próxima tanda de 21 videos."""
+"""Robot 5, ideólogo. Puntúa las premisas disponibles, descarta las repetidas y arma la próxima tanda de 21 videos."""
 import datetime as dt
 import gzip
 import json
@@ -7,7 +7,8 @@ import random
 from collections import Counter
 
 from .aprender import predecir, sortear
-from .comun import AR, FORMATOS, ahora, guardar, leer, mecanismo, palabras, parecido, ruta
+from .comun import AR, FORMATOS, ahora, guardar, ingredientes, leer, mecanismo, palabras, parecido, ruta
+from .olas import ventaja
 
 
 def pesos_de_palabras(titulos):
@@ -37,14 +38,14 @@ def el_mas_parecido(titulo, otros, idf):
 
 def evaluar():
     cfg = leer("config.json", {})
-    a, r, modelo = leer("aprendizaje.json", {}), leer("radar.json", {}), leer("modelo.json")
+    a, r, modelo, ol = leer("aprendizaje.json", {}), leer("radar.json", {}), leer("modelo.json"), leer("olas.json", {})
     propias = leer("usadas.json", []) + [v["titulo"] for v in leer("canal.json", {"videos": {}})["videos"].values()]
     ajenos = [t for t, _ in titulos_ajenos()]
     idf = pesos_de_palabras(ajenos + propias)
     tope = cfg.get("umbral_parecido", .42)
     sal = []
     for s in leer("semillas.json", []) + leer("semillas_extra.json", []):
-        if s["formato"] not in cfg.get("formatos_en_uso", "ABCD") or len(s["titulo"]) > 100:
+        if s["formato"] not in cfg.get("formatos_en_uso", "ABCDE") or len(s["titulo"]) > 100:
             continue
         pn, tn = el_mas_parecido(s["titulo"], propias, idf)
         pa, ta = el_mas_parecido(s["titulo"], ajenos, idf)
@@ -52,13 +53,20 @@ def evaluar():
         f = a.get("formatos", {}).get(s["formato"], {}).get("efecto", 0)
         calor = r.get("mecanismos", {}).get(m, {}).get("efecto", 0) if m != "otro" else 0
         modelo_p = predecir(modelo, s["titulo"], 105) if modelo else 0
-        puntos = f + .5 * calor + a.get("confianza", 0) * modelo_p - 1.2 * max(pn, pa)
+        ola = ventaja(s["titulo"], ol)
+        puntos = f + .5 * calor + ola + a.get("confianza", 0) * modelo_p - 1.2 * max(pn, pa)
         motivo = None
         if pn >= tope:
             motivo = f"muy parecida a una nuestra: {tn}"
         elif pa >= tope:
             motivo = f"ya existe en otro canal: {ta}"
-        sal.append({**s, "mecanismo": m, "puntos": round(puntos, 3), "novedad": round(1 - max(pn, pa), 2), "descartada": motivo})
+        porque = [f"{FORMATOS[s['formato']].lower()} rinde {2 ** f:.1f} veces lo normal".replace(".", ",")]
+        fuertes = [x for x in ol.get("olas", []) if x["claves"][0] in ingredientes(s["titulo"]) and x["ventaja"] > .25]
+        if fuertes:
+            x = fuertes[0]
+            porque.append(f"{x['nombre'].lower()} explotó en {x['chicos']['explotaron']} de {x['chicos']['videos']} videos de canales chicos")
+        porque.append("nadie lo hizo parecido" if max(pn, pa) < .2 else "hay algo parecido, pero con otra vuelta")
+        sal.append({**s, "porque": porque, "mecanismo": m, "puntos": round(puntos, 3), "novedad": round(1 - max(pn, pa), 2), "descartada": motivo})
     return sorted(sal, key=lambda x: (x["descartada"] is not None, -x["puntos"]))
 
 
@@ -89,6 +97,18 @@ def ordenar(cupo, semilla):
     return sal
 
 
+def encargos(libres, n=4):
+    """Lo que Claude tiene que inventar: mezclas que funcionan en canales chicos y de las que nos quedan menos de 3 premisas."""
+    o = leer("olas.json", {})
+    sal = []
+    for x in sorted(o.get("olas", []) + o.get("mezclas", []), key=lambda x: -x["ventaja"]):
+        hay = sum(set(x["claves"]) <= set(ingredientes(e["titulo"])) for e in libres)
+        repetido = any(set(x["claves"]) & set(y["claves"]) for y in sal)
+        if x["ventaja"] > .25 and x["chicos"]["videos"] >= 5 and hay < 3 and not repetido:
+            sal.append({"claves": x["claves"], "nombre": x["nombre"], "tenemos": hay, "chicos": x["chicos"], "ejemplos": x["ejemplos"]})
+    return sal[:n]
+
+
 def semana_siguiente(t, primera="2027-01-10"):
     """El domingo de la semana a planear. El viernes a las 9:00 queda cerrada la que viene y se pasa a la otra."""
     dom = t.date() + dt.timedelta(days=(6 - t.weekday()) % 7 or 7)
@@ -110,7 +130,9 @@ def correr():
         guardar("planes.json", {**leer("planes.json", {}), previo["semana"]: [[p["sale"], p["formato"], p["titulo"]] for p in previo["plan"]]})
     ev = evaluar()
     libres = [e for e in ev if not e["descartada"]]
-    fs = {f: a.get("formatos", {}).get(f, {"efecto": 0.0, "duda": .8}) for f in cfg["formatos_en_uso"]}
+    # Un formato sin premisas no puede pedir lugar
+    con = [f for f in cfg["formatos_en_uso"] if any(e["formato"] == f for e in libres)]
+    fs = {f: a.get("formatos", {}).get(f, {"efecto": 0.0, "duda": .8}) for f in (con if len(con) > 1 else cfg["formatos_en_uso"])}
     horas = cfg["horarios"]
     cupo = repartir(fs, 7 * len(horas), cfg["piso_por_formato"], dom.isoformat())
     cola = {f: [e for e in libres if e["formato"] == f] for f in fs}
@@ -123,10 +145,10 @@ def correr():
         op.remove(e)
         meca.append(e["mecanismo"])
         plan.append({"sale": f"{dom + dt.timedelta(days=i // len(horas))} {horas[i % len(horas)]}", **{k: e[k] for k in
-                    ("formato", "titulo", "escala", "pista", "mecanismo", "puntos", "novedad")}})
+                    ("formato", "titulo", "escala", "pista", "mecanismo", "puntos", "novedad", "porque")}})
     guardar("ideas.json", {"hecho": ahora().isoformat(timespec="minutes"), "libres": len(libres),
                            "stock": {f: sum(e["formato"] == f for e in libres) for f in fs},
                            "descartadas": [{"titulo": e["titulo"], "motivo": e["descartada"]} for e in ev if e["descartada"]],
-                           "cupo": cupo, "semana": dom.isoformat(), "plan": plan})
+                           "encargos": encargos(libres), "cupo": cupo, "semana": dom.isoformat(), "plan": plan})
     return (f"{len(libres)} premisas listas; semana del {dom.day}/{dom.month} con "
             + ", ".join(f"{n} de {FORMATOS[f].lower()}" for f, n in cupo.items())), []
