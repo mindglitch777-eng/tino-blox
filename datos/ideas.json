@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T20:28+00:00",
+ "hecho": "2027-01-01T20:29+00:00",
  "libres": 74,
  "stock": {
   "A": 12,
@@ -107,7 +107,7 @@
    "escala": "una silla vacía, apuestas, la foto escolar con un hueco",
    "pista": "ella tampoco ve a la maestra",
    "mecanismo": "todos_menos_yo",
-   "puntos": 0.41,
+   "puntos": 0.411,
    "novedad": 0.81,
    "porque": [
     "crush imposible rinde 1,0 veces lo normal",
@@ -122,7 +122,7 @@
    "escala": "el micro al revés, un país equivocado, los reciben como exploradores",
    "pista": "la brújula rota que le regaló el director",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.718,
+   "puntos": 1.72,
    "novedad": 0.85,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
@@ -137,7 +137,7 @@
    "escala": "ayudas disfrazadas de accidente, el pozo se vuelve turístico, media escuela adentro",
    "pista": "el cartel de la ley tiene una palabra tapada con barro",
    "mecanismo": "prohibido",
-   "puntos": 0.382,
+   "puntos": 0.381,
    "novedad": 0.81,
    "porque": [
     "pueblo con una regla rinde 1,1 veces lo normal",
@@ -152,8 +152,8 @@
    "escala": "juntar plata para la luna, una colecta mundial, el camión de mudanza",
    "pista": "el recibo viejo que usa de señalador",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.715,
-   "novedad": 0.85,
+   "puntos": 1.707,
+   "novedad": 0.84,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
     "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
@@ -167,7 +167,7 @@
    "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
    "pista": "la alcancía que nadie quiso romper",
    "mecanismo": "todos_menos_yo",
-   "puntos": 0.839,
+   "puntos": 0.842,
    "novedad": 0.85,
    "porque": [
     "regla loca o dinero rinde 1,3 veces lo normal",
@@ -182,7 +182,7 @@
    "escala": "cascos en el recreo, seguros contra el cielo, un vidriero millonario",
    "pista": "el pedazo de nube que guarda en el cajón",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.696,
+   "puntos": 1.698,
    "novedad": 0.83,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
@@ -208,11 +208,11 @@
   {
    "sale": "2027-01-12 17:00",
    "formato": "F",
-   "titulo": "Mi Maestra Dijo Que Los Peces Saben LEER... Y El Mío Reprobó",
-   "escala": "una pecera con pupitre, clases particulares, el pez abogado",
-   "pista": "el pez siempre mira el mismo cartel",
+   "titulo": "Mi Maestra Dijo Que Los Espejos Van ATRASADOS... Y El Mío Todavía Desayuna",
+   "escala": "el reflejo llega tarde a clase, peluquerías en crisis, el espejo muestra la semana pasada",
+   "pista": "en el espejo ella nunca tiene el lápiz en el rodete",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.693,
+   "puntos": 1.694,
    "novedad": 0.83,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
@@ -242,7 +242,7 @@
    "escala": "secretos de cada piso, el edificio cree que hay un espía",
    "pista": "los vecinos también escuchaban",
    "mecanismo": "otro",
-   "puntos": 0.153,
+   "puntos": 0.152,
    "novedad": 0.86,
    "porque": [
     "familia exagerada rinde 1,2 veces lo normal",
@@ -257,7 +257,7 @@
    "escala": "abrazos en cuotas, contrabando de abrazos de noche, la abuela presa por cariñosa",
    "pista": "el papelito que la abuela le mete en el bolsillo a cada uno",
    "mecanismo": "pago_por_accion",
-   "puntos": -0.086,
+   "puntos": -0.088,
    "novedad": 0.79,
    "porque": [
     "pueblo con una regla rinde 1,1 veces lo normal",
@@ -298,16 +298,16 @@
   {
    "sale": "2027-01-14 17:00",
    "formato": "F",
-   "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
-   "escala": "faltan todos el octavo día, el calendario nuevo, un feriado que nadie puede probar",
-   "pista": "el calendario de la maestra tiene una hoja pegada",
+   "titulo": "Mi Maestra Dijo Que Los Peces Saben LEER... Y El Mío Reprobó",
+   "escala": "una pecera con pupitre, clases particulares, el pez abogado",
+   "pista": "el pez siempre mira el mismo cartel",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.667,
-   "novedad": 0.8,
+   "puntos": 1.674,
+   "novedad": 0.81,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
     "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
-    "hay algo parecido, pero con otra vuelta"
+    "nadie lo hizo parecido"
    ]
   },
   {
@@ -391,7 +391,7 @@
    "escala": "entrenador, porras, relevos, cena en el salón",
    "pista": "la tortuga ya había entregado",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 0.721,
+   "puntos": 0.72,
    "novedad": 0.79,
    "porque": [
     "escuela absurda rinde 1,4 veces lo normal",
@@ -402,16 +402,16 @@
   {
    "sale": "2027-01-16 21:00",
    "formato": "F",
-   "titulo": "Mi Maestra Dijo Que Dos Más Dos Es PEZ... Y Aprobó Toda La Escuela",
-   "escala": "cuentas con pescado, el supermercado cobra en peces, un banco con pileta",
-   "pista": "la pecera del aula tiene cuatro peces",
+   "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
+   "escala": "faltan todos el octavo día, el calendario nuevo, un feriado que nadie puede probar",
+   "pista": "el calendario de la maestra tiene una hoja pegada",
    "mecanismo": "al_pie_de_la_letra",
-   "puntos": 1.661,
+   "puntos": 1.668,
    "novedad": 0.8,
    "porque": [
     "la maestra dice un disparate rinde 2,7 veces lo normal",
     "la maestra o la escuela explotó en 8 de 31 videos de canales chicos",
-    "nadie lo hizo parecido"
+    "hay algo parecido, pero con otra vuelta"
    ]
   }
  ]

@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T20:28+00:00",
+ "hecho": "2027-01-01T20:29+00:00",
  "segundos": 115,
  "partituras": [
   {
@@ -975,7 +975,7 @@
    ]
   },
   {
-   "titulo": "Mi Maestra Dijo Que Los Peces Saben LEER... Y El Mío Reprobó",
+   "titulo": "Mi Maestra Dijo Que Los Espejos Van ATRASADOS... Y El Mío Todavía Desayuna",
    "formato": "F",
    "sale": "2027-01-12 17:00",
    "estructura": "pueblo",
@@ -1025,7 +1025,7 @@
      "desde": 24.4,
      "hasta": 27.9,
      "palabras": 12,
-     "que": "Mostrar al pasar: el pez siempre mira el mismo cartel.",
+     "que": "Mostrar al pasar: en el espejo ella nunca tiene el lápiz en el rodete.",
      "abierta": "¿Encuentra un truco?"
     },
     {
@@ -1034,7 +1034,7 @@
      "desde": 27.9,
      "hasta": 41.8,
      "palabras": 46,
-     "que": "Intenta esquivarla: una pecera con pupitre. Casi le sale.",
+     "que": "Intenta esquivarla: el reflejo llega tarde a clase. Casi le sale.",
      "abierta": "¿Lo van a descubrir?"
     },
     {
@@ -1043,7 +1043,7 @@
      "desde": 41.8,
      "hasta": 55.8,
      "palabras": 46,
-     "que": "El truco se hace famoso: clases particulares. Un número concreto y ridículo.",
+     "que": "El truco se hace famoso: peluquerías en crisis. Un número concreto y ridículo.",
      "abierta": "¿Qué puede salir mal?"
     },
     {
@@ -1052,7 +1052,7 @@
      "desde": 55.8,
      "hasta": 69.7,
      "palabras": 46,
-     "que": "La regla se vuelve contra todos: el pez abogado.",
+     "que": "La regla se vuelve contra todos: el espejo muestra la semana pasada.",
      "abierta": "¿Quién inventó esto?"
     },
     {
@@ -1070,7 +1070,7 @@
      "desde": 80.2,
      "hasta": 94.1,
      "palabras": 46,
-     "que": "La rompe delante de todos usando la pista: el pez siempre mira el mismo cartel.",
+     "que": "La rompe delante de todos usando la pista: en el espejo ella nunca tiene el lápiz en el rodete.",
      "abierta": "¿Lo castigan?"
     },
     {
@@ -1781,7 +1781,7 @@
    ]
   },
   {
-   "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
+   "titulo": "Mi Maestra Dijo Que Los Peces Saben LEER... Y El Mío Reprobó",
    "formato": "F",
    "sale": "2027-01-14 17:00",
    "estructura": "escalada",
@@ -1813,7 +1813,7 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el calendario de la maestra tiene una hoja pegada. No explicar que importa.",
+     "que": "Mostrar al pasar, como un chiste: el pez siempre mira el mismo cartel. No explicar que importa.",
      "abierta": "¿Hasta dónde llega esto?"
     },
     {
@@ -1831,7 +1831,7 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: faltan todos el octavo día. Entra un segundo personaje que se lo toma en serio.",
+     "que": "Sube el absurdo: una pecera con pupitre. Entra un segundo personaje que se lo toma en serio.",
      "abierta": "¿Quién lo frena?"
     },
     {
@@ -1840,7 +1840,7 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: el calendario nuevo. Un número concreto y ridículo.",
+     "que": "Sube otra vez: clases particulares. Un número concreto y ridículo.",
      "abierta": "¿Puede ser peor?"
     },
     {
@@ -1849,7 +1849,7 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: un feriado que nadie puede probar. Repetir el estribillo con un cambio.",
+     "que": "Ya se enteró todo el mundo: el pez abogado. Repetir el estribillo con un cambio.",
      "abierta": "¿Cómo sale de esta?"
     },
     {
@@ -1867,7 +1867,7 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el calendario de la maestra tiene una hoja pegada.",
+     "que": "Vuelve la pista: el pez siempre mira el mismo cartel.",
      "abierta": "¿Para qué servía?"
     },
     {
@@ -2743,7 +2743,7 @@
    ]
   },
   {
-   "titulo": "Mi Maestra Dijo Que Dos Más Dos Es PEZ... Y Aprobó Toda La Escuela",
+   "titulo": "Mi Maestra Dijo Que La Semana Tiene OCHO Días... Y Mi Papá Perdió El Trabajo",
    "formato": "F",
    "sale": "2027-01-16 21:00",
    "estructura": "pueblo",
@@ -2793,7 +2793,7 @@
      "desde": 24.4,
      "hasta": 27.9,
      "palabras": 12,
-     "que": "Mostrar al pasar: la pecera del aula tiene cuatro peces.",
+     "que": "Mostrar al pasar: el calendario de la maestra tiene una hoja pegada.",
      "abierta": "¿Encuentra un truco?"
     },
     {
@@ -2802,7 +2802,7 @@
      "desde": 27.9,
      "hasta": 41.8,
      "palabras": 46,
-     "que": "Intenta esquivarla: cuentas con pescado. Casi le sale.",
+     "que": "Intenta esquivarla: faltan todos el octavo día. Casi le sale.",
      "abierta": "¿Lo van a descubrir?"
     },
     {
@@ -2811,7 +2811,7 @@
      "desde": 41.8,
      "hasta": 55.8,
      "palabras": 46,
-     "que": "El truco se hace famoso: el supermercado cobra en peces. Un número concreto y ridículo.",
+     "que": "El truco se hace famoso: el calendario nuevo. Un número concreto y ridículo.",
      "abierta": "¿Qué puede salir mal?"
     },
     {
@@ -2820,7 +2820,7 @@
      "desde": 55.8,
      "hasta": 69.7,
      "palabras": 46,
-     "que": "La regla se vuelve contra todos: un banco con pileta.",
+     "que": "La regla se vuelve contra todos: un feriado que nadie puede probar.",
      "abierta": "¿Quién inventó esto?"
     },
     {
@@ -2838,7 +2838,7 @@
      "desde": 80.2,
      "hasta": 94.1,
      "palabras": 46,
-     "que": "La rompe delante de todos usando la pista: la pecera del aula tiene cuatro peces.",
+     "que": "La rompe delante de todos usando la pista: el calendario de la maestra tiene una hoja pegada.",
      "abierta": "¿Lo castigan?"
     },
     {
