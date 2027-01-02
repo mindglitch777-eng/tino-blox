@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-01T23:06+00:00",
+ "hecho": "2027-01-02T01:58+00:00",
  "segundos": 115,
  "partituras": [
   {
@@ -2189,7 +2189,7 @@
    ]
   },
   {
-   "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
+   "titulo": "El Director PROHIBIÓ Cumplir Años... Y Sigo En Primer Grado Con Barba",
    "formato": "C",
    "sale": "2027-01-15 17:00",
    "estructura": "pueblo",
@@ -2239,7 +2239,7 @@
      "desde": 24.4,
      "hasta": 27.9,
      "palabras": 12,
-     "que": "Mostrar al pasar: el papelito que ella intentaba mostrar.",
+     "que": "Mostrar al pasar: la torta escondida en la oficina del director.",
      "abierta": "¿Encuentra un truco?"
     },
     {
@@ -2248,7 +2248,7 @@
      "desde": 27.9,
      "hasta": 41.8,
      "palabras": 46,
-     "que": "Intenta esquivarla: noche en el salón. Casi le sale.",
+     "que": "Intenta esquivarla: cumpleaños clandestinos. Casi le sale.",
      "abierta": "¿Lo van a descubrir?"
     },
     {
@@ -2257,7 +2257,7 @@
      "desde": 41.8,
      "hasta": 55.8,
      "palabras": 46,
-     "que": "El truco se hace famoso: tribu. Un número concreto y ridículo.",
+     "que": "El truco se hace famoso: velas de contrabando. Un número concreto y ridículo.",
      "abierta": "¿Qué puede salir mal?"
     },
     {
@@ -2266,7 +2266,7 @@
      "desde": 55.8,
      "hasta": 69.7,
      "palabras": 46,
-     "que": "La regla se vuelve contra todos: la campana se ofende.",
+     "que": "La regla se vuelve contra todos: abuelos en el recreo.",
      "abierta": "¿Quién inventó esto?"
     },
     {
@@ -2284,7 +2284,7 @@
      "desde": 80.2,
      "hasta": 94.1,
      "palabras": 46,
-     "que": "La rompe delante de todos usando la pista: el papelito que ella intentaba mostrar.",
+     "que": "La rompe delante de todos usando la pista: la torta escondida en la oficina del director.",
      "abierta": "¿Lo castigan?"
     },
     {
@@ -2327,7 +2327,7 @@
    ]
   },
   {
-   "titulo": "Mi Familia PROHIBIÓ Ganarle A Mi ABUELO... Y Llegó Un Nene Que No Sabía",
+   "titulo": "Mi Mamá Dijo \"Llévate Un SUÉTER\"... Y Tenía Razón En Todo",
    "formato": "B",
    "sale": "2027-01-15 21:00",
    "estructura": "escalada",
@@ -2359,7 +2359,7 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: el abuelo deja siempre una ficha sin mover. No explicar que importa.",
+     "que": "Mostrar al pasar, como un chiste: la única vez que no la escuchó. No explicar que importa.",
      "abierta": "¿Hasta dónde llega esto?"
     },
     {
@@ -2377,7 +2377,7 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: partidas amañadas. Entra un segundo personaje que se lo toma en serio.",
+     "que": "Sube el absurdo: la nieve en verano. Entra un segundo personaje que se lo toma en serio.",
      "abierta": "¿Quién lo frena?"
     },
     {
@@ -2386,7 +2386,7 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: un árbitro comprado. Un número concreto y ridículo.",
+     "que": "Sube otra vez: las predicciones. Un número concreto y ridículo.",
      "abierta": "¿Puede ser peor?"
     },
     {
@@ -2395,7 +2395,7 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: estadio lleno. Repetir el estribillo con un cambio.",
+     "que": "Ya se enteró todo el mundo: la consultan gobiernos. Repetir el estribillo con un cambio.",
      "abierta": "¿Cómo sale de esta?"
     },
     {
@@ -2413,7 +2413,7 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: el abuelo deja siempre una ficha sin mover.",
+     "que": "Vuelve la pista: la única vez que no la escuchó.",
      "abierta": "¿Para qué servía?"
     },
     {
@@ -2605,7 +2605,7 @@
    ]
   },
   {
-   "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
+   "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
    "formato": "C",
    "sale": "2027-01-16 17:00",
    "estructura": "escalada",
@@ -2637,7 +2637,7 @@
      "desde": 10.5,
      "hasta": 13.9,
      "palabras": 12,
-     "que": "Mostrar al pasar, como un chiste: la tortuga ya había entregado. No explicar que importa.",
+     "que": "Mostrar al pasar, como un chiste: la única pregunta que ella tampoco supo. No explicar que importa.",
      "abierta": "¿Hasta dónde llega esto?"
     },
     {
@@ -2655,7 +2655,7 @@
      "desde": 24.4,
      "hasta": 38.3,
      "palabras": 46,
-     "que": "Sube el absurdo: entrenador. Entra un segundo personaje que se lo toma en serio.",
+     "que": "Sube el absurdo: respuestas inventadas. Entra un segundo personaje que se lo toma en serio.",
      "abierta": "¿Quién lo frena?"
     },
     {
@@ -2664,7 +2664,7 @@
      "desde": 38.3,
      "hasta": 52.3,
      "palabras": 46,
-     "que": "Sube otra vez: porras. Un número concreto y ridículo.",
+     "que": "Sube otra vez: un libro de texto falso. Un número concreto y ridículo.",
      "abierta": "¿Puede ser peor?"
     },
     {
@@ -2673,7 +2673,7 @@
      "desde": 52.3,
      "hasta": 66.2,
      "palabras": 46,
-     "que": "Ya se enteró todo el mundo: relevos, cena en el salón. Repetir el estribillo con un cambio.",
+     "que": "Ya se enteró todo el mundo: el presidente cita el libro. Repetir el estribillo con un cambio.",
      "abierta": "¿Cómo sale de esta?"
     },
     {
@@ -2691,7 +2691,7 @@
      "desde": 76.7,
      "hasta": 83.6,
      "palabras": 23,
-     "que": "Vuelve la pista: la tortuga ya había entregado.",
+     "que": "Vuelve la pista: la única pregunta que ella tampoco supo.",
      "abierta": "¿Para qué servía?"
     },
     {
