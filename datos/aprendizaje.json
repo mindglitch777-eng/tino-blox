@@ -1,7 +1,7 @@
 {
- "hecho": "2027-01-02T01:58+00:00",
+ "hecho": "2027-01-02T09:06+00:00",
  "modelo_de": "2027-01-02",
- "normal": 5027,
+ "normal": 4851,
  "formatos": {
   "A": {
    "efecto": -0.012,
@@ -9,17 +9,17 @@
    "propios": 0
   },
   "B": {
-   "efecto": 0.244,
+   "efecto": 0.252,
    "duda": 0.716,
    "propios": 1
   },
   "C": {
-   "efecto": 0.492,
-   "duda": 0.533,
-   "propios": 5
+   "efecto": 0.356,
+   "duda": 0.506,
+   "propios": 6
   },
   "D": {
-   "efecto": 0.312,
+   "efecto": 0.009,
    "duda": 0.716,
    "propios": 1
   },
@@ -41,29 +41,29 @@
    "propios": 0
   },
   "90 a 110 s": {
-   "efecto": 0.223,
+   "efecto": 0.108,
    "duda": 0.605,
    "propios": 3
   },
   "110 a 125 s": {
-   "efecto": 0.98,
+   "efecto": 0.996,
    "duda": 0.653,
    "propios": 2
   }
  },
  "horas": {
   "12:00": {
-   "efecto": 0.468,
-   "duda": 0.716,
-   "propios": 1
+   "efecto": 0.46,
+   "duda": 0.653,
+   "propios": 2
   },
   "17:00": {
-   "efecto": -0.197,
+   "efecto": -0.275,
    "duda": 0.653,
    "propios": 2
   },
   "21:00": {
-   "efecto": 0.281,
+   "efecto": -0.006,
    "duda": 0.566,
    "propios": 4
   }
@@ -78,7 +78,7 @@
  "acierto_propio": null,
  "confianza": 0.015,
  "diagnostico": [
-  "YouTube muestra cada video por tandas. 4 videos ya se frenaron: el que menos hizo 4.750 vistas y el que más 26.214. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
+  "YouTube muestra cada video por tandas. 7 videos ya se frenaron: el que menos hizo 1.220 vistas y el que más 26.214. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
   "Lo que tienen los 2 mejores y casi ningún otro: algo prohibido.",
   "Los que tuvieron pocas vistas reciben casi los mismos me gusta por vista que los mejores: a quien los ve le gustan parecido, la diferencia está en a cuánta gente se los mostró YouTube.",
   "Falta la retención de cada video para saber si la gente se va al principio o si el tema no atrae."
@@ -96,11 +96,11 @@
    "id": "K-ZbWMghZoo",
    "titulo": "Mi Maestra PROHIBIÓ Llegar TARDE... Y Nunca  #shorts #roblox #historias #niños #historyshorts",
    "publicado": "2026-12-26T17:10:19Z",
-   "vistas": 25466,
+   "vistas": 25467,
    "likes": 359,
-   "dias": 6.4,
-   "maduras": 25483,
-   "impulso": 7,
+   "dias": 6.7,
+   "maduras": 25472,
+   "impulso": 2,
    "momento": "frenado",
    "etapa": "tope de la prueba",
    "ingredientes": [
@@ -111,8 +111,8 @@
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "12:00",
-   "veces": 5.07,
-   "y": 2.3415654330662927,
+   "veces": 5.25,
+   "y": 2.3923068668571386,
    "retencion": null
   },
   {
@@ -121,9 +121,9 @@
    "publicado": "2026-12-28T05:24:18Z",
    "vistas": 26214,
    "likes": 491,
-   "dias": 4.9,
-   "maduras": 26401,
-   "impulso": 75,
+   "dias": 5.2,
+   "maduras": 26267,
+   "impulso": 22,
    "momento": "frenado",
    "etapa": "tope de la prueba",
    "ingredientes": [
@@ -135,8 +135,8 @@
    "mecanismo": "prohibido",
    "banda": "110 a 125 s",
    "hora": "21:00",
-   "veces": 5.25,
-   "y": 2.3926484431639596,
+   "veces": 5.41,
+   "y": 2.4366730217067087,
    "retencion": null
   },
   {
@@ -145,9 +145,9 @@
    "publicado": "2026-12-28T19:38:03Z",
    "vistas": 4873,
    "likes": 77,
-   "dias": 4.3,
-   "maduras": 5027,
-   "impulso": 62,
+   "dias": 4.6,
+   "maduras": 4934,
+   "impulso": 25,
    "momento": "frenado",
    "etapa": "no pasó la prueba",
    "ingredientes": [
@@ -159,8 +159,8 @@
    "mecanismo": "al_pie_de_la_letra",
    "banda": "90 a 110 s",
    "hora": "17:00",
-   "veces": 1.0,
-   "y": 0.0,
+   "veces": 1.02,
+   "y": 0.02448756875442096,
    "retencion": null
   },
   {
@@ -169,9 +169,9 @@
    "publicado": "2026-12-29T03:16:21Z",
    "vistas": 4750,
    "likes": 87,
-   "dias": 3.9,
-   "maduras": 4803,
-   "impulso": 21,
+   "dias": 4.2,
+   "maduras": 4768,
+   "impulso": 8,
    "momento": "frenado",
    "etapa": "no pasó la prueba",
    "ingredientes": [
@@ -181,21 +181,21 @@
    "mecanismo": "abandono",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 0.96,
-   "y": -0.06596751313355884,
+   "veces": 0.98,
+   "y": -0.024910395409359683,
    "retencion": null
   },
   {
    "id": "bPLees2RJCc",
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
-   "vistas": 3074,
+   "vistas": 3086,
    "likes": 59,
-   "dias": 2.0,
-   "maduras": 6227,
-   "impulso": 1261,
-   "momento": "creciendo",
-   "etapa": "en prueba",
+   "dias": 2.3,
+   "maduras": 3290,
+   "impulso": 82,
+   "momento": "frenado",
+   "etapa": "no pasó la prueba",
    "ingredientes": [
     "crush",
     "maestra",
@@ -205,21 +205,21 @@
    "mecanismo": "otro",
    "banda": "90 a 110 s",
    "hora": "21:00",
-   "veces": 1.24,
-   "y": 0.3086859861950601,
+   "veces": 0.68,
+   "y": -0.5601213654174475,
    "retencion": null
   },
   {
    "id": "Um_I1KNzqJc",
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
-   "vistas": 1439,
+   "vistas": 1453,
    "likes": 18,
-   "dias": 1.2,
-   "maduras": 2215,
-   "impulso": 310,
-   "momento": "creciendo",
-   "etapa": "en prueba",
+   "dias": 1.5,
+   "maduras": 1520,
+   "impulso": 27,
+   "momento": "frenado",
+   "etapa": "no pasó la prueba",
    "ingredientes": [
     "maestra",
     "dijo"
@@ -228,8 +228,8 @@
    "mecanismo": "al_pie_de_la_letra",
    "banda": "menos de 60 s",
    "hora": "17:00",
-   "veces": 0.44,
-   "y": -1.1825092077735002,
+   "veces": 0.31,
+   "y": -1.6741375393547482,
    "retencion": null
   },
   {
@@ -238,11 +238,11 @@
    "publicado": "2027-01-01T00:00:14+00:00",
    "vistas": 1220,
    "likes": 20,
-   "dias": 1.1,
-   "maduras": 3844,
-   "impulso": null,
-   "momento": "midiendo",
-   "etapa": "en prueba",
+   "dias": 1.4,
+   "maduras": 1298,
+   "impulso": 31,
+   "momento": "frenado",
+   "etapa": "no pasó la prueba",
    "ingredientes": [
     "dinero",
     "familia"
@@ -251,13 +251,35 @@
    "mecanismo": "otro",
    "banda": "menos de 60 s",
    "hora": "21:00",
-   "veces": 0.76,
-   "y": -0.38701720524016686,
+   "veces": 0.27,
+   "y": -1.9021054062849576,
+   "retencion": null
+  },
+  {
+   "id": "sz-loGscz_8",
+   "titulo": "Reté A Mi Maestra A Una BATALLA De AURA... Y Vino Toda La Ciudad",
+   "publicado": "2027-01-01T15:00:01+00:00",
+   "vistas": 1242,
+   "likes": 29,
+   "dias": 0.8,
+   "maduras": 6264,
+   "impulso": null,
+   "momento": "midiendo",
+   "etapa": "en prueba",
+   "ingredientes": [
+    "maestra"
+   ],
+   "formato": "C",
+   "mecanismo": "otro",
+   "banda": "menos de 60 s",
+   "hora": "12:00",
+   "veces": 1.29,
+   "y": 0.3685708477769706,
    "retencion": null
   }
  ],
  "lecciones": [
-  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,25 veces lo normal del canal.",
+  "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,41 veces lo normal del canal.",
   "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
   "De los títulos que el predictor elige, explota el 17%; al azar, el 15%."
  ]
