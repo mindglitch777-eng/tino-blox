@@ -1,11 +1,11 @@
 {
- "hecho": "2027-01-02T09:06+00:00",
+ "hecho": "2027-01-02T10:50+00:00",
  "canal_id": "UCCi2Tk7zbY1k7YrjSWg1ceA",
  "robots": {
   "medidor": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "10 videos del canal por RSS público",
    "bien": true,
    "error": null,
@@ -15,8 +15,8 @@
   },
   "nicho": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "el nicho ya se midió hoy",
    "bien": true,
    "error": null,
@@ -24,8 +24,8 @@
   },
   "explorador": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "en pausa: para buscar canales nuevos necesita la clave de YouTube",
    "bien": true,
    "error": null,
@@ -33,8 +33,8 @@
   },
   "radar": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "267 videos explotaron en 14 días; el formato más fuerte es la maestra dice un disparate",
    "bien": true,
    "error": null,
@@ -42,8 +42,8 @@
   },
   "aprendiz": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "aprendió de 8 videos nuestros; confianza en su predictor de títulos: 2%",
    "bien": true,
    "error": null,
@@ -51,8 +51,8 @@
   },
   "ideólogo": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "74 premisas listas; semana del 10/1 con 4 de crush imposible, 4 de familia exagerada, 2 de escuela absurda, 2 de regla loca o dinero, 3 de pueblo con una regla, 6 de la maestra dice un disparate",
    "bien": true,
    "error": null,
@@ -60,8 +60,8 @@
   },
   "guionista": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "21 partituras de 117 segundos, unas 390 palabras cada una",
    "bien": true,
    "error": null,
@@ -69,8 +69,8 @@
   },
   "vigía": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "todo en orden",
    "bien": true,
    "error": null,
@@ -78,8 +78,8 @@
   },
   "cartelero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T01:58+00:00",
-   "intento": "2027-01-02T01:58+00:00",
+   "ultimo_ok": "2027-01-02T09:06+00:00",
+   "intento": "2027-01-02T09:06+00:00",
    "resumen": "página actualizada",
    "bien": true,
    "error": null,
@@ -87,8 +87,8 @@
   },
   "olero": {
    "seguidas": 0,
-   "ultimo_ok": "2027-01-02T09:06+00:00",
-   "intento": "2027-01-02T09:06+00:00",
+   "ultimo_ok": "2027-01-02T10:50+00:00",
+   "intento": "2027-01-02T10:50+00:00",
    "resumen": "2582 videos leídos; lo que más hace explotar a canales chicos: todos fingen (5 de 7)",
    "bien": true,
    "error": null,
@@ -96,7 +96,7 @@
   }
  },
  "pruebas": {
-  "hecho": "2027-01-01T23:06+00:00",
+  "hecho": "2027-01-02T10:50+00:00",
   "pasaron": 88,
   "fallaron": 0
  },
@@ -112,6 +112,12 @@
    227,
    66884,
    9
+  ],
+  [
+   "2027-01-02T10:47+00:00",
+   232,
+   68235,
+   10
   ]
  ],
  "videos": [
@@ -139,6 +145,10 @@
     ],
     [
      "2027-01-02T09:06+00:00",
+     1504
+    ],
+    [
+     "2027-01-02T10:50+00:00",
      1504
     ]
    ]
@@ -193,6 +203,10 @@
     [
      "2027-01-02T09:06+00:00",
      1068
+    ],
+    [
+     "2027-01-02T10:50+00:00",
+     1068
     ]
    ]
   },
@@ -201,10 +215,10 @@
    "titulo": "Reté A Mi Maestra A Una BATALLA De AURA... Y Vino Toda La Ciudad",
    "publicado": "2027-01-01T15:00:01+00:00",
    "dura": null,
-   "vistas": 1242,
+   "vistas": 1250,
    "likes": 29,
    "comentarios": null,
-   "veces": 1.29,
+   "veces": 1.13,
    "formato": "C",
    "momento": "midiendo",
    "impulso": null,
@@ -245,6 +259,10 @@
     [
      "2027-01-02T09:06+00:00",
      1242
+    ],
+    [
+     "2027-01-02T10:50+00:00",
+     1250
     ]
    ]
   },
@@ -259,7 +277,7 @@
    "veces": 0.27,
    "formato": "D",
    "momento": "frenado",
-   "impulso": 31,
+   "impulso": 29,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "dinero",
@@ -310,6 +328,10 @@
     [
      "2027-01-02T09:06+00:00",
      1220
+    ],
+    [
+     "2027-01-02T10:50+00:00",
+     1220
     ]
    ]
   },
@@ -318,13 +340,13 @@
    "titulo": "Mi Maestra Dijo 67... Y El Meme MURIÓ Ahí Mismo",
    "publicado": "2026-12-31T20:00:39+00:00",
    "dura": null,
-   "vistas": 1453,
+   "vistas": 1456,
    "likes": 18,
    "comentarios": null,
    "veces": 0.31,
    "formato": "C",
    "momento": "frenado",
-   "impulso": 27,
+   "impulso": 28,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "maestra",
@@ -379,6 +401,10 @@
     [
      "2027-01-02T09:06+00:00",
      1453
+    ],
+    [
+     "2027-01-02T10:50+00:00",
+     1456
     ]
    ]
   },
@@ -387,13 +413,13 @@
    "titulo": "Mi profesora está ENAMORADA de mi papá o no? #historias #roblox #historiaderoblox #humor #escuela",
    "publicado": "2026-12-31T01:20:16Z",
    "dura": 107,
-   "vistas": 3086,
+   "vistas": 3088,
    "likes": 59,
    "comentarios": null,
    "veces": 0.68,
    "formato": "C",
    "momento": "frenado",
-   "impulso": 82,
+   "impulso": 78,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "crush",
@@ -473,6 +499,10 @@
     [
      "2027-01-02T09:06+00:00",
      3086
+    ],
+    [
+     "2027-01-02T10:50+00:00",
+     3088
     ]
    ]
   },
@@ -487,7 +517,7 @@
    "veces": 0.98,
    "formato": "B",
    "momento": "frenado",
-   "impulso": 8,
+   "impulso": 7,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "familia"
@@ -563,7 +593,7 @@
      4750
     ],
     [
-     "2027-01-02T09:06+00:00",
+     "2027-01-02T10:50+00:00",
      4750
     ]
    ]
@@ -579,7 +609,7 @@
    "veces": 1.02,
    "formato": "C",
    "momento": "frenado",
-   "impulso": 25,
+   "impulso": 23,
    "etapa": "no pasó la prueba",
    "ingredientes": [
     "maestra",
@@ -633,7 +663,7 @@
      4873
     ],
     [
-     "2027-01-02T09:06+00:00",
+     "2027-01-02T10:50+00:00",
      4873
     ]
    ]
@@ -643,13 +673,13 @@
    "titulo": "Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?#shorts #roblox #historias",
    "publicado": "2026-12-28T05:24:18Z",
    "dura": 114,
-   "vistas": 26214,
+   "vistas": 26215,
    "likes": 491,
    "comentarios": null,
-   "veces": 5.41,
+   "veces": 5.42,
    "formato": "C",
    "momento": "frenado",
-   "impulso": 22,
+   "impulso": 21,
    "etapa": "tope de la prueba",
    "ingredientes": [
     "prohibido",
@@ -695,8 +725,8 @@
      26214
     ],
     [
-     "2027-01-02T09:06+00:00",
-     26214
+     "2027-01-02T10:50+00:00",
+     26215
     ]
    ]
   },
@@ -732,7 +762,7 @@
      25466
     ],
     [
-     "2027-01-02T09:06+00:00",
+     "2027-01-02T10:50+00:00",
      25467
     ]
    ]
@@ -1023,12 +1053,12 @@
     "propios": 1
    },
    "C": {
-    "efecto": 0.356,
+    "efecto": 0.337,
     "duda": 0.506,
     "propios": 6
    },
    "D": {
-    "efecto": 0.009,
+    "efecto": 0.008,
     "duda": 0.716,
     "propios": 1
    },
@@ -1062,17 +1092,17 @@
   },
   "horas": {
    "12:00": {
-    "efecto": 0.46,
+    "efecto": 0.427,
     "duda": 0.653,
     "propios": 2
    },
    "17:00": {
-    "efecto": -0.275,
+    "efecto": -0.274,
     "duda": 0.653,
     "propios": 2
    },
    "21:00": {
-    "efecto": -0.006,
+    "efecto": -0.007,
     "duda": 0.566,
     "propios": 4
    }
@@ -1087,13 +1117,13 @@
   "acierto_propio": null,
   "confianza": 0.015,
   "lecciones": [
-   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,41 veces lo normal del canal.",
+   "El que mejor rinde es «Prohibió los lápices, pero nunca dijo nada de las papas fritas 🍟 examen?»: 5,42 veces lo normal del canal.",
    "Todavía hay pocos videos propios por formato: por ahora manda lo que muestra el nicho.",
    "De los títulos que el predictor elige, explota el 17%; al azar, el 15%."
   ],
-  "normal": 4851,
+  "normal": 4849,
   "diagnostico": [
-   "YouTube muestra cada video por tandas. 7 videos ya se frenaron: el que menos hizo 1.220 vistas y el que más 26.214. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
+   "YouTube muestra cada video por tandas. 7 videos ya se frenaron: el que menos hizo 1.220 vistas y el que más 26.215. En el nicho, lo normal es frenarse cerca de 30 mil; el que pasa de 150 mil suele seguir hasta el millón.",
    "Lo que tienen los 2 mejores y casi ningún otro: algo prohibido.",
    "Los que tuvieron pocas vistas reciben casi los mismos me gusta por vista que los mejores: a quien los ve le gustan parecido, la diferencia está en a cuánta gente se los mostró YouTube.",
    "Falta la retención de cada video para saber si la gente se va al principio o si el tema no atrae."
@@ -1207,37 +1237,37 @@
    {
     "formato": "C",
     "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
-    "puntos": 0.636
+    "puntos": 0.617
    },
    {
     "formato": "C",
     "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
-    "puntos": 0.6
+    "puntos": 0.581
    },
    {
     "formato": "C",
     "titulo": "Mi Maestra PROHIBIÓ Los Ruidos... Y Traje Una BANDA De Mimos",
-    "puntos": 0.583
+    "puntos": 0.564
    },
    {
     "formato": "C",
     "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
-    "puntos": 0.556
+    "puntos": 0.537
    },
    {
     "formato": "C",
     "titulo": "Mi Maestra PROHIBIÓ La Letra E... Y Mi Nombre Ahora Es Un Problema",
-    "puntos": 0.54
+    "puntos": 0.521
    },
    {
     "formato": "C",
     "titulo": "Mi Maestra Dijo \"Silencio Y Los Dejo SALIR\"... Y Nadie Volvió A Hablar",
-    "puntos": 0.532
+    "puntos": 0.513
    },
    {
     "formato": "C",
     "titulo": "Mi Maestra Dijo \"Traigan Un ADULTO\"... Y Traje Al Primero Que Vi",
-    "puntos": 0.512
+    "puntos": 0.493
    },
    {
     "formato": "B",
@@ -1247,7 +1277,7 @@
    {
     "formato": "C",
     "titulo": "Mi Maestra Dijo \"Copien TODO\"... Y Copié A Mi Maestra",
-    "puntos": 0.485
+    "puntos": 0.466
    },
    {
     "formato": "B",
@@ -1265,14 +1295,14 @@
     "puntos": 0.416
    },
    {
-    "formato": "C",
-    "titulo": "El Director Dijo \"Esta Es TU Casa\"... Y Me Mudé A La Escuela",
-    "puntos": 0.405
-   },
-   {
     "formato": "B",
     "titulo": "Mi Mamá Dijo \"Cuando Llegue Tu PAPÁ Vas A Ver\"... Y Llevo Seis Años Esperando",
     "puntos": 0.404
+   },
+   {
+    "formato": "C",
+    "titulo": "El Director Dijo \"Esta Es TU Casa\"... Y Me Mudé A La Escuela",
+    "puntos": 0.386
    },
    {
     "formato": "E",
@@ -1287,7 +1317,7 @@
    {
     "formato": "C",
     "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
-    "puntos": 0.297
+    "puntos": 0.278
    },
    {
     "formato": "A",
@@ -1307,17 +1337,17 @@
    {
     "formato": "C",
     "titulo": "Mi Escuela Solo Permite UNA Pregunta Por Año... Y La Gasté En El Baño",
-    "puntos": 0.233
-   },
-   {
-    "formato": "C",
-    "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
-    "puntos": 0.17
+    "puntos": 0.214
    },
    {
     "formato": "B",
     "titulo": "Mi Mamá Guarda Las Bolsas Dentro De Otra BOLSA... Y Ya No Encontramos A Mi Hermano",
     "puntos": 0.156
+   },
+   {
+    "formato": "C",
+    "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
+    "puntos": 0.151
    },
    {
     "formato": "B",
@@ -1332,7 +1362,7 @@
    {
     "formato": "C",
     "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
-    "puntos": 0.113
+    "puntos": 0.094
    },
    {
     "formato": "B",
@@ -1352,47 +1382,47 @@
    {
     "formato": "D",
     "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
-    "puntos": -0.136
+    "puntos": -0.137
    },
    {
     "formato": "D",
     "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
-    "puntos": -0.139
+    "puntos": -0.14
    },
    {
     "formato": "D",
     "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
-    "puntos": -0.155
+    "puntos": -0.156
    },
    {
     "formato": "D",
     "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
-    "puntos": -0.16
+    "puntos": -0.161
    },
    {
     "formato": "D",
     "titulo": "Vendí Mi Primer LUGAR En El Baño... Y Ahora Soy Millonario Pero Tengo Que Ir",
-    "puntos": -0.183
+    "puntos": -0.184
    },
    {
     "formato": "D",
     "titulo": "Alquilé Mi SOMBRA Por Un Mes... Y No Me La Quieren Devolver",
-    "puntos": -0.204
+    "puntos": -0.205
    },
    {
     "formato": "D",
     "titulo": "Compré El SILENCIO De Mi Barrio... Y El Perro No Firmó",
-    "puntos": -0.212
+    "puntos": -0.213
    },
    {
     "formato": "D",
     "titulo": "Me Pagan Un Millón Si Nadie Me RECONOCE Por Un Día... Y Mi Mamá Me Está Buscando",
-    "puntos": -0.222
+    "puntos": -0.223
    },
    {
     "formato": "D",
     "titulo": "Gané Una Tienda Donde Todo Es GRATIS... Menos Salir",
-    "puntos": -0.234
+    "puntos": -0.235
    },
    {
     "formato": "E",
@@ -1402,7 +1432,7 @@
    {
     "formato": "D",
     "titulo": "Subasté Mi TURNO En La Fila... Y Nadie Sabe Para Qué Es La Fila",
-    "puntos": -0.273
+    "puntos": -0.274
    },
    {
     "formato": "E",
@@ -1412,7 +1442,7 @@
    {
     "formato": "D",
     "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
-    "puntos": -0.326
+    "puntos": -0.327
    },
    {
     "formato": "A",
@@ -1530,7 +1560,7 @@
    "escala": "le enseña matemática, corrige exámenes, da clases",
    "pista": "la jaula estaba abierta desde el viernes",
    "mecanismo": "otro",
-   "puntos": 0.301,
+   "puntos": 0.282,
    "novedad": 0.86,
    "porque": [
     "escuela absurda rinde 1,3 veces lo normal",
@@ -1560,7 +1590,7 @@
    "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
    "pista": "la alcancía que nadie quiso romper",
    "mecanismo": "todos_menos_yo",
-   "puntos": 0.461,
+   "puntos": 0.46,
    "novedad": 0.85,
    "porque": [
     "regla loca o dinero rinde 1,0 veces lo normal",
@@ -1680,7 +1710,7 @@
    "escala": "cosquillas legales, payasos, un burro con sombrero",
    "pista": "el señor nunca se había reído",
    "mecanismo": "otro",
-   "puntos": -0.131,
+   "puntos": -0.132,
    "novedad": 0.84,
    "porque": [
     "regla loca o dinero rinde 1,0 veces lo normal",
@@ -1725,7 +1755,7 @@
    "escala": "cumpleaños clandestinos, velas de contrabando, abuelos en el recreo",
    "pista": "la torta escondida en la oficina del director",
    "mecanismo": "prohibido",
-   "puntos": 0.64,
+   "puntos": 0.621,
    "novedad": 0.82,
    "porque": [
     "escuela absurda rinde 1,3 veces lo normal",

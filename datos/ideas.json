@@ -1,5 +1,5 @@
 {
- "hecho": "2027-01-02T09:06+00:00",
+ "hecho": "2027-01-02T10:50+00:00",
  "libres": 74,
  "stock": {
   "A": 12,
@@ -112,37 +112,37 @@
   {
    "formato": "C",
    "titulo": "Mi Maestra Dijo \"La Campana No Los Despide, Los Despido YO\"... Y Se Quedó Afónica",
-   "puntos": 0.636
+   "puntos": 0.617
   },
   {
    "formato": "C",
    "titulo": "Mi Maestra PROHIBIÓ Decir NO SÉ... Y Ahora La Escuela Tiene 400 Inventos",
-   "puntos": 0.6
+   "puntos": 0.581
   },
   {
    "formato": "C",
    "titulo": "Mi Maestra PROHIBIÓ Los Ruidos... Y Traje Una BANDA De Mimos",
-   "puntos": 0.583
+   "puntos": 0.564
   },
   {
    "formato": "C",
    "titulo": "Mi Maestra Dijo \"Hasta Que No Termine El Último No Sale NADIE\"... Y El Último Es Una Tortuga",
-   "puntos": 0.556
+   "puntos": 0.537
   },
   {
    "formato": "C",
    "titulo": "Mi Maestra PROHIBIÓ La Letra E... Y Mi Nombre Ahora Es Un Problema",
-   "puntos": 0.54
+   "puntos": 0.521
   },
   {
    "formato": "C",
    "titulo": "Mi Maestra Dijo \"Silencio Y Los Dejo SALIR\"... Y Nadie Volvió A Hablar",
-   "puntos": 0.532
+   "puntos": 0.513
   },
   {
    "formato": "C",
    "titulo": "Mi Maestra Dijo \"Traigan Un ADULTO\"... Y Traje Al Primero Que Vi",
-   "puntos": 0.512
+   "puntos": 0.493
   },
   {
    "formato": "B",
@@ -152,7 +152,7 @@
   {
    "formato": "C",
    "titulo": "Mi Maestra Dijo \"Copien TODO\"... Y Copié A Mi Maestra",
-   "puntos": 0.485
+   "puntos": 0.466
   },
   {
    "formato": "B",
@@ -170,14 +170,14 @@
    "puntos": 0.416
   },
   {
-   "formato": "C",
-   "titulo": "El Director Dijo \"Esta Es TU Casa\"... Y Me Mudé A La Escuela",
-   "puntos": 0.405
-  },
-  {
    "formato": "B",
    "titulo": "Mi Mamá Dijo \"Cuando Llegue Tu PAPÁ Vas A Ver\"... Y Llevo Seis Años Esperando",
    "puntos": 0.404
+  },
+  {
+   "formato": "C",
+   "titulo": "El Director Dijo \"Esta Es TU Casa\"... Y Me Mudé A La Escuela",
+   "puntos": 0.386
   },
   {
    "formato": "E",
@@ -192,7 +192,7 @@
   {
    "formato": "C",
    "titulo": "Mi Escuela Perdió La LLAVE... Y Tomamos Clase En La Vereda",
-   "puntos": 0.297
+   "puntos": 0.278
   },
   {
    "formato": "A",
@@ -212,17 +212,17 @@
   {
    "formato": "C",
    "titulo": "Mi Escuela Solo Permite UNA Pregunta Por Año... Y La Gasté En El Baño",
-   "puntos": 0.233
-  },
-  {
-   "formato": "C",
-   "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
-   "puntos": 0.17
+   "puntos": 0.214
   },
   {
    "formato": "B",
    "titulo": "Mi Mamá Guarda Las Bolsas Dentro De Otra BOLSA... Y Ya No Encontramos A Mi Hermano",
    "puntos": 0.156
+  },
+  {
+   "formato": "C",
+   "titulo": "Mi Maestra Califica Con CARITAS... Y Me Puso Una Que No Existe",
+   "puntos": 0.151
   },
   {
    "formato": "B",
@@ -237,7 +237,7 @@
   {
    "formato": "C",
    "titulo": "Llegué Al Examen EQUIVOCADO... Y Ahora Soy Piloto",
-   "puntos": 0.113
+   "puntos": 0.094
   },
   {
    "formato": "B",
@@ -257,47 +257,47 @@
   {
    "formato": "D",
    "titulo": "El Que Parpadea PAGA La Cena... Y Llevamos Dos Días",
-   "puntos": -0.136
+   "puntos": -0.137
   },
   {
    "formato": "D",
    "titulo": "Me Dieron Un MILLÓN Si No Toco El Piso... Y Vivo Con Un Aspirador",
-   "puntos": -0.139
+   "puntos": -0.14
   },
   {
    "formato": "D",
    "titulo": "Mi Alcancía Me Cobra INTERESES... Y Mandó Un Cobrador",
-   "puntos": -0.155
+   "puntos": -0.156
   },
   {
    "formato": "D",
    "titulo": "Gano Un DÓLAR Por Cada Paso... Y Me Vendieron Una Escalera Mecánica",
-   "puntos": -0.16
+   "puntos": -0.161
   },
   {
    "formato": "D",
    "titulo": "Vendí Mi Primer LUGAR En El Baño... Y Ahora Soy Millonario Pero Tengo Que Ir",
-   "puntos": -0.183
+   "puntos": -0.184
   },
   {
    "formato": "D",
    "titulo": "Alquilé Mi SOMBRA Por Un Mes... Y No Me La Quieren Devolver",
-   "puntos": -0.204
+   "puntos": -0.205
   },
   {
    "formato": "D",
    "titulo": "Compré El SILENCIO De Mi Barrio... Y El Perro No Firmó",
-   "puntos": -0.212
+   "puntos": -0.213
   },
   {
    "formato": "D",
    "titulo": "Me Pagan Un Millón Si Nadie Me RECONOCE Por Un Día... Y Mi Mamá Me Está Buscando",
-   "puntos": -0.222
+   "puntos": -0.223
   },
   {
    "formato": "D",
    "titulo": "Gané Una Tienda Donde Todo Es GRATIS... Menos Salir",
-   "puntos": -0.234
+   "puntos": -0.235
   },
   {
    "formato": "E",
@@ -307,7 +307,7 @@
   {
    "formato": "D",
    "titulo": "Subasté Mi TURNO En La Fila... Y Nadie Sabe Para Qué Es La Fila",
-   "puntos": -0.273
+   "puntos": -0.274
   },
   {
    "formato": "E",
@@ -317,7 +317,7 @@
   {
    "formato": "D",
    "titulo": "Cada Vez Que Digo La VERDAD Pierdo Un Billete... Y Me Preguntaron Por El Pastel",
-   "puntos": -0.326
+   "puntos": -0.327
   },
   {
    "formato": "A",
@@ -434,7 +434,7 @@
    "escala": "le enseña matemática, corrige exámenes, da clases",
    "pista": "la jaula estaba abierta desde el viernes",
    "mecanismo": "otro",
-   "puntos": 0.301,
+   "puntos": 0.282,
    "novedad": 0.86,
    "porque": [
     "escuela absurda rinde 1,3 veces lo normal",
@@ -464,7 +464,7 @@
    "escala": "un auto de cartón, mayordomos actores, un yate en la pileta",
    "pista": "la alcancía que nadie quiso romper",
    "mecanismo": "todos_menos_yo",
-   "puntos": 0.461,
+   "puntos": 0.46,
    "novedad": 0.85,
    "porque": [
     "regla loca o dinero rinde 1,0 veces lo normal",
@@ -584,7 +584,7 @@
    "escala": "cosquillas legales, payasos, un burro con sombrero",
    "pista": "el señor nunca se había reído",
    "mecanismo": "otro",
-   "puntos": -0.131,
+   "puntos": -0.132,
    "novedad": 0.84,
    "porque": [
     "regla loca o dinero rinde 1,0 veces lo normal",
@@ -629,7 +629,7 @@
    "escala": "cumpleaños clandestinos, velas de contrabando, abuelos en el recreo",
    "pista": "la torta escondida en la oficina del director",
    "mecanismo": "prohibido",
-   "puntos": 0.64,
+   "puntos": 0.621,
    "novedad": 0.82,
    "porque": [
     "escuela absurda rinde 1,3 veces lo normal",
